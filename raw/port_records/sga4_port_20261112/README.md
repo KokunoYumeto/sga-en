@@ -22,3 +22,5 @@ the port.
 
 Order: `final.py`, `pick_pilot.py`, `build.py en4 120 --max-kb=500 --tag=en4_pilot --ids=<PILOT_IDS>`,
 `run.py en4 1 --tag=en4_pilot`, then the hand review.
+
+**28 November 2026.** The batch texts (`batches_en4_full/en4_full_*.txt`, `batches_en4_pilot/en4_pilot_001.txt`) quoted the English SGA 4 with the editorial notes ("N.D.E.") of Fabrice Orgogozo's LaTeX edition, and French passages of that edition. Those notes carry no open licence and are not reproduced in our editions, so the batch texts were taken out of this folder; `build.py` makes them again from the sources, which no longer carry the notes. In the answers, decisions and log here, a quoted note reads "[N.D.E. of the LaTeX edition: not reproduced]".

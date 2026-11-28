@@ -71,7 +71,7 @@ New readers of SGA 4 (reading text), SGA 4½, SGA 5, SGA 6 and SGA 7, built from
 | SGA 6 | Intersection theory and Riemann–Roch | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/07_SGA6_EN_diplomatic.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/07_SGA6_EN_diplomatic.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/07_SGA6_EN_corrected_apparatus.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/07_SGA6_EN_corrected_apparatus.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/07_SGA6_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/07_SGA6_EN_reading.tex) |
 | SGA 7 I and II | Monodromy groups | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/08_SGA7_EN_diplomatic.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/08_SGA7_EN_diplomatic.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/08_SGA7_EN_corrected_apparatus.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/08_SGA7_EN_corrected_apparatus.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/08_SGA7_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/08_SGA7_EN_reading.tex) |
 
-The complete readers of SGA 1, SGA 2, SGA 3 and SGA 4 and the cumulative reader of all volumes are attached to the same release, rebuilt on 15 November 2026 for the PDF check; the release of 12 November 2026 below stays as it was. The build records of every reader are in [`raw/pro_returns/`](raw/pro_returns/), the PDF check in [`raw/pdf_check_20261114/`](raw/pdf_check_20261114/).
+The complete readers of SGA 1, SGA 2, SGA 3 and SGA 4 and the cumulative reader of all volumes are attached to the same release, rebuilt on 15 November 2026 for the PDF check; the release of 12 November 2026 below stays as it was. On 28 November 2026 the SGA 4 complete reader was rebuilt without the editorial notes ("N.D.E.") of Fabrice Orgogozo's LaTeX edition, which it had carried in translation; its PDF and LaTeX on that release were replaced by the new files of the same names (856 pages). The build records of every reader are in [`raw/pro_returns/`](raw/pro_returns/), the PDF check in [`raw/pdf_check_20261114/`](raw/pdf_check_20261114/).
 
 ## Contents
 
@@ -95,8 +95,8 @@ volumes are below; the cumulative LaTeX and the editable-source ZIP of the editi
 
 Notes headed "Translator's note" belong to this translation. In SGA 2, notes headed "Editor's note" are by Yves
 Laszlo, the editor of the re-edition. In SGA 3, Translator's notes and Additions give the mathematics that the
-re-edition by Philippe Gille and Patrick Polo adds, written independently and credited to it. In SGA 4, footnotes
-headed "N.D.E." are the editorial notes of the French LaTeX edition distributed by Fabrice Orgogozo, translated.
+re-edition by Philippe Gille and Patrick Polo adds, written independently and credited to it. In SGA 4, the editorial
+notes ("N.D.E.") of the French LaTeX edition distributed by Fabrice Orgogozo are not reproduced (removed on 28 November 2026).
 
 The LaTeX sources in this repository are in `sources/native/`, one folder per volume, each with a README that names
 its main file: [SGA 1](sources/native/SGA1/README.md) · [SGA 2](sources/native/SGA2/README.md) ·
@@ -130,8 +130,8 @@ each volume; [SOURCE_AUTHORITY.md](SOURCE_AUTHORITY.md) explains the numbering o
   Patrick Polo's page, [webusers.imj-prg.fr/~patrick.polo/SGA3](https://webusers.imj-prg.fr/~patrick.polo/SGA3/).
 - SGA 4: the French LaTeX edition of SGA 4, Tomes 1–3, distributed by Fabrice Orgogozo
   ([normalesup.org/~forgogozo/SGA4](https://www.normalesup.org/~forgogozo/SGA4/); source snapshot at git commit
-  `71766d9`), from which the English was translated, together with its TeX configuration files. Its footnotes
-  headed "N.D.E." are that edition's editorial notes, translated.
+  `71766d9`), from which the English was translated, together with its TeX configuration files. Its editorial
+  notes ("N.D.E.") are not reproduced.
 - SGA 4½: Daniel Miller's LaTeX typesetting of the French text, with his typesetter's note (published at
   `github.com/dkmiller/sga4.5`, which is no longer online; the French text is in
   [sga-fr](https://github.com/KokunoYumeto/sga-fr/tree/main/volumes/sga4_5), and a copy survives at [NomiL/sga4.5](https://github.com/NomiL/sga4.5)).

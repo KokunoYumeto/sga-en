@@ -8,7 +8,7 @@ SGA 2 is AI-translated from the corrected French TeX of the re-edition edited by
 
 The SGA 2 and SGA 3 English sources acknowledge Jacob C. Reinhold’s [English translation](https://github.com/jcreinhold/sga/tree/e7a259f3f8608ad3edf9bf6eead3fd504dd2d23e), snapshot `e7a259f3f8608ad3edf9bf6eead3fd504dd2d23e`, used for comparison and drafting. His stated CC BY 4.0 notice applies to that contribution and is preserved; it does not license the underlying French works or every contribution here. Inherited English wording remains attributed to its human source. In SGA 3, lemmas, proofs and corrections added in the Philippe Gille–Patrick Polo re-edition are given in Translator's notes and Additions that cite it.
 
-SGA 4 is AI-translated from the French LaTeX edition of SGA 4, Tomes 1–3, distributed by Fabrice Orgogozo ([normalesup.org/~forgogozo/SGA4](https://www.normalesup.org/~forgogozo/SGA4/); source snapshot at git commit `71766d9`), and uses its TeX configuration files. Its footnotes headed “N.D.E.” are that edition's editorial notes, translated.
+SGA 4 is AI-translated from the French LaTeX edition of SGA 4, Tomes 1–3, distributed by Fabrice Orgogozo ([normalesup.org/~forgogozo/SGA4](https://www.normalesup.org/~forgogozo/SGA4/); source snapshot at git commit `71766d9`), and uses its TeX configuration files. Its editorial notes (“N.D.E.”) are not reproduced.
 
 SGA 4½ preserves Daniel Miller’s LaTeX typesetting and its original typesetter’s note. It is not attributed to AI. His repository (github.com/dkmiller/sga4.5) is no longer online; the French text is in [sga-fr](https://github.com/KokunoYumeto/sga-fr/tree/main/volumes/sga4_5), and a copy survives at [NomiL/sga4.5](https://github.com/NomiL/sga4.5).
 

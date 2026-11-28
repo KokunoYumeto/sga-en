@@ -8,7 +8,7 @@ This folder holds the English reading text of SGA 4 (*Théorie des topos et coho
 
 The French reading text of the same build is in the French repository: https://github.com/KokunoYumeto/sga-fr/tree/main/raw/pro_returns/SGA4_READERS_20261112
 
-The same build also made diplomatic and corrected-with-apparatus readers in both languages and an annotated master per language. They are not published here, and neither are the TeX sources of any form, because they contain the full text of the LaTeX edition's editorial notes (N.D.E.). Our editions give an editor's notes in our own words, with credit; that version is not written yet. Thirty-five record files that quote those notes are held back for the same reason.
+The same build also made diplomatic and corrected-with-apparatus readers in both languages and an annotated master per language. They are not published here, and neither are the TeX sources of any form, because they contain the full text of the LaTeX edition's editorial notes (N.D.E.). Our editions give an editor's notes in our own words, with credit; that version is not written yet. Thirty-five record files that quote those notes are held back for the same reason. On 28 November 2026 four published records that still quoted a note (one French note, and part of an English one) were given "[N.D.E. of the LaTeX edition: not reproduced]" in its place.
 
 ## Who made it
 
