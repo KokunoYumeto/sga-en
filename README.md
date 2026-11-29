@@ -1,5 +1,7 @@
 # SGA in English: Grothendieck's *Séminaire de géométrie algébrique du Bois Marie* (SGA 1–7)
 
+**Read online:** SGA 1 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga1/)); SGA 2 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga2/)); SGA 3 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga3/)); SGA 4 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga4/)); SGA 4½ ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga4-half/)); SGA 5 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga5/)); SGA 6 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga6/)); SGA 7 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga7/)). On the website each statement and numbered paragraph has its own address, the references are links and the text can be searched; the site is built from this repository.
+
 An English translation of the *Séminaire de géométrie algébrique du Bois Marie* (SGA), the seminars on algebraic
 geometry directed by Alexander Grothendieck and his collaborators at the IHÉS from 1960 to 1969: SGA 1, SGA 2, SGA 3,
 SGA 4, SGA 5, SGA 6 and SGA 7, together with Pierre Deligne's SGA 4½ (1977). It covers étale coverings and the
