@@ -1,0 +1,10 @@
+from t3_scan_records import *
+def ro(i,p,a,r):decide(i,'record-only; protected editorial material retained',p,a,r,False,'Exact supplied English pair retained.',True)
+ro('OM-SOL-1058',r'L_1\to g_*K',r'L_1\to g_*L','The sentence below the diagram visibly ends the second map in g-star K. Since L is the complex on Y-prime, its direct image is g-star L; the existing human pair already makes this correction.')
+ro('OM-SOL-1059',"X'\\xrightarrow{p'}Z'","X'\\xleftarrow{p'}Z'",'The upper left projection points into the product Z-prime in print. Product projections point out of it; retain the protected complete diagram.')
+ro('OM-SOL-1060',"Z'\\xleftarrow{q'}Y'","Z'\\xrightarrow{q'}Y'",'The upper right projection points into the product Z-prime in print. The corrected projection points toward Y-prime; the exact protected complete diagram is retained.')
+ro('OM-SOL-1061',"\\bar X'\\xrightarrow{\\bar p}\\bar Z'","\\bar X'\\xleftarrow{\\bar p}\\bar Z'",'The middle left projection points into the compactified product in print. Reverse it to match the product projections; retain the protected complete diagram.')
+ro('OM-SOL-1062',"\\bar Z'\\xleftarrow{\\bar q}\\bar Y'","\\bar Z'\\xrightarrow{\\bar q}\\bar Y'",'The middle right projection points into the compactified product in print. Reverse it to match the product projections; retain the protected complete diagram.')
+ro('OM-SOL-1063',r'S_1\xrightarrow{q_1}Y_1',r'S_1\xleftarrow{q_1}Y_1','The upper q_1 arrow points from the base to Y_1 in print, whereas the fiber product below requires a map Y_1 to S_1. The protected full diagram corrects it.')
+ro('OM-SOL-1064',r'S\xrightarrow{q}Y',r'S\xleftarrow{q}Y','The lower q arrow points from the base to Y in print, whereas the fiber product requires Y to S. The protected full diagram corrects it.')
+ro('OM-SOL-1065',r'Rh_!(C^*K\overset L\boxtimes_{\Aa}C^*L)',r'Rh_{1!}(C^*K\overset L\boxtimes_{\Aa}C^*L)','The lower right vertex lacks subscript 1 on h in the scan. After the base change its direct image is along h_1, as supplied in the protected diagram.')

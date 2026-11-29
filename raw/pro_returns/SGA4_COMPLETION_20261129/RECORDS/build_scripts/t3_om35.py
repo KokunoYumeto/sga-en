@@ -1,0 +1,13 @@
+from t3_scan_records import *
+def ro(i,p,a,r):decide(i,'record-only; protected editorial material retained',p,a,r,False,'Exact supplied English markup retained.',True)
+i='OM-SOL-1114';decide(i,'confirmed printed misprint',r'\Sf^n',r'\Sf_n','At the top of p409 the invariants in 5.5.29.1 are marked by the symmetric-group glyph with superscript n. The preceding definition and the action on the n-fold product use the symmetric group indexed by a subscript n.',True,'Apply the same group-index correction.',True)
+for l in ['FR','EN']:patch(i,l,409,r')^{\Sf^{n}}{\quoi}.\leqno(5.5.29.1)',r')^{\SGAReview{'+i+r'}{\Sf^{n}}{\Sf_{n}}}{\quoi}.\leqno(5.5.29.1)',expected=2 if l=='FR' else 1)
+ro('OM-SOL-1115',r'\Gamma^n_{\ext}(F)',r'\Gamma^n_{\ext}(ℱ)','The terminal F in the exact presentation lacks the underlining used for the sheaf in the preceding presentation. The exact supplied full diagram pair is retained.')
+ro('OM-SOL-1116',r'F_{y_i}',r'ℱ_{y_i}','The argument on the right of 5.5.29.2 lacks the sheaf underlining visible on the left. Preserve the supplied F/sheaf pair.')
+ro('OM-SOL-1117','fibres de F','fibres de ℱ','The sentence after 5.5.29.2 again prints plain F rather than the underlined sheaf. Its stalks are those of the sheaf just presented; retain the supplied pair.')
+ro('OM-SOL-1119',r'C^{b,\geq0}(X,O_X)',r'C^{b,\geq0}(X,\Oo_X)','In 5.5.31.1 the coefficient letter is plain O, whereas the surrounding statements consistently use the structure-sheaf glyph. The supplied typographical pair is retained.')
+i='OM-SOL-1120';decide(i,'confirmed printed misprint','modules quasi-cohérents sur S','modules quasi-cohérents sur X','The first paragraph on p412 prints S for the space supporting the resolution. The same paragraph resolves it using affine opens of X and concludes with an object on X, so X is required.',True,'Apply the same S/X distinction in the translated resolution.',True)
+patch(i,'FR',412,'modules quasi-cohérents sur\n$S$, nul',r'modules quasi-cohérents sur'+'\n'+r'$\SGAReview{'+i+r'}{S}{X}$, nul',expected=2)
+patch(i,'EN',412,'quasi-coherent modules on\n$S$, zero',r'quasi-coherent modules on'+'\n'+r'$\SGAReview{'+i+r'}{S}{X}$, zero',expected=1)
+ro('OM-SOL-1121','composantes plates et quasi-cohérentes','composantes S-plates et quasi-cohérentes','The scan says flat without specifying the base. The relative Tor-dimension condition from p410 requires flatness over S. The supplied qualifier remains untouched.')
+ro('OM-SOL-1122','empty parentheses','4.1.9','The scan leaves the reference parentheses empty after the quasi-coherent components. Record this omission and retain the exact supplied cross-reference; no additional target verification is claimed here.')

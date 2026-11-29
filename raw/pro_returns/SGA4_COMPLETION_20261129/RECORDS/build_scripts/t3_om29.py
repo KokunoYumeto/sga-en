@@ -1,0 +1,11 @@
+from t3_scan_records import *
+def ro(i,p,a,r):decide(i,'record-only; protected editorial material retained',p,a,r,False,'Exact supplied English citation pair retained.',True)
+i='OM-OPUS-0196';decide(i,'confirmed printed notation discrepancy',r'(X_*)^n/G_n',r'(X_*)^n/\Sf_n','The enlarged scan shows an ordinary typewritten G, unlike the handwritten symmetric-group glyph explicitly defined on p372. Both masters silently normalize it to Sf; preserve G in the print form and the established symmetric-group notation in the corrected form.',True,'Expose the same printed G / normalized Sf distinction in English.',True)
+patch(i,'FR',371,r'(X_{\ast})^{n}/\Sf_{n}',r'(X_{\ast})^{n}/\SGAReview{'+i+r'}{G_{n}}{\Sf_{n}}',expected=2)
+patch(i,'EN',371,r'(X_{\ast})^n/\Sf_n',r'(X_{\ast})^n/\SGAReview{'+i+r'}{G_n}{\Sf_n}',expected=1)
+i='OM-SOL-1068';decide(i,'confirmed printed misprint',r'TS^n\text{ and }T^n',r'TS^n\text{ and }\Gamma^n','The scan plainly gives T^n in the announcement. The two functors actually defined and compared in 5.5.2 on pp373–374 are TS^n and Gamma^n; the latter is the divided-power functor attributed to Roby.',True,'Replace T^n with Gamma^n in corrected English.',True)
+patch(i,'FR',371,'$TS^{n}$ et $T^{n}$','$TS^{n}$ et $\\SGAReview{'+i+'}{T^{n}}{\\Gamma^{n}}$',expected=2)
+patch(i,'EN',371,'$TS^n$ and\n$T^n$','$TS^n$ and\n$\\SGAReview{'+i+'}{T^n}{\\Gamma^n}$',expected=1)
+ro('OM-SOL-1069','Roby I 1 p.226','Roby I 2 p.219','The scan prints I 1 pg.226 for the definition of a polynomial law. The supplied corrected bibliographic locator is protected; its external target was not independently rechecked in this scan review.')
+ro('OM-SOL-1070','Roby I 1 p.226','Roby I 8 p.226','The scan prints I 1 pg.226 for homogeneity. The existing corrected citation reads I 8 p.226 and is retained without claiming an independent inspection of the cited publication.')
+ro('OM-SOL-1071','Roby IV 1 p.226','Roby IV 1 p.265','The scan prints IV 1 pg.226 for the universal polynomial law. The supplied corrected page locator 265 is preserved; only the SGA4 printed reference was directly checked here.')

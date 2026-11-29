@@ -1,0 +1,94 @@
+{
+ "SGA4_FR_master_annote.tex": {
+  "sha256_in": "51d07408cb7884d7a7c7ff3b5cbeef28ab304f5282c44e1bddd12521ab98371c",
+  "sha256_out": "f5bac1c84e9fa7834ff671a6dec2c86d461c8d496160dc0e6259f7156546e5c5",
+  "edits": [
+   {
+    "old": "\\long\\def\\SGAOwnNote#1#2{\\footnote{\\hypertarget{note.#1}{}#2}}",
+    "new": "% Our own notes (AI-authored) are not printed in the diplomatic form (release build, 29 Nov 2026).\n\\ifnum\\SGAForm=0\\relax\n\\long\\def\\SGAOwnNote#1#2{}\n\\long\\def\\SGAOwnInline#1{}\n\\else\n\\long\\def\\SGAOwnNote#1#2{\\footnote{\\hypertarget{note.#1}{}#2}}\n\\long\\def\\SGAOwnInline#1{#1}\n\\fi",
+    "count": 1
+   },
+   {
+    "old": "exercice\\emph{[La note imprimée annonce un exercice sans en donner le numéro; aucun renvoi déterminé ne peut être rétabli à partir de cette indication. (after a note by F. Orgogozo)]}.}",
+    "new": "exercice\\SGAOwnInline{\\emph{[La note imprimée annonce un exercice sans en donner le numéro; aucun renvoi déterminé ne peut être rétabli à partir de cette indication. (after a note by F. Orgogozo)]}}.}",
+    "count": 2
+   },
+   {
+    "old": "Ses notes éditoriales ne sont pas reproduites. Les notes marquées « (after a note by F. Orgogozo) » reformulent ses observations dans nos propres termes.\\par\\medskip",
+    "new": "Ses notes éditoriales ne sont pas reproduites.\\ifnum\\SGAForm=0\\relax\\else{} Les notes marquées « (after a note by F. Orgogozo) » reformulent ses observations dans nos propres termes.\\fi\\par\\medskip",
+    "count": 1
+   },
+   {
+    "old": "Nos propres notes, y compris dans le texte de lecture, sont des notes de bas de page; celles qui reprennent une observation de cet éditeur portent la mention « (after a note by F. Orgogozo) ».",
+    "new": "\\ifnum\\SGAForm=0\\relax Nos propres notes ne figurent pas dans cette forme; elles sont données en notes de bas de page dans le texte corrigé avec apparat et dans le texte de lecture.\\else Nos propres notes, y compris dans le texte de lecture, sont des notes de bas de page; celles qui reprennent une observation de cet éditeur portent la mention « (after a note by F. Orgogozo) ».\\fi{}",
+    "count": 1
+   },
+   {
+    "old": "reproduit la démonstration imprimée dans les trois formes; une note distincte précise la lacune.",
+    "new": "reproduit la démonstration imprimée dans les trois formes\\ifnum\\SGAForm=0\\relax\\else; une note distincte précise la lacune\\fi.",
+    "count": 1
+   },
+   {
+    "old": "(after a note by F. Orgogozo)",
+    "new": "(d'après une note de F. Orgogozo)",
+    "count": 91
+   },
+   {
+    "old": "\\vfill GPT-6 Astra (OpenAI, ChatGPT Pro mode)\\par 29 novembre 2026",
+    "new": "\\vfill GPT-6.0 Astra (OpenAI), mode Pro de ChatGPT\\par Construction pour la publication : Claude Opus 5.5 (Anthropic), effort high\\par 29 novembre 2026",
+    "count": 1
+   },
+   {
+    "old": "Travail d'IA consigné : OpenAI Codex (GPT-5.6 Sol, traduction ; GPT-6 Astra, corrections et assemblage), Claude Opus 5.5 (Anthropic), GPT-6.1 Sol (OpenAI API). Le contrôle des scans du 11 novembre 2026 a été effectué par Claude Opus 5.5, effort high, et GPT-6.1 Sol, reasoning effort max. Le premier assemblage est dû à GPT-6 Astra, le 12 novembre 2026; la présente vérification est due à GPT-6 Astra (OpenAI, ChatGPT Pro mode), le 29 novembre 2026.",
+    "new": "Travail d'IA consigné : la traduction anglaise, les retouches de la transcription et la première couche corrigée du français par OpenAI Codex, surtout GPT-5.6 Sol (effort de raisonnement max avec ultra activé) ; le contrôle des scans du 11 novembre 2026 par Claude Opus 5.5 (Anthropic, effort high) et GPT-6.1 Sol (API d'OpenAI, effort de raisonnement max) ; le report de ses corrections dans l'anglais, le 12 novembre 2026, par GPT-6.1 Sol (API d'OpenAI, effort de raisonnement high), revu par Claude Opus 5.5 (effort max) ; les premiers livres de lecture, le 12 novembre 2026, et la présente vérification, le 29 novembre 2026, par GPT-6.0 Astra (OpenAI), mode Pro de ChatGPT.",
+    "count": 1
+   },
+   {
+    "old": "La présente construction est due à GPT-6 Astra (OpenAI, ChatGPT Pro mode), le 29 novembre 2026.",
+    "new": "Ces livres ont été recompilés pour la publication par Claude Opus 5.5 (Anthropic, effort high), qui a ramené dans la page, par le seul balisage, les lignes et les formules qui dépassaient la marge et a retiré nos notes de la forme diplomatique ; contrôle par Claude Opus 5.5 (effort max), le 29 novembre 2026.",
+    "count": 1
+   }
+  ]
+ },
+ "SGA4_EN_annotated_master.tex": {
+  "sha256_in": "3253148b54f742d0b1e17f96759a775cbed84313c37ee412d949f20711483d09",
+  "sha256_out": "cd2b2546b01ab4386f03702b7542ac187c139cf9e8b12599a7dd79cb3a885924",
+  "edits": [
+   {
+    "old": "\\long\\def\\SGAOwnNote#1#2{\\footnote{\\hypertarget{note.#1}{}#2}}",
+    "new": "% Our own notes (AI-authored) are not printed in the diplomatic form (release build, 29 Nov 2026).\n\\ifSGAdiplomatic\n\\long\\def\\SGAOwnNote#1#2{}\n\\else\n\\long\\def\\SGAOwnNote#1#2{\\footnote{\\hypertarget{note.#1}{}#2}}\n\\fi",
+    "count": 1
+   },
+   {
+    "old": "His editorial notes are not reproduced. Notes marked \"(after a note by F. Orgogozo)\" restate his observations in our own words.\\par\\medskip",
+    "new": "His editorial notes are not reproduced.\\ifSGAdiplomatic\\else{} Notes marked ``(after a note by F. Orgogozo)'' restate his observations in our own words.\\fi\\par\\medskip",
+    "count": 1
+   },
+   {
+    "old": "Our own notes appear as footnotes, including in the reading text; those based on his observations end with ``(after a note by F. Orgogozo)''.",
+    "new": "\\ifSGAdiplomatic Our own notes are not printed in this form; they appear as footnotes in the corrected form with apparatus and in the reading text.\\else Our own notes appear as footnotes, including in the reading text; those based on his observations end with ``(after a note by F. Orgogozo)''.\\fi{}",
+    "count": 1
+   },
+   {
+    "old": "V bis, p. 138 reproduces the printed argument in every form, with a separate note identifying the gap.",
+    "new": "V bis, p. 138 reproduces the printed argument in every form\\ifSGAdiplomatic\\else, with a separate note identifying the gap\\fi.",
+    "count": 1
+   },
+   {
+    "old": "Build by GPT-6 Astra (OpenAI, ChatGPT Pro mode)\\par",
+    "new": "Completion by GPT-6.0 Astra (OpenAI), ChatGPT Pro mode\\par Release build by Claude Opus 5.5 (Anthropic) at effort high\\par",
+    "count": 1
+   },
+   {
+    "old": "Recorded AI work includes OpenAI Codex (GPT-5.6 Sol: translation; GPT-6 Astra: corrections and assembly), Claude Opus 5.5 (Anthropic), and GPT-6.1 Sol (OpenAI API). Claude Opus 5.5, effort high, and GPT-6.1 Sol, reasoning effort max, performed the scan check of 11 November 2026. GPT-6 Astra assembled the first readers on 12 November 2026; GPT-6 Astra (OpenAI, ChatGPT Pro mode) performed the present verification on 29 November 2026.",
+    "new": "Recorded AI work: the English translation, the source-keeping edits and the first corrected layer of the French by OpenAI Codex, mostly GPT-5.6 Sol at reasoning effort max with ultra enabled; the scan check of 11 November 2026 by Claude Opus 5.5 (Anthropic) at effort high and GPT-6.1 Sol (OpenAI API) at reasoning effort max; the port of its corrections to the English, 12 November 2026, by GPT-6.1 Sol (OpenAI API) at reasoning effort high, reviewed by Claude Opus 5.5 at effort max; the first readers, 12 November 2026, and the present verification, 29 November 2026, by GPT-6.0 Astra (OpenAI), ChatGPT Pro mode.",
+    "count": 1
+   },
+   {
+    "old": "This build is credited to GPT-6 Astra (OpenAI, ChatGPT Pro mode), 29 November 2026.",
+    "new": "These readers were rebuilt for release by Claude Opus 5.5 (Anthropic) at effort high, which brought the lines and formulas that ran into the margin back into the page, in the markup only, and left our notes out of the diplomatic form; checked by Claude Opus 5.5 at effort max, 29 November 2026.",
+    "count": 1
+   }
+  ]
+ }
+}

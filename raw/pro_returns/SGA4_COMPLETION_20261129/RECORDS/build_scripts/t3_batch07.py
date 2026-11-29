@@ -1,0 +1,33 @@
+from t3_scan_records import *
+def review(id,a,b):return r'\SGAReview{'+id+'}{'+a+'}{'+b+'}'
+def fix(id,l,p,o,n,e=None,prefix=600):patch(id,l,p,o,n,expected=e,prefix=prefix)
+def app(id,pr,r):decide(id,'apparatus only',pr,'Existing protected apparatus retained',r,apparatus=True,en_effect='The corresponding English apparatus is preserved; the scan reading is recorded.')
+def om(id,pr,co,r,en='English receives the same print/corrected distinction.'):
+ decide(id,'a misprint of the print, corrected',pr,co,r,True,en_effect=en)
+app('DP0509','à se reporter à 1.18.','The footnote contains no la remarque before the number. The divergent recorded variant is protected and retained.')
+om('OM-SOL-0852','l’image … est nul','l’image … est nulle','The adjective refers to the feminine noun image, whose gender is not affected by the intervening troisième terme.',en='English zero has no gender distinction.')
+fix('OM-SOL-0852','FR',185,'troisième terme est nul.','troisième terme est '+review('OM-SOL-0852','nul','nulle')+'.',2)
+app('DP0510','supposer SGA 1 II 1.1 que g','The scan has no enclosing parentheses around this reference. The existing protected punctuation variant remains unchanged.')
+app('DP0511',r'\mathcal O_{\widetilde Y}','The small handwritten tilde over the subscript Y is visible in the scan. The protected source variant records an untilded first reading and is retained as supplied.')
+app('DP0512',r'A=\Gamma(\widetilde Y,\mathcal O_{\widetilde Y})','Both Ys carry handwritten tildes. The existing protected variants are retained, with this corrected account of the print.')
+app('DP0513','excellent EGA IV 7.8.3 (iii), 7.8.6 (i), donc','The scan has no enclosing pair of parentheses around the whole reference. The individual subclause parentheses are present. Protected apparatus remains unchanged.')
+om('OM-SOL-0856',r'\Spec A_\alpha\{t\} sur \Spec A',r'\Spec A_\alpha\{t\} sur \Spec A_\alpha','The specified point ybar_alpha lies on Spec A_alpha, as the immediately preceding clause states. The fiber at that point is therefore taken over Spec A_alpha.')
+fix('OM-SOL-0856','FR',195,r'$\Spec A$ en~$\bar{y}_{\alpha}$',r'$\Spec '+review('OM-SOL-0856','A',r'A_{\alpha}')+r'$ en~$\bar{y}_{\alpha}$',1)
+fix('OM-SOL-0856','EN',195,r'over $\Spec A_\alpha$ at $\bar y_\alpha$',r'over $\Spec '+review('OM-SOL-0856','A',r'A_\alpha')+r'$ at $\bar y_\alpha$',1)
+app('DP0514','The upper arrow is labelled i; no hat is discernible','The top diagram label looks like the bottom plain i, while the later direct image explicitly has a hat. The tiny scan mark leaves residual uncertainty; no protected diagram label is altered.')
+om('OM-SOL-0859',r'\Oo_{U′}-algèbres définissant U′',r'\Oo_U-algèbres définissant U′','The sheaf C is defined as the restriction to U of the algebra defining X′ over X, and i_* subsequently takes this sheaf from U to X. Its coefficient sheaf must therefore be O_U.')
+fix('OM-SOL-0859','FR',201,r'$\Oo_{U\'}$-algèbres',r'$\Oo_{U}$-algèbres',0) if False else None
+fix('OM-SOL-0859','FR',201,r"$\Oo_{U'}$-algèbres définissant",'$'+review('OM-SOL-0859',r"\Oo_{U'}",r'\Oo_U')+'$-algèbres définissant',1)
+fix('OM-SOL-0859','EN',201,r'$\Oo_U$-algebras defining', '$'+review('OM-SOL-0859',r"\Oo_{U'}",r'\Oo_U')+'$-algebras defining',1)
+decide('DP0515','neither: page-cut issue, complete text retained','Page 207 starts with section 1','The preceding chapter and author material is retained','The scan begins with the section heading. Its marker already follows that heading; the chapter and author belong to the preceding page and are not extra text to delete.',en_effect='The English chapter and author are likewise retained; missing-page restoration is coordinated separately.')
+decide('DP0516','reading B: printed equals sign, corrected colon',r'g=\Spec(K)→\Spec(k)',r'g:\Spec(K)→\Spec(k)','The two horizontal strokes of the equals sign are clear. The parallel definitions of f, f′ and g′ all use a colon, so the intended morphism declaration uses a colon.',True,en_effect='Represent the same equals/colon distinction in English.')
+for l,e in [('FR',2),('EN',1)]:fix('DP0516',l,212,r'g:\Spec(K)',r'g'+review('DP0516','=',':')+r'\Spec(K)',e)
+app('DP0517','(XV 2.1, 1.11 (ii))','The scan prints XV only once. The explicit external-reference macros remain protected and unchanged.')
+decide('DP0518','neither: complete word retained across page cut','re- at the end of page 225; vêtement at the start of page 226','revêtement','Both scans show the single word split by the page boundary. The masters already contain the complete word, so no duplicate fragment is inserted.',en_effect='English already contains the corresponding complete word covering.')
+om('OM-SOL-0873','les fibres géométriques … sont 1-asphérique','les fibres géométriques … sont 1-asphériques','The adjective agrees with the plural subject fibres.',en='English aspherical is already grammatically correct.')
+fix('OM-SOL-0873','FR',225,'sont $1$-asphérique pour','sont $1$-'+review('OM-SOL-0873','asphérique','asphériques')+' pour',2)
+om('OM-SOL-0874',r'\bar U_m=\widetilde U',r'\widetilde U_m=\widetilde U','The finite stages are denoted U-tilde_m throughout this paragraph; U-bar denotes their limit. At m=1 it is the finite stage that equals U-tilde.')
+fix('OM-SOL-0874','FR',225,r'$\bar{U}_m=\widetilde{U}$','$'+review('OM-SOL-0874',r'\bar{U}_m',r'\widetilde{U}_m')+r'=\widetilde{U}$',1)
+fix('OM-SOL-0874','EN',225,r'$\widetilde{U}_m=\widetilde{U}$','$'+review('OM-SOL-0874',r'\bar{U}_m',r'\widetilde{U}_m')+r'=\widetilde{U}$',1)
+for id in ['DP0519','DP0520','DP0521','DP0522']:
+ decide(id,'neither: page-cut issue, complete formula retained',r'(R^qg_{cl*})j_!F ≃ (R^q\bar g_{cl*})\bar j_!\bar F,','Complete formula retained before the page-236 marker','The entire classical comparison display is at the foot of page 235; page 236 begins d’où 4.2. Both masters already contain the whole display in that order. The supplied excerpt boundaries do not justify inserting or deleting text.',en_effect='The English formula and its following proof conclusion are complete and retained.')

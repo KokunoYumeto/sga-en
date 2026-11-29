@@ -1,0 +1,11 @@
+from t3_scan_records import *
+def ro(id,printed,adopted,reason):
+ decide(id,'apparatus only: print verified',printed,adopted,reason,False,'Existing protected editorial treatment retained.',True)
+ro('OM-SOL-0814','une section alpha de D_i','Existing alpha / bar-alpha pair','The scan has unbarred alpha here and barred alpha in the subsequent correspondence. The proposed distinction is already present in the protected English pair.')
+ro('OM-SOL-0815','Puisque f_*G est constructible','Existing f_*C correction retained','The scan has G. The displayed boundary has source f_*C^alpha, so G is the wrong sheaf. The existing paired correction names C; its constructible twist is the source needed. The exact existing pair is retained rather than replaced by the report’s C^alpha wording.')
+ro('OM-SOL-0816','IX 2.8','Existing reference retained','The print cites IX 2.8. English records the proposed IX 2.4 (i) in an existing paired reference, which is left unchanged.')
+decide('OM-SOL-0817','applied as accepted: existing correction verified','Untwisted F-bar in the lower exact sequence','F-bar^alpha in the twisted sequence','The lower printed sequence omits all three alpha superscripts although the following sentence calls it the twisted sequence. The French corrected branch and protected English pair already supply all three; diplomatic forms retain print.',True,'Existing English pair already supplies the correction.')
+ro('OM-SOL-0818','IX 2.15 (i)','Existing reference retained','The scan prints 2.15 (i); the replacement 2.14 (i) is already recorded in the protected English reference.')
+ro('OM-SOL-0820','IX 2.15, first occurrence','Existing reference retained','The first reference in section 1.11 visibly reads IX 2.15. Its existing 2.14 correction is protected.')
+ro('OM-SOL-0821','IX 2.15, second occurrence','Existing reference retained','The reference used to construct the resolution again prints IX 2.15. The protected correction to 2.14 is retained.')
+ro('OM-SOL-0822',r'E_2^{p,q}=H^q((R^qf_*)G^\bullet)',r'Existing H^q / H^p pair','The scan prints q twice. The cohomological degree of the complex is p in the displayed bidegree; the existing English pair supplies p and is preserved.')

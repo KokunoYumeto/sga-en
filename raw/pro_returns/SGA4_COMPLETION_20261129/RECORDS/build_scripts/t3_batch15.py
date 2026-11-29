@@ -1,0 +1,27 @@
+from t3_scan_records import *
+decide('DP0621','correct-print-misprint',r'M=\mathcal A',r'M=\mathcal B','The print has A. Restriction of scalars is obtained from Hom_B(B,K), so the regular B-module is the required specialization.',True)
+for l,n in [('FR',2),('EN',1)]:patch('DP0621',l,575,r'$M=\mathcal{B}$',r'$M=\SGAReview{DP0621}{\mathcal A}{\mathcal B}$',n)
+decide('OM-SOL-1312','protected-existing-correction',r'B=f^*A=M',r'B=g^*A=M','The scan has f; the corrected branch already uses the base-change arrow g, and this editorial correction is preserved.',apparatus=True)
+decide('DP0622','transcription-correction',r"R{g'}^!Rf_!",r"R{g'}^!Rf_!",'The right-hand g in (3.1.13.2) visibly carries a prime, matching the bottom arrow in the preceding square.',False,'Restore the prime in both languages.')
+for l,n in [('FR',2),('EN',1)]:patch('DP0622',l,576,r'\longrightarrow Rg^{!} Rf_{!}',r"\longrightarrow R{g'}^{!} Rf_{!}",n)
+decide('DP0623','transcription-correction',r'f_\Gamma\gamma=f',r'f_\Gamma\gamma=f','The print clearly has two straight horizontal strokes, not an isomorphism symbol.',False,'Restore equality in both languages.')
+for l,n in [('FR',2),('EN',1)]:patch('DP0623',l,578,r'$f_{\Gamma}\gamma\simeq f$',r'$f_{\Gamma}\gamma=f$',n)
+decide('DP0624','protected-existing-correction',r'\varphi_!',r'\varphi_!','The print places the support mark in the subscript. The existing corrected French branch and English already contain this reading; preserve the editorial variant.',apparatus=True)
+decide('OM-SOL-1317','protected-existing-correction','objets ... relatif','objets ... relatifs','The plural agreement correction is already present in the corrected French branch. The scan confirms the singular print reading.',apparatus=True)
+decide('OM-SOL-1318','protected-existing-correction',r"K''(U,V,\varphi))",r"K''(U,V,\varphi)",'The scan has an unmatched extra closing parenthesis. Existing French and English correction variants are preserved.',apparatus=True)
+decide('DP0625','restore-print-reading','t','t','The unindexed t is legible and unambiguous from the immediately preceding definition; it is not a demonstrated mathematical misprint.',False,'Restore the unindexed name.')
+patch('DP0625','FR',583,'$t_f$ est encore défini','$t$ est encore défini',2)
+patch('DP0625','EN',583,'$t_f$ is still defined','$t$ is still defined',1)
+decide('DP0626','protected-existing-addition','definition of t','Existing t/t_f editorial variant','The print again has t without a subscript. Unlike the previous occurrence, the masters encode an existing editorial variant here, which is preserved.',apparatus=True)
+decide('DP0627','transcription-correction','corps algébriquement clos k','corps algébriquement clos k','The print has no comma before the field name k. Removing the intrusive comma restores the noun phrase.',False,'English already has the correct noun phrase.')
+patch('DP0627','FR',586,'algébriquement clos, $k$, $X$','algébriquement clos $k$, $X$',2)
+for id in ['DP0628','DP0630']:
+ decide(id,'restore-missing-summary','Seven-item Sommaire','Seven-item summary restored by main missing-page workstream','All seven entries are visible on the image. Bilingual insertion is owned by the main missing-page workstream to avoid duplicate patches.',False,'Translate all seven entries in main insertion.')
+decide('DP0629','transcription-correction','par M. Artin','par M. Artin','The author line explicitly contains par.',False,'Insert by in English.')
+patch('DP0629','FR',588,'\\begin{center}\nM. Artin','\\begin{center}\npar M. Artin',2,1200)
+patch('DP0629','EN',588,'\\begin{center}\nM. Artin','\\begin{center}\nby M. Artin',1,4000)
+for id,pr in [('DP0631','codimension 1'),('DP0632','dimension 2')]:
+ decide(id,'protected-reference-markup',pr,pr,'The scan uses a numerical dimension, not a section reference. The visible text matches; the erroneous link target is recorded, while existing reference markup remains protected.',apparatus=True)
+decide('OM-SOL-1321','protected-existing-correction','Y=X-U',"Y=X'-U",'The scan omits the prime. The corrected French branch and English already take the boundary in the resolved scheme X prime; preserve the existing correction.',apparatus=True)
+for id in ['DP0633','DP0634']:
+ decide(id,'protected-reference-markup','[3] 1.4','Existing citation and reference markup','Both printed occurrences refer to section 1.4 of bibliography item [3]. The edition links to this exposé instead; record the target issue without altering protected citation/reference markup.',apparatus=True)

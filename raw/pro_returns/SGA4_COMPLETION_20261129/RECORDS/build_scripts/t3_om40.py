@@ -1,0 +1,11 @@
+from t3_scan_records import *
+def ro(i,p,a,r):decide(i,'record-only; explicit task restriction',p,a,r,False,'Supplied English editorial material retained under the record-only instruction.',True)
+ro('OM-SOL-1154',"N_{X'/X}","N_{X/X'}",'The first norm has its source and target reversed in the scan. The finite flat map on p441 runs from X to X-prime; preserve the explicit record-only pair.')
+ro('OM-SOL-1155',"N_{X'/X}","N_{X/X'}",'The second norm repeats the same reversed source and target in the expression for Q-prime. It is the norm for the same finite flat map X to X-prime; preserve the record-only pair.')
+ro('OM-SOL-1156',"det_S(phi-prime,P)","det_S(phi-prime,P-prime)",'In the second determinant the scan omits the prime on P. The definitions and next displayed equality require the direct-image module P-prime. Record-only as instructed.')
+i='OM-SOL-1157';decide(i,'confirmed printed misprint',r'\varphi replaced by \det u',r'u replaced by \det u','The last reduction prints phi as the variable being replaced by det u. The asserted identity compares phi acting on cokernels of u, so after replacing M by the rank-one structure sheaf it is the endomorphism u that becomes multiplication by det u; phi remains the tested function.',True,'Correct the same variable in the concluding reduction.',True)
+patch(i,'FR',442,r'et $\varphi$ par $\det u$',r'et $\SGAReview{'+i+r'}{\varphi}{u}$ par $\det u$',expected=2)
+patch(i,'EN',442,r'and $\varphi$ by $\det u$',r'and $\SGAReview{'+i+r'}{\varphi}{u}$ by $\det u$',expected=1)
+ro('OM-SOL-1158','6.3.4.3','6.3.4.2','The scan prints 6.3.4.3 after the canonical section t. Record the printed locator and preserve the supplied corrected cross-reference.')
+ro('OM-SOL-1160',r'u_n\in\Sym^n_S(T)',r'u_n\in G(\Sym^n_S(T))','The scan omits G around the symmetric-power scheme. The preceding construction descends a G-valued section, and the following pullback t-star requires such a section. Preserve the record-only insertion.')
+ro('OM-SOL-1161','f and g of constant ranks n and m','g and h of constant ranks n and m','After f=gh the scan assigns the ranks to f and g. The diagram factors through the n-th symmetric power of S-prime and the m-th symmetric power of S-double-prime over S-prime, identifying g and h. Record-only as instructed.')

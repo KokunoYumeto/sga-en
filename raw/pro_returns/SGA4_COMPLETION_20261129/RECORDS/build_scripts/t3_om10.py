@@ -1,0 +1,11 @@
+import sys
+sys.path.insert(0,'SGA4_COMPLETION/build_scripts')
+from t3_scan_records import *
+decide('OM-SOL-0855','record-only; printed reference blank retained','blank after en vertu de','printed blank; proposed IV 9.5.4 recorded only','The scan leaves a blank before the comma. The record-only instruction protects this editorial location; retain the blank in both bodies and record the suggested reference without inserting it.',False,'English likewise retains the blank.',True)
+decide('OM-SOL-0858','confirmed print misprint','p.g.c.d.','p.p.c.m.','The scan says greatest common divisor. To kill every tame inertia group by adjoining an s-th root, s must be divisible by every inertia order. Their least common multiple has that property and still divides the order of G as stated.',True,'English already says least common multiple; restore the printed alternative through the review switch.',True)
+patch('OM-SOL-0858','FR',198,'soit $s$ le p.g.c.d. des ordres',r'soit $s$ le \SGAReview{OM-SOL-0858}{p.g.c.d.}{p.p.c.m.} des ordres')
+patch('OM-SOL-0858','EN',198,'let $s$ be the least common multiple of',r'let $s$ be the \SGAReview{OM-SOL-0858}{greatest common divisor}{least common multiple} of',1)
+decide('OM-SOL-0860','confirmed print misprint','encore universellement 0-acyclique','encore universellement localement 0-acyclique','The scan omits localement. The proof applies the local acyclicity criterion for an arbitrary open immersion after base change, so the preserved hypothesis is universal local acyclicity; universal global acyclicity is stronger and not the stated hypothesis.',True,'Insert locally in corrected English only.',True)
+patch('OM-SOL-0860','FR',208,r'encore universellement $0$-acyclique',r'encore universellement \SGAReview{OM-SOL-0860}{}{localement }$0$-acyclique')
+patch('OM-SOL-0860','EN',208,r'again universally $0$-acyclic',r'again universally \SGAReview{OM-SOL-0860}{}{locally }$0$-acyclic',1)
+decide('OM-SOL-0861','report rejected; scan already has proposed reading','VII 5','VII 5','The scan prints VII 5, with all three strokes visible, and both masters point to VII section 5. The report misread the volume numeral; no textual change is required.',False,'English already agrees.',False)

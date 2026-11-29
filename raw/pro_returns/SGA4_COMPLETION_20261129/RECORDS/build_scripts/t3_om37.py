@@ -1,0 +1,7 @@
+from t3_scan_records import *
+def ro(i,p,a,r):decide(i,'record-only; explicit task restriction',p,a,r,False,'Supplied English editorial material retained under the record-only instruction.',True)
+i='OM-SOL-1132';decide(i,'confirmed printed misprint',r'f_{1*}f_i^*',r'f_{i*}f_i^*','The enlarged scan confirms numeral 1, distinct from the dotted i beside it, in the direct-image subscript of the decomposition sum. Each summand uses its own map f_i.',True,'Mark the silently corrected subscript i as distinct from printed 1.',True)
+for l in ['FR','EN']:patch(i,l,420,r'\bigoplus_{i\neq 0} f_{i\ast}f_{i}^{\ast}',r'\bigoplus_{i\neq 0} \SGAReview{'+i+r'}{f_{1\ast}}{f_{i\ast}}f_{i}^{\ast}',expected=2 if l=='FR' else 1)
+ro('OM-OPUS-0210',r'un isomorphismes; f_!f^*\Ff',r'un isomorphisme; f_!f^*\Ff|U','Both the extra final s and the missing target restriction are visible in 6.2.2(ii). The source is a sheaf on U, so the target must be restricted as in 6.2.1.1. Both changes are explicitly record-only; the restriction duplicates OM-SOL-1134.')
+ro('OM-SOL-1134',r'f_!f^*\Ff',r'f_!f^*\Ff|U','The target of tau in 6.2.2(ii) lacks the U restriction visible on its source and in the construction on p420. Record-only as instructed; also covered by OM-OPUS-0210.')
+ro('OM-SOL-1140','F: exact sequence','E: exact sequence','The sequence is named F in the scan while the following sentence takes endomorphisms of E. The supplied F/E pair reconciles the notation and remains unchanged under the record-only instruction.')

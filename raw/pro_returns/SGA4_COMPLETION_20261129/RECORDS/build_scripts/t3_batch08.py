@@ -1,0 +1,51 @@
+from t3_scan_records import *
+def review(id,a,b):return r'\SGAReview{'+id+'}{'+a+'}{'+b+'}'
+def fix(id,l,p,o,n,e=None,prefix=600):patch(id,l,p,o,n,expected=e,prefix=prefix)
+def app(id,pr,r):decide(id,'apparatus only',pr,'Existing protected apparatus retained',r,apparatus=True,en_effect='The English protected apparatus is retained; the scan reading is documented.')
+def d(id,pr,co,r,en='The same transcription repair is made in English.'):
+ decide(id,'reading A',pr,co,r,en_effect=en)
+def om(id,pr,co,r,en='The same print/corrected distinction is represented in English.'):
+ decide(id,'a misprint of the print, corrected',pr,co,r,True,en_effect=en)
+d('DP0523',r'(R^p b_{cl*})(R^q a_{cl*})',r'(R^p b_{cl*})(R^q a_{cl*})','The bottom-left term visibly has a closing parenthesis before the second opening parenthesis; the two derived functors are separately delimited.')
+old=r'(R^{p}b_{\text{cl}\ast}(R^{q}{a_{\text{cl}\ast}}))';new=r'(R^{p}b_{\text{cl}\ast})(R^{q}{a_{\text{cl}\ast}})'
+fix('DP0523','FR',237,old,new,2);fix('DP0523','EN',237,old,new,2)
+for id in ['DP0524','DP0525']:
+ app(id,'(VIII 5.5 et 5.8)','The scan prints VIII once for the two reference numbers; the repeated external-reference macros are protected and retained.')
+app('OM-SOL-0877','IX 7.7','The scan clearly prints IX 7.7, while the corrected branch points to IX5.7. This reference is protected; the present check documents the printed number without changing the editor’s target.')
+app('OM-SOL-0878','IX 2.15','The printed reference is IX2.15. The corrected branch’s target IX2.14 is protected and retained; the scan reading is recorded independently.')
+d('DP0526','par P. Deligne (*)','par P. Deligne with the existing footnote call','Both par and the footnote symbol are visible in the author line. The corresponding original footnote text is already present.',en='Restore by and the existing footnote call in English.')
+fix('DP0526','FR',252,'\nP. Deligne ','\npar P. Deligne'+r'\footnotemark[1] ',2,prefix=1500)
+fix('DP0526','EN',252,'\nP. Deligne\n','\nby P. Deligne'+r'\footnotemark[1]'+'\n',1,prefix=1500)
+om('OM-SOL-0881','de printemps 1964','du printemps 1964','The date modifies the oral lectures and requires the contracted article du before printemps.',en='English spring 1964 is already correct.')
+fix('OM-SOL-0881','FR',252,'(de printemps 1964)','('+review('OM-SOL-0881','de','du')+' printemps 1964)',2)
+d('DP0527',r'\psi',r'\psi','The handwritten symbol is a small psi with a descender in its introductory occurrence, the product index, and the prose. Use that notation consistently in the ordinary text.',en='Normalize the corresponding ordinary English occurrences; protected sign-correction formulas remain unchanged.')
+# Limit notation repairs to the ordinary definition and prose, outside the protected sign formula.
+for old in [r'$\Psi:I\rightarrow J$',r'\prod_{\Psi(i)=j}',r'$\Psi$']:
+ fix('DP0527','FR',266,old,old.replace(r'\Psi',r'\psi'),2)
+ fix('DP0527','EN',266,old,old.replace(r'\Psi',r'\psi'),1)
+om('OM-SOL-0896','covariants … et contravariant','covariants … et contravariants','Both adjectives describe the plural multifoncteurs.',en='English variance adjectives have no corresponding agreement distinction.')
+fix('OM-SOL-0896','FR',266,'et contravariant en les autres','et '+review('OM-SOL-0896','contravariant','contravariants')+' en les autres',2)
+app('OM-SOL-0897',r'\rho^k=\prod_i\eta_i^{k_i}; \eta_i=-1 when both variances are negative','The scan prints the product of the individual signs, with no quadratic cross-term. The supplied correction is a substantive existing sign-formula apparatus; it is recorded and retained without claiming that the scan proves the replacement formula.')
+d('DP0528',r'F=(F^n,d^n)_{n∈Z}',r'F=(F^n,d^n)_{n∈Z}','The first defining display has a plain F with no raised dot. The later 1.1.12 display clearly has a dot. Restoring this local difference does not alter those later occurrences.')
+fix('DP0528','FR',270,'Soit\n\\[\nF^{\\bigdot}','Soit\n\\[\nF',2)
+fix('DP0528','EN',270,'Let\n\\[\nF^{\\bigdot}','Let\n\\[\nF',1)
+app('OM-SOL-0900',r'(X_n)_{n∈Z}','The introductory family uses subscripts, while the defining Hom formulas immediately below use superscripts. The source’s protected normalization to X^n is retained.')
+om('OM-SOL-0901',r'd^n=d^n',r'd^n=d_n','The generator of Hom(X^n,X^{n+1}) was just named d_n. The differential of D must be that generator, rather than the tautological self-equality printed here.')
+fix('OM-SOL-0901','FR',270,r'$d^{n}=d^{n}$',r'$d^{n}='+review('OM-SOL-0901',r'd^{n}',r'd_n')+'$',2)
+fix('OM-SOL-0901','EN',270,r'$d^{n}=d_n$',r'$d^{n}='+review('OM-SOL-0901',r'd^{n}',r'd_n')+'$',1)
+for id,num,start in [('DP0529','1.1.12.2',r'\Hom(F^{n}(A),B)'),('DP0530','1.1.12.3',r'\Hom^{\bigdot}(F^{\bigdot}(K),L)')]:
+ d(id,'('+num+')','('+num+')','The equation number is printed at the left of its displayed formula but is absent from the unnumbered equation environment.')
+ for l,e in [('FR',2),('EN',1)]:fix(id,l,271,'\\begin{equation*}\n'+start,'\\begin{equation*}\n'+r'\tag{'+num+'}\n'+start,e)
+d('DP0531',r'F_{\bigdot}',r'F_{\bigdot}','The low dot belongs to the complex notation; it is not punctuation after the mathematical F. The following differential uses the same lower dot.',en='English already has the correct subscript dot.')
+fix('DP0531','FR',271,'$F$. le complexe',r'$F_{\bigdot}$ le complexe',2)
+d('DP0532','et','et / and','The word between the two defining equations is et, not avec.')
+fix('DP0532','FR',271,r'X^{-n}\quav ',r'X^{-n}\quad\text{et}\quad ',2)
+fix('DP0532','EN',271,r'X^{-n}\quav ',r'X^{-n}\quad\text{and}\quad ',1)
+app('OM-SOL-0902',r'\Hom(K,F_{\bigdot}(L))','The right-hand Hom has no raised dot in (1.1.12.3), unlike the left-hand Hom. The source’s protected addition of the dot is retained, documenting that the print omits it.')
+app('DP0533',r'(A_i)\mapsto F(A_i^+)','The upper diagram label has a clear assignment arrow with a vertical tail. The source’s isomorphism-arrow first reading belongs to protected apparatus and is retained as supplied.')
+om('OM-SOL-0904','des foncteurs pleinement fidèle','des foncteurs pleinement fidèles','The adjective agrees with the plural noun foncteurs.',en='English fully faithful functors is already correct.')
+fix('OM-SOL-0904','FR',273,'pleinement fidèle de','pleinement '+review('OM-SOL-0904','fidèle','fidèles')+' de',2)
+d('DP0534',r"(A''_1,(A_i))",r"(A''_1,(A_i))",'A magnified crop shows a dotted i in the inner family, distinct from the numeral 1 beneath A-double-prime. This is a transcription repair, not a print misprint.',en='English already has the inner index i.')
+fix('DP0534','FR',274,r"(A''_1, (A_1))",r"(A''_1, (A_i))",2)
+om('OM-SOL-0905','la définition qu’on en a donné','la définition qu’on en a donnée','The preceding direct object définition is feminine singular, requiring donnée.',en='The English past participle given has no agreement distinction.')
+fix('OM-SOL-0905','FR',274,"la définition qu'on en a donné ici","la définition qu'on en a "+review('OM-SOL-0905','donné','donnée')+' ici',2)

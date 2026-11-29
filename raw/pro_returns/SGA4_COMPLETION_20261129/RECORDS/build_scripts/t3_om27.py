@@ -1,0 +1,6 @@
+from t3_scan_records import *
+def ro(i,p,a,r):decide(i,'record-only; protected editorial material retained',p,a,r,False,'Exact supplied English pair retained.',True)
+ro('OM-SOL-1048',"j'_{!}({f'}^*L\\otimes {g'}^*K)","j'_{!}({f'}^*L\\overset{\\LL}{\\otimes}{g'}^*K)",'The second functor in the opening paragraph has an ordinary tensor in print. Its derived tensor is visible in the resulting displayed formula 5.2.2.1; retain the protected operator pair.')
+ro('OM-SOL-1049',"X'_2","X'",'The scan prints X-prime with subscript 2. Restricting the extension-by-zero maps to their common open X-prime is the claimed trivial check. The existing protected pair instead adds a bar to X-prime_2; retain that exact human pair and record the proposed open-subscheme correction only.')
+ro('OM-SOL-1055',r'\dim(\bar X)=\dim(X)\le D',r'\dim(\bar X)=\dim(X)\le d','The scan uses upper-case D once although the hypothesis and vanishing bound use lower-case d. Retain the supplied case pair.')
+ro('OM-SOL-1056',r'L_{\ast}',r'L^{\ast}','The final paragraph visibly places the star below L in its second mention, while the resolution introduced above has the star as superscript. Retain the protected placement pair.')

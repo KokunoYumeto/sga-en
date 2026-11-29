@@ -1,0 +1,10 @@
+from t3_scan_records import *
+def ro(i,p,a,r):decide(i,'record-only; protected editorial material retained',p,a,r,False,'Exact supplied English markup retained.',True)
+i='OM-SOL-1109';decide(i,'confirmed printed misprint',r'X_{\bar\eta} de X sur S',r"X'_{\bar\eta} de X' sur S",'Both occurrences lack a prime in the scan. The preceding projections distinguish X over k from its lifting X-prime over S; the geometric generic fiber is therefore that of X-prime.',True,'Restore both missing primes with paired print/corrected readings.',True)
+patch(i,'FR',406,r'$X_{\bar{\eta}}$ de $X$ sur',r"$\SGAReview{"+i+r"}{X_{\bar{\eta}}}{X'_{\bar{\eta}}}$ de $\SGAReview{"+i+r"}{X}{X'}$ sur",expected=2)
+patch(i,'EN',406,r'$X_{\bar{\eta}}$ of $X$ over',r"$\SGAReview{"+i+r"}{X_{\bar{\eta}}}{X'_{\bar{\eta}}}$ of $\SGAReview{"+i+r"}{X}{X'}$ over",expected=1)
+ro('OM-SOL-1110',r'k^k',r'k^n','The top horizontal arrow of 5.5.27.1 prints k to the k; the degree-n divided powers and the lower arrow fix the exponent n. Preserve the supplied complete diagram pair.')
+i='OM-SOL-1112';decide(i,'confirmed printed omission',r'H^i vanish without qualification',r'H^i vanish for i\ne0','The scan omits the restriction on i. The immediately preceding displayed equalities place nonzero Z/ell in degree zero, and the following sentence identifies the map on H^0, so only nonzero degrees vanish.',True,'Mark the English nonzero-degree qualifier as supplied.',True)
+patch(i,'FR',408,'Les $H^{i}$ des deux membres',r'Les $H^{i}$\SGAReview{'+i+r'}{}{ ($i\ne0$)} des deux membres',expected=2)
+patch(i,'EN',408,'therefore vanish in nonzero degrees,',r'therefore vanish\SGAReview{'+i+r'}{}{ in nonzero degrees},',expected=1)
+ro('OM-SOL-1113',r'p:X\longrightarrow X',r'p:X\longrightarrow S','The quasi-projective morphism has target X in the scan, although all ensuing relative products and symmetric powers are taken over S. The exact supplied pair is retained.')

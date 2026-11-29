@@ -1,0 +1,11 @@
+from t3_scan_records import *
+def ro(i,p,a,r):decide(i,'record-only; protected editorial material retained',p,a,r,False,'Exact supplied English markup retained.',True)
+i='OM-SOL-1092';decide(i,'confirmed printed misprint',r'L\Gamma^n u_*K',r'L\Gamma^n_{\ext}u_*K','The term immediately after gamma lacks the ext subscript in the scan. Both its source and the following ordinary divided power are the external functor, fixing the omitted subscript.',True,'Mark the already-supplied external subscript as a print/corrected distinction.',True)
+patch(i,'FR',392,r'L\Gamma^{n}u_{\ast}K\rightarrow',r'\SGAReview{'+i+r'}{L\Gamma^{n}u_{\ast}K}{L\Gamma^{n}_{\ext}u_{\ast}K}\rightarrow',expected=2)
+patch(i,'EN',392,r'L\Gamma^{n}_{\ext}u_{\ast}K\rightarrow',r'\SGAReview{'+i+r'}{L\Gamma^{n}u_{\ast}K}{L\Gamma^{n}_{\ext}u_{\ast}K}\rightarrow',expected=1)
+i='OM-SOL-1093';decide(i,'confirmed printed misprint',r'D^+(\Sym_S(Y),\Aa)',r'D^+(\Sym^n_S(Y),\Aa)','The proposition prints the symmetric-power space without n. Every vertex and the direct-image morphism in the displayed diagram are on its degree-n symmetric power.',True,'Mark the English n as a supplied correction.',True)
+patch(i,'FR',393,r'D^{+}(\Sym_{S}(Y),\Aa)',r'D^{+}(\SGAReview{'+i+r'}{\Sym_{S}(Y)}{\Sym^{n}_{S}(Y)},\Aa)',expected=2)
+patch(i,'EN',393,r'D^{+}(\Sym^n_S(Y),\Aa)',r'D^{+}(\SGAReview{'+i+r'}{\Sym_S(Y)}{\Sym^n_S(Y)},\Aa)',expected=1)
+ro('OM-SOL-1096',"5.5.13.5 (iv'), (v'), (vi')", "5.5.14.4 (iv'), (v'), (vi')",'The scan gives 5.5.13.5 in the compatibility paragraph. The exact supplied corrected cross-reference is preserved; this record confirms the printed locator.')
+ro('OM-SOL-1098',r'\Sym^n_S(g)^*R\Sym^n_S(u_!)',r'\Sym^n_S(g)^*R\Sym^n_S(u)_!L\Gamma^n_{\ext}','The bottom left vertex of the p397 diagram both encloses the shriek inside the symmetric-power argument and omits the external divided-power functor. The protected full-diagram correction is retained.')
+ro('OM-SOL-1099',"R\\Sym^n_S(u')_!{g'}^*L\\Gamma^n_{\\ext}","R\\Sym^n_S(u')_!\\Sym^n_S(g')^*L\\Gamma^n_{\\ext}",'The bottom central vertex uses g-prime-star directly in the scan. The external divided power lives on the symmetric-power space, so pullback must use Sym^n(g-prime). Both existing human diagram alternatives retain the shorter expression; preserve their exact text and record this further correction only.')

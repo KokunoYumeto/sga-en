@@ -1,0 +1,25 @@
+import sys
+sys.path.insert(0,'SGA4_COMPLETION/build_scripts')
+from t3_scan_records import *
+def ro(id,printed,adopted,reason):
+ decide(id,'record-only; protected editorial material retained',printed,adopted,reason,False,'Existing paired English reading retained.',True)
+def corr(id,printed,adopted,reason):
+ decide(id,'confirmed print misprint',printed,adopted,reason,True,'Use the same printed/corrected distinction in English.',True)
+corr('OM-OPUS-0183',r'Y\to X_S\otimes_K K\prime',r'Y\to X_s\otimes_K K\prime','The scan uses a capital S in the final fiber expression. The generic point was named s, and the preceding normalization is explicitly over the fiber X_s; restore the lowercase index in corrected forms.')
+patch('OM-OPUS-0183','FR',154,r'Y\rightarrow X_s \otimes_K K\prime'.replace('K\\prime',"K'"),r'Y\rightarrow \SGAReview{OM-OPUS-0183}{X_S}{X_s} \otimes_K K\prime'.replace('K\\prime',"K'"),2)
+patch('OM-OPUS-0183','EN',154,r'Y\rightarrow X_s\otimes_KK\prime'.replace('K\\prime',"K'"),r'Y\rightarrow \SGAReview{OM-OPUS-0183}{X_S}{X_s}\otimes_KK\prime'.replace('K\\prime',"K'"),1)
+ro('OM-SOL-0824','VI 1.6','VI 1.6; existing alternative VI 5.1 and VII 3.3 retained','The opening scan reference is VI 1.6. The supplied English has an exact protected reference pair; this record does not alter it or independently claim verification of the alternative targets.')
+corr('OM-SOL-0825','et un morphisme fini surjectif, un morphisme lisse et projectif','et un morphisme lisse et projectif','The scan repeats an unattached finite-surjective morphism before the smooth projective morphism. The sentence separately supplies the finite surjective map pi with its domain and target; deleting only the stranded duplicate restores the three specified morphisms.')
+patch('OM-SOL-0825','FR',154,'un morphisme fini surjectif, un morphisme lisse et projectif',r'\SGAReview{OM-SOL-0825}{un morphisme fini surjectif, un morphisme lisse et projectif}{un morphisme lisse et projectif}',2)
+patch('OM-SOL-0825','EN',154,'a smooth projective morphism',r'\SGAReview{OM-SOL-0825}{a finite surjective morphism, a smooth projective morphism}{a smooth projective morphism}',1)
+ro('OM-SOL-0826',r'f=G_X',r'F=G_X','The scan prints lowercase f where the sentence treats the constant sheaf F, and the next formula applies R^1 f_* to G_X. The supplied exact f/F pair already records the correction and is retained.')
+corr('OM-OPUS-0184',r's\ S',r's\in S','The scan has s followed by S without a membership sign in the phrase identifying the point below the geometric point. Both masters supply the mathematically required membership; record the printed omission and mark that correction.')
+patch('OM-OPUS-0184','FR',156,r'$s \in S$ est isomorphe',r'$\SGAReview{OM-OPUS-0184}{s\,S}{s\in S}$ est isomorphe',2)
+patch('OM-OPUS-0184','EN',156,r'above $s\in S$',r'above $\SGAReview{OM-OPUS-0184}{s\,S}{s\in S}$',1)
+ro('OM-SOL-0827','XII 5.2 (ii)','Existing (ii)/(iii) pair retained','The scan clearly prints (ii). The exact protected English reference pair supplies (iii) as its alternative, and the record-only task forbids replacing it.')
+ro('OM-SOL-0828','X 4.7','Existing X 4.7 / X 5.2 pair retained','The scan clearly prints X 4.7. Preserve the exact supplied reference pair; the proposed alternative target is not independently re-established by this page.')
+ro('OM-SOL-0829','sur Y un faisceau','sur S un faisceau','The scan prints Y, while f in this argument maps X to S and f* of the coefficient sheaf is then taken on X. The exact supplied Y/S pair already records this correction and remains untouched.')
+corr('OM-SOL-0830',r'x\prime\in X\prime',r'x\prime\in X','The scan prints X prime in the proof of (ii), although after replacing X by the closure of x the dimension formula is for O_{X,x prime} and y prime=f(x prime). The point belongs to X; X prime belonged to the separate immersion statement (i).')
+patch('OM-SOL-0830','FR',158,"$x'\\in X'$ et $y'=f(x')$",r"$\SGAReview{OM-SOL-0830}{x'\in X'}{x'\in X}$ et $y'=f(x')$",1)
+patch('OM-SOL-0830','EN',158,"Let $x'\\in X$ and $y'=f(x')$",r"Let $\SGAReview{OM-SOL-0830}{x'\in X'}{x'\in X}$ and $y'=f(x')$",1)
+ro('OM-SOL-0831',r'=\delta(x)=1',r'=\delta(x)-1','The scan has an equality sign before 1, but the preceding expression is dim Y minus 1 plus the transcendence degree. The exact protected equality/minus pair already corrects the sign and is retained.')

@@ -1,0 +1,23 @@
+from t3_scan_records import *
+def ro(i,p,a,r):decide(i,'record-only; protected editorial material retained',p,a,r,False,'Exact supplied English pair retained.',True)
+def fix(i,p,old,new,r,ef='The same mathematical correction is applied in English.'):
+ decide(i,'confirmed printed misprint',old,new,r,True,ef,True)
+ prefix="v' &: " if i=='OM-SOL-1018' else ''
+ for l,n in [('FR',2),('EN',1)]:patch(i,l,p,old,prefix+r'\SGAReview{'+i+'}{'+old[len(prefix):]+'}{'+new[len(prefix):]+'}',expected=n)
+ro('OM-SOL-1013',r'\xrightarrow{\alpha}f\prime_*K_2',r'\xrightarrow{\delta}f\prime_*K_2','The scan labels the composite arrow alpha although the resolution at the top of this page is delta. The supplied label pair is retained.')
+ro('OM-SOL-1014',r'K\in C^s(X\prime,\Aa)',r'K\in C^s(X,\Aa)','The scan gives X-prime for K. Its direct image under f requires K on X; the supplied prime deletion is retained.')
+ro('OM-SOL-1015',r'K_1\in C^s(X,\Aa)',r'K_1\in C^s(S,\Aa)','The scan gives X for K_1; the map to f-star K requires a complex on S. The protected X/S pair is retained.')
+ro('OM-SOL-1016',r'K_2\in C^s(S,\Aa)',r'K_2\in C^s(X\prime,\Aa\prime)','The scan gives S and an unprimed coefficient ring. K_2 belongs on X-prime with the pulled-back Aa-prime coefficients. The exact supplied pair changes S to X-prime but leaves the ring unprimed; that remaining distinction is recorded only.')
+ro('OM-SOL-1017',r'f\prime_*k_2',r'f\prime_*K_2','The scan uses lower-case k in the target; all surrounding definitions use K_2. The supplied case pair is retained.')
+fix('OM-SOL-1018',334,"v' &: L\\overset{\\LL}{\\otimes}\\LL{g'}^{\\ast}K\\rightarrow\nL\\otimes {g'}^{\\ast}K\\xrightarrow{v} K_{2}","v' &: {f'}^{\\ast}L\\overset{\\LL}{\\otimes}\\LL{g'}^{\\ast}K\\rightarrow\n{f'}^{\\ast}L\\otimes {g'}^{\\ast}K\\xrightarrow{v} K_{2}",'The scan omits the pullback of L in both terms of v-prime, whereas its defining source earlier on the page contains f-prime-star L.')
+fix('OM-SOL-1019',334,"L\\overset{\\LL}{\\otimes}\\LL{g'}^{\\ast}K_{1}\\rightarrow\nL\\otimes {g'}^{\\ast}K_{1}","L\\overset{\\LL}{\\otimes}\\LL g^{\\ast}K_{1}\\rightarrow\nL\\otimes g^{\\ast}K_{1}",'The scan uses g-prime in the first two terms for K_1. Since K_1 is on S, both pullbacks must be g-star, consistently with c_uv just defined.')
+ro('OM-SOL-1020','Plain L before the four pullback operators in diagram 4.2.13.1',r'\LL\text{ before those four pullback operators}','The diagram visibly uses plain L distinct from its double-stroke derived tensor symbol. The protected complete diagram supplies the four derived-functor corrections.')
+ro('OM-SOL-1021',r'L f\prime^*L\overset{\LL}{\otimes}L g\prime^*',r'f\prime^*L\overset{\LL}{\otimes}\LL g\prime^*','The scan includes an extra initial L and a plain L before g-prime-star. The supplied two human pairs are retained.')
+fix('OM-SOL-1022',335,r'(\resp~$L\otimes {g\prime}^{\ast}$)' .replace(r'g\prime',"g'"),r'(\resp~${f\prime}^{\ast}L\otimes {g\prime}^{\ast}$)'.replace(r'g\prime',"g'").replace(r'f\prime',"f'"),'The parenthetical ordinary functor omits f-prime-star on L, which is required for a complex on X-prime.')
+i='OM-SOL-1023';decide(i,'confirmed printed misprint','complexes sur S',"complexes sur S'",'The line immediately above the prism ends with S; its lower edge is partly overlapped by the pasted diagram. The prism terms L tensor g-star K_1 and f-prime-star K_2 are complexes on S-prime.',True,'Use complexes over S-prime in corrected English.',True)
+patch(i,'FR',336,'de complexes sur\n$S$.','de complexes sur\n$\\SGAReview{'+i+"}{S}{S'}$.",expected=2)
+patch(i,'EN',336,'prism of complexes over\n$S$.','prism of complexes over\n$\\SGAReview{'+i+"}{S}{S'}$.",expected=1)
+ro('OM-SOL-1024',r'L\otimes g^*K_1\text{ at second row, second position}',r'L\otimes g^*K_1^a','The scan omits the a superscript at this prism vertex. The protected complete diagram supplies it.')
+ro('OM-SOL-1025',r'L\otimes g^*K_1^{c\prime}\text{ at third row, first position}',r'L\otimes g^*K_1^{b\prime}','The scan repeats c-prime in the third-row vertex while the cube above has b-prime there. The protected complete diagram supplies b-prime.')
+ro('OM-SOL-1026',r'L\otimes g^*K_2^b',r'L\otimes g^*K_1^b','The scan gives subscript 2 in the third-row second vertex, where the left cube has subscript 1. Both existing human diagram alternatives retain 2; the entire protected pair is preserved and this extra correction is apparatus only.')
+ro('OM-SOL-1027',r'L\otimes g^*K_2^c',r'L\otimes g^*K_1^c','The scan gives subscript 2 in the bottom-row second vertex, where the left cube has subscript 1. Both existing human diagram alternatives retain 2; the entire protected pair is preserved and this extra correction is apparatus only.')
