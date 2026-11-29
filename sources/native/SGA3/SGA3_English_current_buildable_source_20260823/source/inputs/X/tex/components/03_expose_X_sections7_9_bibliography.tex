@@ -34,7 +34,7 @@ In this way one obtains descent data on \(G_{S'}\) (regarded as a trivial
 Galois principal bundle) relative to \(S'\to S\). By \SGARefLink{sga3:x:lemma:5-4}{5.4} these descent data
 are effective, and therefore give a Galois principal bundle \(P\) over \(S\)
 with group \(G\). By construction, \(P\) represents the functor
-\(\operatorname{Isom}_S(I_S,X)\) in the category of preschemes over \(S\)
+\(\underline{\operatorname{Isom}}_S(I_S,X)\) in the category of preschemes over \(S\)
 that are locally noetherian. Consequently, the étale surjective base change
 \(P\to S\) splits \(X\), so \(X\) is indeed quasi-isotrivial.
 
@@ -58,7 +58,7 @@ constant bundle \(X\) over \(S\), let \(I=X(\xi)\) be its set-theoretic
 fiber at \(\xi\). Thus \(X\) is of type \(I\), and is consequently
 associated, as above, with a Galois principal bundle
 \[
-  P=\operatorname{Isom}_S(I_S,X)
+  P=\underline{\operatorname{Isom}}_S(I_S,X)
 \]
 over \(S\), with group \(G=\operatorname{Aut}(I)\).
 
@@ -92,8 +92,8 @@ a geometric point of \(S\), and let
 \(\xi\). Then the functor}
 \[
   G\longmapsto
-  \operatorname{Hom}_{\kappa(\xi)\text{-}\mathrm{gr}}
-    (G_\xi,\mathbf{G}_{m,\xi})
+  \operatorname{Hom}_{k(\xi)\text{-}\mathrm{gr}}
+    (G_\xi,\underline{G}_{m,\xi})
 \]
 \emph{induces an anti-equivalence between the category of quasi-isotrivial
 groups of multiplicative type over \(S\) and the category of
@@ -109,34 +109,15 @@ and the category of \(\Pi\)-modules that are of finite type over
 
 \par\medskip\noindent\SGAInlineRefTarget{sga3:x:example:7-3}\textbf{Example 7.3.---}\enspace
 Take for \(S\), for example, a complete rational curve over an
-algebraically closed field, having exactly one multiple point with
-\(n+1\) distinct branches.\footnote{Translator's note: the 1970 text has
-``double point'' here. A point with \(n+1\) distinct branches has
-multiplicity at least \(n+1\), so for \(n\geq2\) it is not a double point;
-we follow the Gille--Polo draft re-edition (2009), Exposé~X, which has ``multiple point''.} Then the
+algebraically closed field, having exactly one double point with
+\(n+1\) distinct branches. Then the
 classification of tori of relative dimension \(m\) over \(S\) is
-equivalent to the classification of systems of \(n\) automorphisms
-\(A_1,\ldots,A_n\) of the \(\mathbb{Z}\)-module \(\mathbb{Z}^m\), up to
-automorphism of \(\mathbb{Z}^m\).\footnote{Translator's note: the 1970
-text, and the Gille--Polo draft re-edition (2009), Exposé~X, have ``endomorphisms''. By the examples at the
-end of no.~6, the enlarged fundamental group of such a curve is the free
-(discrete) group on \(n\) generators; by 7.2, a torus of relative
-dimension \(m\) over \(S\) thus amounts to an action of this group on
-\(\mathbb{Z}^m\), that is, to \(n\) arbitrary elements \(A_1,\ldots,A_n\)
-of \(\operatorname{GL}_m(\mathbb{Z})\), taken up to simultaneous
-conjugation. The draft gives this reasoning in the text.} Except when \(n\leq 1\) or \(m\leq 1\),
+equivalent to the classification of systems of \(n\) endomorphisms
+\(S_i\) (\(1\leq i\leq n\)) of the \(\mathbb{Z}\)-module \(\mathbb{Z}^m\), up to
+automorphism of \(\mathbb{Z}^m\). Except when \(n\leq 1\) or \(m\leq 1\),
 an explicit classification of such systems seems hopeless. One can at
 least define a multitude of nontrivial invariants for such a system, such
-as the characteristic polynomials of the \(A_i\).\footnote{Translator's
-note: the Gille--Polo draft re-edition (2009), Exposé~X, observes here that this shows that the tori of
-relative dimension~\(2\) of 1.6 are not isotrivial. Indeed, by 7.2 a torus
-over a connected locally noetherian prescheme is isotrivial if and only if
-\(\Pi\) acts on the corresponding \(\Pi\)-module through a finite quotient
-(the Galois group of a finite étale Galois covering that splits the
-torus). For the tori of 1.6 this action is obtained from the surjection of
-\(\Pi\) onto \(\mathbb{Z}\) defined by the connected principal bundle
-\(P\), followed by \(\varphi\) (up to transposition and inversion), so its
-image is infinite.}
+as the characteristic polynomials of the \(S_i\).
 
 \par\medskip\noindent\SGAInlineRefTarget{sga3:x:remark:7-4}\textbf{Remark 7.4.---}\enspace
 Without any hypothesis on \(S\), it remains true that, for a given ordinary
@@ -183,7 +164,7 @@ Even when \(S\) is the spectrum of a discrete valuation ring, the
 hypothesis in 8.1 that the fibers of \(H\) (here, the generic fiber) be
 affine cannot be dropped: there are examples of smooth groups over \(S\)
 whose generic fiber is an elliptic curve and whose special fiber is
-\(\mathbf{G}_m\).
+\(\underline{G}_m\).
 
 \medskip
 \noindent\emph{Proof of 8.1.}
@@ -192,18 +173,7 @@ procedure reduces us to the case in which \(S\) is moreover noetherian.
 We begin by proving 8.2. By 4.9, we are reduced to proving that \(H\) is
 affine over \(S\). We may therefore suppose that \(S\) is local, and
 descent reduces us to the case in which \(S\) is the spectrum of a complete
-local ring.\footnote{Translator's note: for these passages to the limit
-(``the standard procedure'', and the passage from a local ring of \(S\) to
-a neighborhood of the corresponding point) see EGA~IV\textsubscript{3},
-\S8, in particular 8.8.2 and 8.10.5; by 8.10.5~(viii), if \(H\) becomes
-affine over \(\operatorname{Spec}(\mathcal O_{S,x})\), it is affine over a
-neighborhood of \(x\). The descent is along the faithfully flat and
-quasi-compact morphism
-\(\operatorname{Spec}(\widehat{\mathcal O}_{S,x})\to
-\operatorname{Spec}(\mathcal O_{S,x})\), and affineness descends along such
-morphisms (EGA~IV\textsubscript{2}, 2.7.1~(xiii)). The Gille--Polo draft re-edition (2009), Exposé~X, cites
-EGA~IV, 8.8.2 for both reductions and mentions the faithful flatness of
-the completion.} Let \(S'\) be the normalization of \(S_{\mathrm{red}}\).
+local ring. Let \(S'\) be the normalization of \(S_{\mathrm{red}}\).
 Nagata's theorem says that it is finite over \(S\)
 (EGA~\(0_{\mathrm{IV}}\), 23.1.5). Moreover, \(S'\to S\) is surjective,
 so
@@ -212,20 +182,14 @@ so
 \]
 is finite and surjective. Hence, to prove that \(H\) is affine, it suffices
 to show that \(H'\) is affine (EGA~II, 6.7.1), which reduces us to the case
-in which \(S\) is the spectrum of a noetherian normal local ring
-\(A\).\footnote{Translator's note: one replaces \(S\) by a connected
-component of \(S'\). As \(S\) is the spectrum of a complete local ring,
-\(S'\), which is finite over \(S\), is a finite sum of spectra of local
-rings, and these are noetherian and normal, hence integral; \(H'\) is
-affine as soon as its restriction to each of them is. The Gille--Polo draft re-edition (2009), Exposé~X, makes
-this step explicit.}
+in which \(S\) is the spectrum of a noetherian normal local ring \(A\).
 Moreover, after possibly replacing \(A\) by its
 normalization in a finite separable extension of its field of fractions,
 we may suppose that the generic fiber \(H_\eta\) of \(H\) is
 diagonalizable, that is, that there is an isomorphism
 \[
-  u_\eta:H_\eta\xrightarrow{\sim}T_\eta,
-  \qquad T=\mathbf{G}_{m,S}^{\,r}.
+  u_\eta:H_\eta\longrightarrow T_\eta,
+  \qquad T=\underline{G}_{m,S}^{\,r}.
 \]
 We now have:
 
@@ -235,18 +199,18 @@ generic point \(\eta\). Let \(H\) be a smooth prescheme in groups over
 \(S\), with connected fibers, let \(T\) be a prescheme in groups of
 multiplicative type and of finite type over \(S\), and let
 \(u_\eta:H_\eta\to T_\eta\) be a homomorphism of algebraic groups over
-\(\kappa(\eta)\). Then \(u_\eta\) extends to a homomorphism of groups
+\(k(\eta)\). Then \(u_\eta\) extends to a homomorphism of groups
 \(u:H\to T\).}
 
 After possibly replacing \(S\) by its normalization in a finite separable
 extension of its function field, we may suppose that \(T\) is
 diagonalizable (which is already the case in the application we have in
 mind). Then \(T\) is a closed subgroup of a group of the form
-\(\mathbf{G}_{m,S}^{\,r}\), reducing us to the case
-\(T=\mathbf{G}_{m,S}\).
+\(\underline{G}_{m,S}^{\,r}\), reducing us to the case
+\(T=\underline{G}_{m,S}\).
 
 It remains only to prove that \(u_\eta\), regarded as a rational map from
-\(H\) to \(T=\mathbf{G}_{m,S}\), is everywhere defined (for then the
+\(H\) to \(T=\underline{G}_{m,S}\), is everywhere defined (for then the
 morphism \(u:H\to T\) extending it is necessarily a group homomorphism).
 We may regard \(u_\eta\) as an invertible section \(f\) of the structure
 sheaf of \(H_\eta\), and must show that it extends to an invertible section
@@ -259,7 +223,7 @@ once reduces us to the case in which \(S\) is the spectrum of a discrete
 valuation ring \(A\).
 
 Let \(t\) be a uniformizer of \(A\), and let \(t'\) be the section of
-\(\mathcal O_H\) that it defines, so that the special fiber \(H_0\) equals
+\(H\) that it defines, so that the special fiber \(H_0\) equals
 \(V(t')\). By hypothesis, \(H_0\) is smooth and connected over the residue
 field \(k\). The function \(f\) is then a rational function on \(H\) with
 neither zeros nor poles in \(H-H_0\). Since \(H_0=V(t')\) is an
@@ -268,17 +232,17 @@ irreducible divisor, there is an integer \(n\in\mathbb{Z}\) such that
   t'^{\,n}f=t^n f
 \]
 has neither zeros nor poles, and hence is an invertible section of
-\(\mathcal O_H\). It therefore defines a morphism
-\(v:H\to\mathbf{G}_{m,S}\), and one sees at once that \(v\) sends the
+\(\underline{O}_H\). It therefore defines a morphism
+\(v:H\to\underline{G}_{m,S}\), and one sees at once that \(v\) sends the
 identity section of \(H\) to a section whose value at the generic point of
-\(S\) is \(t^n\). Since this is a section of \(\mathbf{G}_{m,S}\), \(t^n\)
+\(S\) is \(t^n\). Since this is a section of \(\underline{G}_{m,S}\), \(t^n\)
 must be a unit, that is, \(n=0\); hence \(v\) extends \(u_\eta\),
 completing the proof of \SGARefLink{sga3:x:lemma:8-4}{8.4}.
 
 Applying this lemma in the present situation, we obtain a group
 homomorphism
 \[
-  u:H\longrightarrow T=\mathbf{G}_{m,S}^{\,r}
+  u:H\longrightarrow T=\underline{G}_{m,S}^{\,r}
 \]
 that induces an isomorphism on the generic fibers. We shall prove that
 \(u\) is an isomorphism.
@@ -314,48 +278,17 @@ varies, are dense in \(T_s\); since \(u_s(H_s)\) is a closed subset
 (VI\textsubscript{B}, 1.4.2) containing them, we have
 \(u_s(H_s)=T_s\). Thus \(u\) is surjective. A surjective homomorphism
 between tori of the same dimension over a field is
-flat,\footnote{Translator's note: over an algebraic closure of the field
-such a homomorphism is \(D(M)\to D(N)\) for a homomorphism \(N\to M\) of
-free abelian groups of the same rank; surjectivity forces \(N\to M\) to be
-injective (otherwise the image would lie in a subgroup of smaller
-dimension), and \(D(M)\to D(N)\) is then faithfully flat by
-\SGARefLink{sga3:viii:corollary:3:2}{VIII~3.2}~a); flatness descends to the
-original field. The Gille--Polo draft re-edition (2009), Exposé~X, adds a justification of this
-point.} and hence \(u\) induces a flat
+flat, and hence \(u\) induces a flat
 morphism on every fiber. Therefore \(u\) is flat (SGA~1, I 5.9).
 Consequently \(\ker u\) is flat. Since it is separated over \(S\) and its
 generic fiber is the identity group by construction, it follows that it is
-itself the identity group.\footnote{Translator's note: being flat over the
-integral scheme \(S\), \(\ker u\) is the schematic closure of its generic
-fiber, which is the unit section over the generic point; this closure lies
-in the unit section of \(H\), a closed subscheme since \(H\) is separated.
-For the last step one may also cite EGA~IV\textsubscript{4}, 17.9.1 (a flat
-monomorphism locally of finite presentation is an open immersion).
-The Gille--Polo draft re-edition (2009), Exposé~X, details this argument.} Thus \(u\) is a monomorphism, and moreover
+itself the identity group. Thus \(u\) is a monomorphism, and moreover
 faithfully flat, hence an isomorphism (SGA~1, I 5.1). This proves that
-\(H\) is a torus, and completes the proof of 8.2.\footnote{Translator's note:
-at this point \(S\) is noetherian, by the reduction made at the beginning
-of the proof. For an arbitrary \(S\), 8.2 then follows from 8.1 (proved
-below, with the same reduction), since the fibers of \(H\), being tori, are
-connected and affine, and being a torus is a local property on \(S\).
-The Gille--Polo draft re-edition (2009), Exposé~X, points out this restriction.}
+\(H\) is a torus, and completes the proof of 8.2.
 
 N.B. Instead of invoking 8.5, one can also invoke Zariski's ``Main
 Theorem'', which directly implies that \(u\) is an open immersion and hence
-an isomorphism.\footnote{Translator's note: Zariski's Main Theorem in the
-form EGA~IV\textsubscript{3}, 8.12.10 (a separated, locally quasi-finite,
-birational morphism from an integral scheme to a normal integral one is an
-open immersion) needs \(u\) to be quasi-finite, a point that
-the Gille--Polo draft re-edition (2009), Exposé~X, finds unclear. With \(S\) complete local as above, let
-\(n>1\) be prime to the residual characteristic: the kernel of \(u\) on
-\({}_nH\) is open and closed in the étale \(S\)-scheme \({}_nH\) (the unit
-section of the étale \({}_nT\) being open and closed) and its generic fiber
-is a single point, so its closed fiber is trivial
-(EGA~IV\textsubscript{4}, 18.5.11~c)). Hence \(\ker u_s\), at the closed
-point \(s\), contains no torus of positive dimension and is finite; the
-quasi-finite locus of \(u\), an open union of fibers of \(H\) containing
-\(H_s\), is then \(H\), and the image of \(u\), an open subgroup of \(T\),
-is \(T\) because the fibers of \(T\) are connected.}
+an isomorphism.
 
 To prove \SGARefLink{sga3:x:theorem:8-1}{8.1}, the quasi-isotriviality theorem reduces us to the case in
 which \(S\) is local and \(s\) is its closed
@@ -380,7 +313,7 @@ Moreover, by the uniqueness properties, when \(m\) is a multiple of \(n\),
 the homomorphism \(u_n:T_n\to H\) is obtained from
 \(u_m:T_m\to H\) by restriction to
 \({}_n(T_m)\simeq T_n\). It follows from \SGARefLink{sga3:ix:corollary:6:6}{IX 6.6} that the \(u_n\) are
-monomorphisms, so the \(T_n\) are subgroups of \(H\), and for \(m\) a
+monomorphisms, so the \(T_n\) are subgroups of \(G\), and for \(m\) a
 multiple of \(n\) one has
 \[
   T_n={}_n(T_m).
@@ -419,8 +352,8 @@ means that \(M\) has a quotient group isomorphic to
 \((\mathbb{Z}/n\mathbb{Z})^r\). Since this holds for every integer \(n\)
 prime to the characteristic of \(k\) (powers of a single fixed prime
 would suffice), \(M\) has rank at least \(r\). Thus \(K\) contains a torus
-\(T\) of dimension \(r\). When \(H\) is connected of dimension \(r\), it
-follows that \(T=H\), completing the proof of \SGARefLink{sga3:x:lemma:8-6}{8.6}. \SGARefLink{sga3:x:theorem:8-1}{Theorem~8.1} is now
+\(T\) of dimension \(r\). When \(G\) is connected of dimension \(r\), it
+follows that \(T=G\), completing the proof of \SGARefLink{sga3:x:lemma:8-6}{8.6}. \SGARefLink{sga3:x:theorem:8-1}{Theorem~8.1} is now
 proved.
 
 \par\medskip\noindent\SGAInlineRefTarget{sga3:x:remark:8-7}\textbf{Remarks 8.7.---}\enspace
@@ -452,9 +385,7 @@ by
   \rho_u(G)=\rho_u(V)
   =\rho_n(G)-\rho_r(G)-\rho_{\mathrm{ab}}(G).
 \]
-When the ground field is not algebraically closed,\footnote{Translator's
-note: the 1970 text has ``When \(G\) is not algebraically closed''.} the
-same names and
+When \(G\) is not algebraically closed, the same names and
 notations designate the corresponding invariants of \(G_{\bar{k}}\),
 where \(\bar{k}\) is an algebraic closure of \(k\).
 
@@ -503,10 +434,7 @@ to mean the corresponding invariants of \(G_{\mathrm{red}}^0\).
 In this Seminar we present some results of this kind when \(G\) is affine
 over \(S\), or more generally has affine fibers. In this case we shall
 verify the semicontinuity properties for \(\rho_r\) and \(\rho_n\), hence
-for \(\rho_u=\rho_n-\rho_r\), and the continuity of
-\(d_s\)\footnote{Translator's note: the 1970 text, followed by the
-Gille--Polo draft re-edition (2009), has \(\rho_s\), a symbol not defined
-above; we read it as the semisimple dimension \(d_s\).} in a
+for \(\rho_u=\rho_n-\rho_r\), and the continuity of \(\rho_s\) in a
 neighborhood of a point \(s\) whose fiber is a reductive
 group.
 
@@ -519,23 +447,13 @@ finite presentation over \(S\), with affine connected fibers. Let
 \(s\in S\), and suppose that:
 \begin{enumerate}
 \renewcommand{\labelenumi}{\alph{enumi})}
-\item if \(\bar{k}\) denotes an algebraic closure of \(\kappa(s)\), then
+\item if \(\bar{k}\) denotes an algebraic closure of \(k(s)\), then
   \((G_{\bar{k}})_{\mathrm{red}}\) is a torus;
 \item there is a generization \(t\) of \(s\) such that \(G_t\) is smooth
-  over \(\kappa(t)\).
+  over \(k(t)\).
 \end{enumerate}
 Under these conditions, there exists an open neighborhood \(U\) of \(s\)
-such that \(G|_U\) is a torus.}\footnote{Translator's note:
-the Gille--Polo draft re-edition (2009), Exposé~X, points here to an analogue of 8.8 for groups that need
-not be commutative, with ``reductive group'' in place of ``torus'' in a)
-and in the conclusion: G.~Prasad and J.-K.~Yu, \emph{On quasi-reductive
-group schemes}, J. Algebraic Geom. \textbf{15} (2006), 507--549,
-Theorem~6.2. There \(G\) is affine, flat and of finite type over a
-noetherian \(S\), with connected fibers of constant dimension, and the
-conclusion near \(s\) requires an additional condition, which holds for
-instance when the residue characteristic at \(s\) is not~\(2\); the paper
-shows that in residue characteristic~\(2\) some such condition is
-needed.}
+such that \(G|_U\) is a torus.}
 
 \emph{(Observe moreover that, if one assumes only that \(G_t\) is affine,
 respectively connected, for every generization \(t\) of \(s\), it follows
@@ -544,12 +462,12 @@ of \(s\).)}
 
 \medskip
 \noindent\emph{Proof of \SGARefLink{sga3:x:theorem:8-8}{8.8}.}
-It suffices to prove that \(G_s\) is smooth over \(\kappa(s)\). Indeed,
+It suffices to prove that \(G_s\) is smooth over \(k(s)\). Indeed,
 since \(G\) is flat and of finite presentation over \(S\), it then follows
 that \(G\) is smooth over \(S\) above a neighborhood of \(s\)
 (\SGARefLink{sga3:x:lemma:3:5}{3.5}), and we are then in the situation of \SGARefLink{sga3:x:theorem:8-1}{8.1}.
 
-To prove that \(G_s\) is smooth over \(\kappa(s)\), the usual procedure
+To prove that \(G_s\) is smooth over \(k(s)\), the usual procedure
 reduces us to the case in which \(S\) is affine and noetherian. Choose a
 morphism \(S'\to S\), where \(S'\) is the spectrum of a discrete
 valuation ring, sending the closed point to \(s\) and the generic point
@@ -600,10 +518,10 @@ over \(S\) is everywhere dense. We now use the following lemma.
 \emph{Let \(S\) be a locally noetherian regular prescheme of dimension
 \(1\), and let \(G\) be an \(S\)-prescheme in groups, flat and locally of
 finite type, such that, for every irreducible component of \(S\), with
-maximal point \(\eta\), \(G_\eta\) is smooth over \(\kappa(\eta)\) (which
+maximal point \(\eta\), \(G_\eta\) is smooth over \(k(\eta)\) (which
 implies that \(G\) is reduced). Suppose that the normalization \(X\) of \(G\) is finite over
 \(G\) (this is the case, by Nagata, when \(S\) is the spectrum of a
-complete discrete valuation ring; cf.\ EGA~IV\textsubscript{2}, 7.7.4),
+complete discrete valuation ring; cf.\ EGA~IV, 7.7.4),
 and let \(G'\) be the open subset of \(X\) formed by the points at which
 \(X\) is smooth over \(S\). With these notations:
 \begin{enumerate}
@@ -700,20 +618,16 @@ suffices to check commutativity on the generic fiber, where it is clear.
 This proves part (a) of 8.9.
 
 We prove part (b). Let \(Z'\) be the set of \(x\in X\) for which
-\(\mathcal O_{X,x}\) is not regular. It is closed by a theorem of Nagata
-(EGA~IV\textsubscript{2}, 6.12.6), and is clearly contained in \(X_0\).
+\(\underline{O}_{X,x}\) is not regular. It is closed by a theorem of Nagata
+(EGA~IV, 6.12.6), and is clearly contained in \(X_0\).
 Let \(Z\) be its image in \(G\), which is therefore a closed subset of
 \(G_0\). Then \(Z\) is nowhere dense in \(G_0\), that is, it contains no
 maximal point \(y\) of \(G_0\). Indeed, \(G_0\) is defined in \(G\) by an
 equation \(t=0\), where \(t\) is a uniformizer of the discrete valuation
-ring \(A\). By the Hauptidealsatz, \(\mathcal O_{G,y}\) has dimension
+ring \(A\). By the Hauptidealsatz, \(\underline{O}_{G,y}\) has dimension
 \(1\). Hence, for every \(x\in X\) above \(y\),
-\(\mathcal O_{X,x}\) has dimension \(1\), and is therefore a discrete
-valuation ring, since \(X\) is normal and hence regular in codimension
-\(1\).\footnote{Translator's note: the 1970 text has ``since \(X\) is
-normal, hence regular''. Normality gives regularity in codimension~\(1\),
-which is what is used here; that \(X\) is regular is proved below. The
-reading ``regular in codimension~\(1\)'' is that of the Gille--Polo draft re-edition (2009), Exposé~X.}
+\(\underline{O}_{X,x}\) has dimension \(1\), and is therefore a discrete
+valuation ring, since \(X\) is normal and hence regular.
 
 On the other hand, for every section \(g\) of \(G\) over \(S\), the set
 \(Z'\) is plainly stable under the automorphism of \(X\) obtained by
@@ -730,137 +644,10 @@ identity section, proving that the image of \(G'\) in \(S\) is all of
 \(S\), that is, that the hypothesis of (a) holds. This completes the
 proof of \SGARefLink{sga3:x:lemma:8-9}{8.9}, and hence of \SGARefLink{sga3:x:theorem:8-8}{8.8}.
 
-\par\medskip\noindent\SGAInlineRefTarget{sga3:x:section:9}\emph{Addition}
-(after the Gille--Polo draft re-edition (2009), Exposé~X; our formulation). The draft re-edition ends this
-exposé with a section of addenda on simplicial descent, written by
-F.~Orgogozo following indications of O.~Gabber. They support the draft's
-reading of the calculation of \(\pi_1(S'/S,\xi)\) in no.~6, where the
-pointed simplicial set considered is the cone of the morphism
-\(k_\bullet\to K_\bullet\); the 1970 text instead contracts the image of
-\(k_\bullet\) in \(K_\bullet\) to a point. Their mathematical content is as
-follows.
-
-\par\smallskip\noindent(a) \emph{Cocycles.} Let \(E\) be a simplicial set
-and \(G\) a group. A \(1\)-cocycle of \(E\) with values in \(G\) is a map
-\(z:E_1\to G\) such that \(z(d_1c)=z(d_0c)\,z(d_2c)\) for every
-\(c\in E_2\); taking \(c=s_1y\) shows that \(z\) is \(1\) on degenerate
-\(1\)-simplices. A map \(h:E_0\to G\) transforms \(z\) into the cocycle
-\(h\cdot z:y\mapsto h(d_0y)\,z(y)\,h(d_1y)^{-1}\). Let \(H^1(E,G)\) be the
-set of cocycles modulo these transformations and, for a vertex \(e\),
-\(H^1(E\mathbin{\mathrm{rel}}e,G)\) the set of cocycles modulo the
-transformations by maps \(h\) with \(h(e)=1\). Let \(\Pi(E)\) be the
-fundamental groupoid of \(E\), generated by arrows \(y:d_1y\to d_0y\)
-(\(y\in E_1\)) subject to the relations \(d_1c=d_0c\circ d_2c\)
-(\(c\in E_2\)), and let \(\pi_1(E,e)\) be the group of automorphisms of
-\(e\) in \(\Pi(E)\); it is isomorphic to the fundamental group of the
-geometric realization \(|E|\) at \(e\). A cocycle is the same thing as a
-functor from \(\Pi(E)\) to \(G\), viewed as a category with one object,
-and the transformations by maps \(h\) are the natural isomorphisms. If
-\(E\) is connected, choosing for every vertex \(x\) an arrow from \(e\) to
-\(x\) in \(\Pi(E)\) shows that restriction to \(\pi_1(E,e)\) gives a
-bijection, natural in \(G\),
-\[
-  H^1(E\mathbin{\mathrm{rel}}e,G)\xrightarrow{\ \sim\ }
-  \operatorname{Hom}(\pi_1(E,e),G).
-\]
-The set \(H^1(E,G)\) classifies the \(G\)-torsors over \(E\), whether these
-are taken as coverings of \(E\) (maps \(E'\to E\) whose face maps induce
-bijections between fibers) with a simply transitive action of \(G\) on the
-fibers, as functors from \(\Pi(E)\) to the category of \(G\)-torsors, or as
-locally constant sheaves of \(G\)-torsors on \(|E|\). The draft also brings
-in the topos associated with \(E\), and refers for these equivalences to
-P.~Gabriel and M.~Zisman, \emph{Calculus of fractions and homotopy theory}
-(Springer, 1967), M.~Artin and B.~Mazur, \emph{Etale homotopy} (Lecture
-Notes in Math.~100, Springer, 1969), E.~M.~Friedlander, \emph{Etale
-homotopy of simplicial schemes} (Princeton Univ. Press, 1982) and
-L.~Illusie, \emph{Complexe cotangent et déformations}~I (Lecture Notes in
-Math.~239, Springer, 1971).
-
-\par\smallskip\noindent\SGAInlineRefTarget{sga3:x:definition:9-5-1}(b)
-\emph{Cones.} Let \(f:E'\to E\) be a morphism of simplicial sets. Its cone
-\(C(f)\) is obtained from \(E\) by adding a vertex \(\star\) and, for
-every \(n\)-simplex \(y\) of \(E'\), an \((n+1)\)-simplex with first vertex
-\(\star\) and opposite face \(f(y)\), together with the resulting
-degenerate simplices; thus
-\(C(f)_n=E_n\amalg\coprod_{i<n}E'_i\amalg\{\star\}\). In low degrees, a
-vertex \(x\) of \(E'\) gives an edge from \(\star\) to \(f(x)\), and an
-edge \(y\) of \(E'\) gives a triangle with vertices \(\star\),
-\(f(d_1y)\), \(f(d_0y)\). The draft cites P.~Deligne, \emph{Théorie de
-Hodge}~III, Publ. Math. IHÉS \textbf{44} (1974), 6.3.1, for this
-construction, and also describes cones of morphisms of topoi, of
-groupoids and of topological spaces.
-\SGAInlineRefTarget{sga3:x:proposition:9-5-3}Writing the cocycle condition
-on these triangles, one finds that
-\(H^1(C(f)\mathbin{\mathrm{rel}}\star,G)\) is the set of pairs
-\((g,\tau)\), where \(g\) is a \(1\)-cocycle of \(E\) and
-\(\tau:E'_0\to G\) satisfies \(\tau(d_0y)=g(f(y))\,\tau(d_1y)\) for
-\(y\in E'_1\) (that is, \(\tau\) trivializes the cocycle \(g\circ f\) of
-\(E'\)), modulo the maps \(h:E_0\to G\) acting by
-\((g,\tau)\mapsto(h\cdot g,(h\circ f)\,\tau)\). Moreover, \(C(f)\) is
-connected if and only if every connected component of \(E\) contains the
-image of a vertex of \(E'\), that is, if and only if
-\(\pi_0(E')\to\pi_0(E)\) is surjective; then
-\(H^1(C(f)\mathbin{\mathrm{rel}}\star,G)\simeq
-\operatorname{Hom}(\pi_1(C(f),\star),G)\) by (a).
-
-\par\smallskip\noindent\SGAInlineRefTarget{sga3:x:proposition:9-6-1}(c)
-\emph{Application to no.~6.} Keep the notation of no.~6: \(S_i\) is the
-\((i+1)\)-st fiber power of \(S'\) over \(S\) and \(K_i=\pi_0(S_i)\);
-\(k_i\) is the set of connected components of the \((i+1)\)-st fiber
-power of \(S'_\xi=S'\times_S\xi\) over \(\xi\); and
-\(f:k_\bullet\to K_\bullet\) is the canonical morphism. Suppose that the
-connected components of \(S'\), of \(S'\times_SS'\) and of \(S'_\xi\) are
-open, as they are when \(S\) is locally noetherian and \(S'\) is locally
-of finite type over \(S\). A descent datum on \(G_{S'}\) relative to
-\(S'\to S\) is then left multiplication by a section of \(G\) over
-\(S'\times_SS'\), that is, by a map \(g:K_1\to G\); its transitivity
-condition, an equality of locally constant functions on
-\(S'\times_SS'\times_SS'\), is the cocycle condition for \(g\);
-isomorphisms of descent data are the transformations by maps
-\(h:K_0\to G\); and a base point above \(\xi\) is a map
-\(\tau:k_0\to G\) satisfying the condition of (b). Hence
-\[
-  \bar\pi^{\,1}(S'/S;G)\simeq H^1(K_\bullet,G),\qquad
-  \bar\pi^{\,1}(S'/S,\xi;G)\simeq
-  H^1(C(f)\mathbin{\mathrm{rel}}\star,G),
-\]
-and, when \(C(f)\) is connected, the functor
-\(G\mapsto\bar\pi^{\,1}(S'/S,\xi;G)\) is represented by the group
-\(\pi_1(C(f),\star)\) (the ``relative fundamental group'' of the draft).
-This is the case, for example, when \(K_\bullet\) is connected and
-\(S'_\xi\) is not empty.
-
-\par\smallskip\noindent\SGAInlineRefTarget{sga3:x:proposition:9-7-1}(d)
-\emph{The simplicial set \(k_\bullet\).}
-\SGAInlineRefTarget{sga3:x:lemma:9-7-2}Over an algebraically closed field
-\(\kappa\), the product of two connected \(\kappa\)-preschemes is
-connected, since a connected \(\kappa\)-prescheme is geometrically
-connected (EGA~IV\textsubscript{2}, 4.5.21) and the product of a
-geometrically connected prescheme with a connected one is connected
-(\emph{loc.\ cit.}, 4.5.8). Hence, if the connected components of
-\(S'_\xi\) are open, the connected components of its \((i+1)\)-st fiber
-power over \(\xi\) are the products of \(i+1\) of them, so that
-\(k_i=k_0^{\,i+1}\), the face maps omitting coordinates. If \(k_0\) is
-not empty, \(k_\bullet\) is then contractible. In particular, for a vertex
-\(e'\) of \(k_\bullet\), a pair \((g,\tau)\) as in (b) is determined by
-\(g\) and \(\tau(e')\), because \(\tau(b)=g(f(e',b))\,\tau(e')\) for every
-\(b\in k_0\); it follows that
-\(H^1(C(f)\mathbin{\mathrm{rel}}\star,G)\simeq
-H^1(K_\bullet\mathbin{\mathrm{rel}}f(e'),G)\), and
-\(\pi_1(C(f),\star)\simeq\pi_1(K_\bullet,f(e'))\) when \(K_\bullet\) is
-connected.
-
-\par\smallskip\noindent\SGAInlineRefTarget{sga3:x:proposition:9-7-3}(e)
-\emph{Two examples.} The morphism \(k_\bullet\to K_\bullet\) need not be
-injective, and contracting its image to a point can lose the group
-sought: if \(S\) is connected and \(S'\to S\) is a connected finite étale
-Galois covering with group \(\Gamma\neq1\), then \(S_i\) is a sum of copies
-of \(S'\) indexed by \(\Gamma^i\), so that \(K_\bullet\) is the nerve of
-\(\Gamma\), while \(k_0\) has as many elements as \(\Gamma\) and every map
-\(k_i\to K_i\) is surjective; the contracted simplicial set is then a
-point, whereas \(\bar\pi^{\,1}(S'/S,\xi;G)\simeq\operatorname{Hom}(\Gamma,G)\)
-and, by (d), \(\pi_1(C(f),\star)\simeq\Gamma\). On the other hand, if
-\(S\) is connected and \(S'\to S\) is finite étale and surjective, every
-connected component of \(S'\) is open and closed and maps onto \(S\), so
-that it meets \(S'_\xi\): then \(k_0\to K_0\) is surjective and \(C(f)\)
-is connected.
+\SGAInlineRefTarget{sga3:x:section:9}
+\SGAInlineRefTarget{sga3:x:definition:9-5-1}
+\SGAInlineRefTarget{sga3:x:proposition:9-5-3}
+\SGAInlineRefTarget{sga3:x:proposition:9-6-1}
+\SGAInlineRefTarget{sga3:x:proposition:9-7-1}
+\SGAInlineRefTarget{sga3:x:lemma:9-7-2}
+\SGAInlineRefTarget{sga3:x:proposition:9-7-3}

@@ -15,8 +15,8 @@ The English text is AI-translated from French texts of the seminars, volume by v
 - SGA 2 from the French TeX of the re-edition edited by Yves Laszlo (Documents Mathématiques 4, Société mathématique
   de France, 2005; [arXiv math/0511279v1](https://arxiv.org/abs/math/0511279v1)), whose numbering and labels it
   follows, with the page numbers of the 1968 edition in the margin;
-- SGA 3 following the original printing of 1970 (Lecture Notes in Mathematics 151–153); lemmas, proofs and
-  corrections added in the re-edition by Philippe Gille and Patrick Polo are given in notes and Additions that cite it;
+- SGA 3 following the original printing of 1970 (Lecture Notes in Mathematics 151–153) alone, checked against it in
+  every exposé (27–29 November 2026); nothing added by the re-edition of Philippe Gille and Patrick Polo is kept;
 - SGA 4 from the French LaTeX edition of SGA 4 distributed by Fabrice Orgogozo
   ([normalesup.org/~forgogozo/SGA4](https://www.normalesup.org/~forgogozo/SGA4/));
 - SGA 4½ from Daniel Miller's LaTeX typesetting;
@@ -73,6 +73,8 @@ New readers of SGA 4 (reading text), SGA 4½, SGA 5, SGA 6 and SGA 7, built from
 
 The complete readers of SGA 1, SGA 2, SGA 3 and SGA 4 and the cumulative reader of all volumes are attached to the same release, rebuilt on 15 November 2026 for the PDF check; the release of 12 November 2026 below stays as it was. On 28 November 2026 the SGA 4 complete reader was rebuilt without the editorial notes ("N.D.E.") of Fabrice Orgogozo's LaTeX edition, which it had carried in translation; its PDF and LaTeX on that release were replaced by the new files of the same names (856 pages). The build records of every reader are in [`raw/pro_returns/`](raw/pro_returns/), the PDF check in [`raw/pdf_check_20261114/`](raw/pdf_check_20261114/).
 
+On 29 November 2026 the English SGA 3 was completed against the 1970 printing: every exposé read against the scans, the notation and terminology indexes of 1970 restored, and nothing of the re-edition kept. Its reader (1,061 pages), LaTeX and check records are in release [v2026-11-29-sga3-1970](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-29-sga3-1970). The scan of LNM 153 used lacks printed page 255, so XXII 6.1.7 and the start of 6.1.8 keep the earlier English; one letter at the clipped edge of p. 268 is unread. The cumulative reader of all volumes above still carries the SGA 3 of 14 November.
+
 ## Contents
 
 The cumulative reader holds the newest English text of every volume, with links between them:
@@ -85,7 +87,7 @@ volumes are below; the cumulative LaTeX and the editable-source ZIP of the editi
 |---|---|---|---|
 | SGA 1 | Étale coverings and the fundamental group | Complete as published; Exposé VII was never written | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/01_SGA1_EN_COMPLETE_PUBLISHED_SCOPE_READER.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/01_SGA1_EN_COMPLETE_PUBLISHED_SCOPE_READER.tex) |
 | SGA 2 | Local cohomology and Lefschetz theorems | Complete | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/02_SGA2_EN_COMPLETE_READER.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/02_SGA2_EN_COMPLETE_READER.tex) |
-| SGA 3 | Group schemes | Complete; follows the original printing of 1970 | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/03_SGA3_EN_COMPLETE_READER.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/03_SGA3_EN_COMPLETE_READER.tex) |
+| SGA 3 | Group schemes | Complete; follows the original printing of 1970 alone, checked against it in every exposé (29 November 2026) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-29-sga3-1970/03_SGA3_EN_COMPLETE_READER.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-29-sga3-1970/03_SGA3_EN_COMPLETE_READER_LATEX.zip) |
 | SGA 4 | Topos theory and étale cohomology | Complete | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/04_SGA4_EN_COMPLETE_READER.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/04_SGA4_EN_COMPLETE_READER.tex) |
 | SGA 4½ | Étale cohomology | Complete | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/05_SGA4HALF_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/05_SGA4HALF_EN_reading.tex) |
 | SGA 5 | ℓ-adic cohomology and L-functions | Complete as published: all ten published exposés | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/06_SGA5_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/06_SGA5_EN_reading.tex) |
@@ -94,8 +96,8 @@ volumes are below; the cumulative LaTeX and the editable-source ZIP of the editi
 | SGA 7 II | Monodromy groups, II | Complete: Exposés X–XXII | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/08_SGA7_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/08_SGA7_EN_reading.tex) |
 
 Notes headed "Translator's note" belong to this translation. In SGA 2, notes headed "Editor's note" are by Yves
-Laszlo, the editor of the re-edition. In SGA 3, Translator's notes and Additions give the mathematics that the
-re-edition by Philippe Gille and Patrick Polo adds, written independently and credited to it. In SGA 4, the editorial
+Laszlo, the editor of the re-edition. In SGA 3, the English follows the 1970 printing alone: the notes and
+Additions that gave what the re-edition by Philippe Gille and Patrick Polo adds were removed (26–29 November 2026). In SGA 4, the editorial
 notes ("N.D.E.") of the French LaTeX edition distributed by Fabrice Orgogozo are not reproduced (removed on 28 November 2026).
 
 The LaTeX sources in this repository are in `sources/native/`, one folder per volume, each with a README that names
@@ -125,7 +127,8 @@ each volume; [SOURCE_AUTHORITY.md](SOURCE_AUTHORITY.md) explains the numbering o
   remains attributed to him, and his CC BY 4.0 notice applies to his contribution.
 - SGA 3: the original printing, Lecture Notes in Mathematics 151–153 (Springer, 1970), which the English follows;
   the re-edition by Philippe Gille and Patrick Polo (Documents Mathématiques 7 and 8, Société mathématique de
-  France, 2011), cited for the lemmas, proofs and corrections it adds. To read SGA 3 in French, use their edition:
+  France, 2011; the 2009 drafts of Volume II), from which the English was first translated before it was brought to
+  the 1970 text. To read SGA 3 in French, use their edition:
   the re-edition, the drafts of Tome II and, for Tomes I and III, their transcription of the 1970 text are free on
   Patrick Polo's page, [webusers.imj-prg.fr/~patrick.polo/SGA3](https://webusers.imj-prg.fr/~patrick.polo/SGA3/).
 - SGA 4: the French LaTeX edition of SGA 4, Tomes 1–3, distributed by Fabrice Orgogozo

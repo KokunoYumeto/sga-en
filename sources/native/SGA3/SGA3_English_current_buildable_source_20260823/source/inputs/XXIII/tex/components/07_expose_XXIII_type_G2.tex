@@ -20,7 +20,7 @@ pinned \(S\)-group of type \(G_2\). Write
       \operatorname{Ad}(w_\beta)X_\alpha&=X_{\alpha+\beta},&
       \operatorname{Ad}(w_\alpha)X_{\alpha+\beta}&=X_{2\alpha+\beta},\\
       \operatorname{Ad}(w_\alpha)X_\beta&=-X_{3\alpha+\beta},&
-      \operatorname{Ad}(w_\beta)X_{3\alpha+\beta}&=X_{3\alpha+2\beta},
+      \operatorname{As}(w_\beta)X_{3\alpha+\beta}&=X_{3\alpha+2\beta},
     \end{aligned}
     \]
     then
@@ -107,6 +107,7 @@ Since \((3\alpha+2\beta)\pm\alpha\) and
   \qquad
   \operatorname{Ad}(w_\beta)X_{2\alpha+\beta}=X_{2\alpha+\beta}.
 \]
+This completes the proof of \SGARefLink{sga3:XXIII:3.4.1:item:ii}{(ii)}.
 
 \SGARefTarget{sga3:XXIII:3.4.3}
 \SGAParagraph{3.4.3}
@@ -148,16 +149,12 @@ Conjugating (1), (3), and (4) by \(w_\beta\) gives
   ={}&p_{-\beta}(-x)p_{3\alpha+2\beta}(y)
      p_{3\alpha+\beta}(-Jxy). \tag{7}\label{sga3:XXIII:3.4:eq7}
 \end{align}
-Conjugating (1) by \(w_\alpha\) gives\footnote{Translator's note: in (8) the 1970 text has
-\(p_{3\alpha+\beta}(Dx^3y^2)\) for the last factor. Conjugation by \(w_\alpha\) leaves
-\(p_{3\alpha+2\beta}\) unchanged, since
-\(\operatorname{Ad}(w_\alpha)X_{3\alpha+2\beta}=X_{3\alpha+2\beta}\) (3.4.1~(ii)), and 3.4.6
-uses the corrected form.}
+Conjugating (1) by \(w_\alpha\) gives
 \begin{align}
  p_{3\alpha+\beta}(-y)p_{-\alpha}(-x)
   ={}&p_{-\alpha}(-x)p_{3\alpha+\beta}(-y)
      p_{2\alpha+\beta}(Axy)p_{\alpha+\beta}(-Bx^2y)\notag\\
-    &{}\cdot p_\beta(Cx^3y)p_{3\alpha+2\beta}(Dx^3y^2).
+    &{}\cdot p_\beta(Cx^3y)p_{3\alpha+\beta}(Dx^3y^2).
      \tag{8}\label{sga3:XXIII:3.4:eq8}
 \end{align}
 
@@ -167,10 +164,9 @@ Write
 \[
   w_\beta p_\alpha(x)w_\beta^{-1}=p_{\alpha+\beta}(x),
 \]
-that is, since \(\alpha+2\beta\) is not a root,\footnote{Translator's note: in the next formula
-the 1970 text has \(p_\alpha(-1)\) for the last factor \(p_\beta(-1)\) of the left side.}
+that is, since \(\alpha+2\beta\) is not a root,
 \[
-  p_\beta(1)p_\alpha(x)p_\beta(-1)
+  p_\beta(1)p_\alpha(x)p_\alpha(-1)
    =p_{-\beta}(1)p_{\alpha+\beta}(x)p_{-\beta}(-1).
 \]
 Transforming the left side by (1), then (4):
@@ -261,7 +257,12 @@ From
   w_\beta p_{3\alpha+\beta}(x)w_\beta^{-1}
     =p_{3\alpha+2\beta}(x)
 \]
-one obtains
+that is,
+\[
+ p_\beta(1)p_{3\alpha+\beta}(x)p_\beta(-1)
+ =p_{-\beta}(1)p_{3\alpha+2\beta}(x)p_{-\beta}(-1).
+\]
+Transforming the left side by (4), and the right side by (7), one obtains
 \[
   p_{3\alpha+\beta}(x)p_{3\alpha+2\beta}(-Jx)
    =p_{3\alpha+2\beta}(x)p_{3\alpha+\beta}(-Jx),
@@ -291,8 +292,14 @@ Using (2) on the left and (3) on the right gives
 \]
 Commuting \(p_{-\alpha}(-1)\) first past
 \(p_{3\alpha+\beta}(Hy)\), and then past \(p_{2\alpha+\beta}(y)\),
-introduces no new \(p_{3\alpha+\beta}\)-factor. Comparing those
-factors gives \(F=H\). Hence
+introduces no new \(p_{3\alpha+\beta}\)-factor on the right side.
+It can therefore be written, with empty parentheses denoting quantities
+whose exact values do not matter here, as
+\[
+ p_{\alpha+\beta}(\,)p_{2\alpha+\beta}(\,)p_\beta(\,)
+ p_{3\alpha+\beta}(Hy)p_{3\alpha+2\beta}(\,).
+\]
+Comparing with the left side gives \(F=H\) at once. Hence
 \[
   2D=D+1,\qquad D=1,\qquad F=G=H=2D-J=3.
 \]
@@ -317,20 +324,18 @@ Finally, let us prove \SGARefLink{sga3:XXIII:3.4.1:item:i}{(i)} in the usual way
   &=w_\beta w_{3\alpha+2\beta}^{-1}w_\beta^{-1}\cdot t_\beta
    =w_{3\alpha+\beta}\cdot t_\beta,\\
  w_\alpha(w_\beta w_\alpha)^5
-  &=w_\alpha w_{3\alpha+\beta}w_\alpha^{-1}\cdot s_\alpha(t_\beta)\cdot t_\alpha
+  &=w_\alpha w_{3\alpha+\beta}w_\alpha^{-1}\cdot s_\alpha(t_\beta)\cdot t_\beta
    =w_\beta\cdot t_\beta t_\alpha\cdot t_\alpha
    =w_\beta^{-1}.
 \end{aligned}
 \]
-Hence\footnote{Translator's note: in the last line the 1970 text has \(t_\beta\) for the
-last factor \(t_\alpha=w_\alpha^2\) of the middle expression.}
+Hence
 \[
   (w_\alpha w_\beta)^6=(w_\beta w_\alpha)^6=e.
 \]
 
 \SGARefTarget{sga3:XXIII:3.4.10}
-\SGAStatement{Remark 3.4.10}{Condition \SGARefLink{sga3:XXIII:2.3:item:v}{(v)} of \SGARefLink{sga3:XXIII:2.3}{2.3}\footnote{Translator's note: the
-1970 text has ``la condition (v) de 2.4''.} consists first of
+\SGAStatement{Remark 3.4.10}{Condition (v) of \SGARefLink{sga3:XXIII:2.4}{2.4} consists first of
 \[
 \text{(A)}\quad
 \begin{cases}

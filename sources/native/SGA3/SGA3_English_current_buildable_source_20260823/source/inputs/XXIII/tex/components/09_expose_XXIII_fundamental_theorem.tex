@@ -3,23 +3,19 @@
 \SGARefTarget{sga3:XXIII:4.1}
 \SGAInlineRefTarget{sga3:xxiii:theorem:4-1}\SGAStatement{Theorem 4.1}{Let \(S\) be a nonempty scheme. The
 functor \(R\) of \SGARefLink{sga3:XXIII:1.6}{1.6} is fully faithful. More precisely, let \(G,G'\)
-be pinned \(S\)-groups, let \(p>0\) be an integer\footnote{Translator's note: the 1970 text calls
-this integer \(q\), and in 4.1.4--4.1.8 also writes \(q\) and \(q_1\) for radicial
-exponents \(q(\alpha)\), which are powers of it. The Gille--Polo re-edition (2011),
-Exposé~XXIII, calls the integer \(p\) to avoid this clash (so also in the map
-\(q:R\to\{p^n\}\) below), and we follow it.} such that
-\(x\mapsto x^p\) is an endomorphism of \(\mathbf G_{a,S}\), and let
+be pinned \(S\)-groups, let \(q>0\) be an integer such that
+\(x\mapsto x^q\) is an endomorphism of \(\mathbf G_{a,S}\), and let
 \[
   h:R(G')\longrightarrow R(G)
 \]
-be a \(p\)-morphism of pinned root data. There is a unique morphism
+be a \(q\)-morphism of pinned root data. There is a unique morphism
 of pinned groups \(f:G\to G'\) such that \(R(f)=h\).}
 
 Uniqueness was proved in \SGARefLink{sga3:XXIII:1.9}{1.9}, so only existence remains. By
 hypothesis there are a bijection \(d:R\xrightarrow{\sim}R'\) and a
 map
 \[
-  q:R\longrightarrow\{p^n\mid n\in\mathbf N\}
+  q:R\longrightarrow\{q^n\mid n\in\mathbf N\}
 \]
 such that, for every \(\alpha\in R\),
 \[
@@ -70,25 +66,20 @@ in each case. Write
 
 \SGARefTarget{sga3:XXIII:4.1.4}
 \SGAParagraph{4.1.4. \(G\) and \(G'\) of type
-\(A_1\times A_1\)}
+\(A_1+A_1\)}
 Here
 \[
   h(\alpha')=q\alpha,\qquad h(\beta')=q_1\beta.
 \]
 Let us show that the conditions of \SGARefLink{sga3:XXIII:2.5}{2.5} are satisfied. By
 \SGARefLink{sga3:xxiii:proposition:3-1-2:item:ii}{3.1.2~(ii)} (respectively (iii)), condition (ii) (respectively (iii))
-is trivial. Let us prove (i).\footnote{Translator's note: the Gille--Polo re-edition (2011), Exposé~XXIII, justifies the
-equality \(\alpha'^*(-1)^q\beta'^*(-1)^{q_1}=\alpha'^*(-1)\beta'^*(-1)\) used below. In our
-formulation: if \(x\mapsto x^n\) is an endomorphism of \(\mathbf G_{a,S}\), then
-\(1+(-1)^n=1^n+(-1)^n=(1-1)^n=0\), so \((-1)^n=-1\) in \(\Gamma(S,\mathcal O_S)\). This
-applies to the radicial exponents \(n=q\) and \(n=q_1\), which are powers of the
-integer \(p\) of 4.1.} We have
+is trivial. Let us prove (i). We have
 \[
 \begin{aligned}
  D_S(h)t_{\alpha\beta}
   &=D_S(h)(t_\alpha t_\beta)
    ={}^th(\alpha^*)(-1)\cdot{}^th(\beta^*)(-1)\\
-  &=\alpha'^*(-1)^q\,\beta'^*(-1)^{q_1}
+  &=\alpha'^*(-1)^q\,\beta'^*(-1)^{q'}
    =\alpha'^*(-1)\beta'^*(-1)=t'_{\alpha'\beta'}.
 \end{aligned}
 \]
@@ -114,7 +105,7 @@ follows immediately from \SGARefLink{sga3:xxiii:proposition:3-2-1:item:ii}{Propo
  p'_{\alpha'}(x^q)p'_{\beta'}(y^q)p'_{\alpha'+\beta'}(z^q)
 \end{aligned}
 \]
-must be a homomorphism. The only nontrivial relation is
+must be a homomorphism. The only nontrivial commutation relation is that of \SGARefLink{sga3:xxiii:proposition:3-2-1:item:iii}{3.2.1(iii)}, which reads
 \[
  p_\beta(y)p_\alpha(x)
   =p_\alpha(x)p_\beta(y)p_{\alpha+\beta}(xy),
@@ -192,22 +183,26 @@ For (ii), the two defining identities are
 remaining identities:
 \[
 \begin{aligned}
- \operatorname{Ad}(w_\alpha)X_{\alpha+\beta}&=X_{\alpha+\beta},&
+ \operatorname{Ad}(w_\alpha)X_{\alpha+\beta}&=X_{\alpha+\beta},\\
  \operatorname{Ad}(w'_{\alpha'})X'_{d(\alpha+\beta)}
-   &=X'_{d(\alpha+\beta)},\\
- \operatorname{Ad}(w_\alpha)X_{2\alpha+\beta}&=X_\beta,&
+   &=\operatorname{Ad}(w'_{\alpha'})X'_{\alpha'+2\beta'}
+    =X'_{\alpha'+2\beta'}=X'_{d(\alpha+\beta)},\\
+ \operatorname{Ad}(w_\alpha)X_{2\alpha+\beta}&=X_\beta,\\
  \operatorname{Ad}(w'_{\alpha'})X'_{d(2\alpha+\beta)}
-   &=X'_{d(\beta)},\\
- \operatorname{Ad}(w_\beta)X_{\alpha+\beta}&=X_\alpha,&
+   &=\operatorname{Ad}(w'_{\alpha'})X'_{\alpha'+\beta'}
+    =X'_{\beta'}=X'_{d(\beta)},\\
+ \operatorname{Ad}(w_\beta)X_{\alpha+\beta}&=X_\alpha,\\
  \operatorname{Ad}(w'_{\beta'})X'_{d(\alpha+\beta)}
-   &=X'_{d(\alpha)},\\
- \operatorname{Ad}(w_\beta)X_{2\alpha+\beta}&=X_{2\alpha+\beta},&
+   &=\operatorname{Ad}(w'_{\beta'})X'_{\alpha'+2\beta'}
+    =X'_{\alpha'}=X'_{d(\alpha)},\\
+ \operatorname{Ad}(w_\beta)X_{2\alpha+\beta}&=X_{2\alpha+\beta},\\
  \operatorname{Ad}(w'_{\beta'})X'_{d(2\alpha+\beta)}
-   &=X'_{d(2\alpha+\beta)}.
+   &=\operatorname{Ad}(w'_{\beta'})X'_{\alpha'+\beta'}
+    =X'_{\alpha'+\beta'}=X'_{d(2\alpha+\beta)}.
 \end{aligned}
 \]
 
-For (iii), the sole nontrivial relations are
+For (iii), by \SGARefLink{sga3:XXIII:3.3.1:item:iii}{3.3.1(iii)}, the sole nontrivial commutation relation in \(U\) (respectively \(U'\)) is
 \[
 \begin{aligned}
  p_\beta(y)p_\alpha(x)
@@ -284,37 +279,47 @@ Define
  X'_{2\alpha'+3\beta'}&=\operatorname{Ad}(w'_{\alpha'})X'_{\alpha'+3\beta'}.
 \end{aligned}
 \]
-Condition (i) follows from \SGARefLink{sga3:xxiii:proposition:3-4-1:item:i}{Proposition 3.4.1(i)}. Four instances of
-(ii) hold by definition:
+Let us now verify the conditions of \SGARefLink{sga3:XXIII:2.5}{2.5}.
+For (i), one has \(t_{\alpha\beta}=e\), \(t'_{\alpha'\beta'}=e\)
+by \SGARefLink{sga3:xxiii:proposition:3-4-1:item:i}{3.4.1(i)}.
+For (ii), by construction:
 \[
 \begin{aligned}
- \operatorname{Ad}(w_\beta)X_\alpha&=X_{\alpha+\beta},&
- \operatorname{Ad}(w'_{\beta'})X'_{\alpha'}&=X'_{d(\alpha+\beta)},\\
- \operatorname{Ad}(w_\alpha)X_\beta&=-X_{3\alpha+\beta},&
- \operatorname{Ad}(w'_{\alpha'})X'_{\beta'}&=-X'_{d(3\alpha+\beta)},\\
- \operatorname{Ad}(w_\beta)X_{3\alpha+\beta}&=X_{3\alpha+2\beta},&
+ \operatorname{Ad}(w_\beta)X_\alpha&=X_{\alpha+\beta},\\
+ \operatorname{Ad}(w'_{\beta'})X'_{\alpha'}
+   &=X'_{\alpha'+3\beta'}=X'_{d(\alpha+\beta)},\\
+ \operatorname{Ad}(w_\alpha)X_\beta&=-X_{3\alpha+\beta},\\
+ \operatorname{Ad}(w'_{\alpha'})X'_{\beta'}
+   &=-X'_{\alpha'+\beta'}=-X'_{d(3\alpha+\beta)},\\
+ \operatorname{Ad}(w_\beta)X_{3\alpha+\beta}&=X_{3\alpha+2\beta},\\
  \operatorname{Ad}(w'_{\beta'})X'_{d(3\alpha+\beta)}
-   &=X'_{d(3\alpha+2\beta)},\\
- \operatorname{Ad}(w_\alpha)X_{\alpha+\beta}&=X_{2\alpha+\beta},&
+   &=\operatorname{Ad}(w'_{\beta'})X'_{\alpha'+\beta'}
+    =X'_{\alpha'+2\beta'}=X'_{d(3\alpha+2\beta)},\\
+ \operatorname{Ad}(w_\alpha)X_{\alpha+\beta}&=X_{2\alpha+\beta},\\
  \operatorname{Ad}(w'_{\alpha'})X'_{d(\alpha+\beta)}
-   &=X'_{d(2\alpha+\beta)}.
+   &=\operatorname{Ad}(w'_{\alpha'})X'_{\alpha'+3\beta'}
+    =X'_{2\alpha'+3\beta'}=X'_{d(2\alpha+\beta)}.
 \end{aligned}
 \]
-The remaining instances follow from \SGARefLink{sga3:xxiii:proposition:3-4-1:item:ii}{Proposition 3.4.1(ii)}; for
-example,
+By \SGARefLink{sga3:xxiii:proposition:3-4-1:item:ii}{3.4.1(ii)}, one has on both sides:
 \[
 \begin{aligned}
- \operatorname{Ad}(w_\alpha)X_{2\alpha+\beta}&=-X_{\alpha+\beta},&
+ \operatorname{Ad}(w_\alpha)X_{2\alpha+\beta}&=-X_{\alpha+\beta},\\
  \operatorname{Ad}(w'_{\alpha'})X'_{d(2\alpha+\beta)}
-   &=-X'_{d(\alpha+\beta)},\\
- \operatorname{Ad}(w_\beta)X_{3\alpha+2\beta}&=-X_{3\alpha+\beta},&
+   &=\operatorname{Ad}(w'_{\alpha'})X'_{2\alpha'+3\beta'}
+    =-X'_{\alpha'+3\beta'}=-X'_{d(\alpha+\beta)},\\
+ &\cdots\\
+ \operatorname{Ad}(w_\beta)X_{3\alpha+2\beta}&=-X_{3\alpha+\beta},\\
  \operatorname{Ad}(w'_{\beta'})X'_{d(3\alpha+2\beta)}
-   &=-X'_{d(3\alpha+\beta)}.
+   &=\operatorname{Ad}(w'_{\beta'})X'_{\alpha'+2\beta'}
+    =-X'_{\alpha'+\beta'}=-X'_{d(3\alpha+\beta)}.
 \end{aligned}
 \]
+(The dots replace four verifications of the same kind.)
 
-For (iii), in characteristic \(3\), the nontrivial relations in
-\(U\) are
+For (iii), by \SGARefLink{sga3:XXIII:3.4.1:item:iii}{3.4.1(iii)}
+and taking into account \(3=0\) on \(S\), the only nontrivial commutation
+relations in \(U\) and \(U'\) are, first in \(U\),
 \[
 \begin{aligned}
  p_\beta(y)p_\alpha(x)
@@ -355,9 +360,25 @@ Define \(\phi:U\to U'\) by
  p'_{\alpha'+\beta'}(v^q)p'_{\alpha'+2\beta'}(w^q).
 \end{aligned}
 \]
-Substituting \(x^{3q},y^q\) in the three displayed relations for
-\(U'\) yields exactly the images of the three relations for \(U\);
-thus \(\phi\) is a homomorphism.
+We must verify that this is a morphism of groups. One checks at once
+that the last three commutation relations can also be written
+\[
+\begin{aligned}
+ p'_{\beta'}(y^q)p'_{\alpha'}(x^{3q})
+  ={}&p'_{\alpha'}(x^{3q})p'_{\beta'}(y^q)
+    p'_{\alpha'+3\beta'}((xy)^{3q})p'_{2\alpha'+3\beta'}((x^2y)^{3q})\\
+  &{}\cdot p'_{\alpha'+\beta'}((x^3y)^q)
+    p'_{\alpha'+2\beta'}((x^3y^2)^q),\\
+ p'_{\alpha'+3\beta'}(y^{3q})p'_{\alpha'}(x^{3q})
+  ={}&p'_{\alpha'}(x^{3q})p'_{\alpha'+3\beta'}(y^{3q})
+    p'_{2\alpha'+3\beta'}(-(xy)^{3q}),\\
+ p'_{\alpha'+\beta'}(y^q)p'_{\beta'}(x^q)
+  ={}&p'_{\beta'}(x^q)p'_{\alpha'+\beta'}(y^q)
+    p'_{\alpha'+2\beta'}(-(xy)^q).
+\end{aligned}
+\]
+This shows that \(\phi\) is indeed a morphism of groups and completes
+the proof of \SGARefLink{sga3:XXIII:4.1.7}{4.1.7}.
 
 \SGARefTarget{sga3:XXIII:4.1.9}
 \SGAParagraph{4.1.9. Semisimple rank at least \(2\)}
@@ -367,24 +388,24 @@ For \(\alpha\in\Delta\), put \(\alpha'=d(\alpha)\). For every
   Z_{\alpha\beta},\qquad Z'_{\alpha'\beta'}.
 \]
 The homomorphism \(M'\to M\) underlying \(h\) induces a
-\(p\)-morphism\footnote{Translator's note: the 1970 text writes
-\(h_{\alpha\beta}:R(Z_{\alpha\beta})\to R(Z'_{\alpha'\beta'})\), and refers below to 2.5,
-twice, for the gluing statement, which is Corollary 2.4.}
+\(q\)-morphism
 \[
-  h_{\alpha\beta}:R(Z'_{\alpha'\beta'})
-    \longrightarrow R(Z_{\alpha\beta}).
+  h_{\alpha\beta}:R(Z_{\alpha\beta})
+    \longrightarrow R(Z'_{\alpha'\beta'}).
 \]
 By the preceding cases, there is a morphism of pinned groups
 \[
   f_{\alpha\beta}:Z_{\alpha\beta}
     \longrightarrow Z'_{\alpha'\beta'}
 \]
-with \(R(f_{\alpha\beta})=h_{\alpha\beta}\). The restrictions
+with \(R(f_{\alpha\beta})=h_{\alpha\beta}\). Let us show that the
+\(f_{\alpha\beta}\) satisfy the gluing condition of \SGARefLink{sga3:XXIII:2.5}{2.5}.
+Indeed, the restrictions
 \[
   f_{\alpha\beta}|_{Z_\alpha},
   \qquad f_{\alpha\alpha}:Z_\alpha\to Z'_{\alpha'}
 \]
 correspond to the same morphism of pinned root data, and therefore
-coincide by uniqueness. \SGARefLink{sga3:XXIII:2.4}{Corollary 2.4} now glues the
+coincide by uniqueness. \SGARefLink{sga3:XXIII:2.5}{2.5} now glues the
 \(f_{\alpha\beta}\) to a morphism \(f:G\to G'\). It is a morphism of
 pinned groups and satisfies \(R(f)=h\), completing the proof.

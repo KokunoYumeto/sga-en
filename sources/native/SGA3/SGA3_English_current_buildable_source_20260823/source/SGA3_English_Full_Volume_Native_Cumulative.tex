@@ -96,6 +96,8 @@
 }
 
 \makeatletter
+\renewcommand{\@pnumwidth}{2.2em}
+\renewcommand{\@tocrmarg}{3.2em}
 \providecommand{\SGARefTarget}[1]{\phantomsection\label{#1}}
 \providecommand{\SGAInlineRefTarget}[1]{%
   \begingroup
@@ -173,6 +175,14 @@
   \small with the collaboration of M.~Artin, J.-E.~Bertin, P.~Gabriel, M.~Raynaud and J.-P.~Serre}
 \date{English edition, November 2026}
 
+\newcommand{\SGAIndexExpose}[1]{\section*{Expos\'e #1}}
+\newcommand{\SGANotation}[2]{\par\smallskip\noindent\(#1\)\nobreak\dotfill\ #2\par}
+\newcommand{\SGAIndexLetter}[1]{\section*{#1}}
+\newcommand{\SGATerm}[3]{%
+  \par\smallskip\noindent\hangindent=1.5em\hangafter=1
+  \if\relax\detokenize{#1}\relax\hspace*{1.5em}\else\textbf{#1}.\ \fi
+  #2\if\relax\detokenize{#3}\relax\else\nobreak\hfill\ \mbox{#3}\fi\par}
+
 \begin{document}
 
 \frontmatter
@@ -184,7 +194,7 @@
 \begingroup\small
 \noindent\textbf{Original edition.} \textit{Sch\'emas en groupes (SGA~3). S\'eminaire de G\'eom\'etrie Alg\'ebrique du Bois Marie 1962/64}, dirig\'e par M.~Demazure et A.~Grothendieck, avec la collaboration de M.~Artin, J.-E.~Bertin, P.~Gabriel, M.~Raynaud et J.-P.~Serre. I: \textit{Propri\'et\'es g\'en\'erales des sch\'emas en groupes}; II: \textit{Groupes de type multiplicatif, et structure des sch\'emas en groupes g\'en\'eraux}; III: \textit{Structure des sch\'emas en groupes r\'eductifs}. Lecture Notes in Mathematics~151, 152 and~153, Springer-Verlag, Berlin, Heidelberg, New York, 1970.\par
 \medskip
-\noindent\textbf{This edition.} English translation produced by AI from the French text of the 1970 printing. Corrections and typesetting are also AI-produced.\par
+\noindent\textbf{This edition.} AI-produced English translation following the 1970 printing alone. First translated in 2026 from the later French re-edition, it was brought back to the 1970 text in October--November 2026. The subsequent collation and typesetting are also AI-produced.\par
 \medskip
 \noindent The rights in the original work belong to its authors or the authors' representatives or heirs. Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are dedicated to the public domain under CC0~1.0. This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue (\url{https://github.com/KokunoYumeto/sga-en/issues}) and we will take it down.\par
 \endgroup
@@ -193,13 +203,36 @@
 \chapter*{About this edition}
 This is an English translation of SGA~3, \emph{Sch\'emas en groupes}, the seminar on group schemes directed by Michel Demazure and Alexandre Grothendieck at the IH\'ES in 1962--64, as published in Lecture Notes in Mathematics 151, 152 and 153 (Springer, 1970).
 
-The translation is AI-translated by GPT-5.6 Sol (OpenAI Codex) and Claude Opus 5.5 (Anthropic). GPT-5.6 Sol translated it in 2026, with Jacob C. Reinhold's \href{https://github.com/jcreinhold/sga/tree/e7a259f3f8608ad3edf9bf6eead3fd504dd2d23e}{English translation} used for comparison and drafting; GPT-6 Astra (OpenAI Codex) checked, corrected and assembled it in September and October 2026. In November 2026 Claude Opus 5.5 revised the whole translation against the 1970 printing, expos\'e by expos\'e, translating anew every passage where the printing differs from the text first translated; the English follows the 1970 text. Misprints of the original are corrected with a note giving the printed reading; where a printed statement needs an extra hypothesis or is false as printed, a note keeps the 1970 statement and gives the reason or a counterexample. Lemmas, proofs and corrections that the re-edition by Philippe Gille and Patrick Polo (Documents Math\'ematiques 7 and 8, Soci\'et\'e math\'ematique de France, 2011) adds are given in Translator's notes and Additions, written independently and citing the re-edition.
+The English was first translated in 2026 from the French re-edition edited by
+Philippe Gille and Patrick Polo (Soci\'et\'e math\'ematique de France, 2011;
+2009 drafts for Volume II). It was brought back to the 1970 printing in
+October--November 2026. On 26 November 2026 the removal of everything derived
+from the later re-edition was undertaken by a script pass; the collation runs
+of 27 and 28 November completed that work against the supplied 1970 scans.
+The text of this edition follows the 1970 printing alone: later notes,
+Additions, corrections and editorial structures have been removed, and the
+printed 1970 readings, including misprints, are preserved without later annotations.
+
+The translation credits are OpenAI Codex (GPT-5.6 Sol, reasoning effort ultra)
+and Claude Opus 5.5 (Anthropic, effort max). GPT-6 Astra (OpenAI Codex)
+previously checked and assembled the English in September and October 2026.
+The script pass of 26 November 2026 used Claude Opus 5.5 (effort high).
+The collation runs of 27 and 28 November 2026 used GPT-6 Astra (OpenAI),
+ChatGPT Pro mode; no unavailable internal effort setting is asserted.
+These checks are textual collation against the 1970 printing, not independent
+certification of the mathematical proofs.
+
+Jacob C. Reinhold's
+\href{https://github.com/jcreinhold/sga/tree/e7a259f3f8608ad3edf9bf6eead3fd504dd2d23e}{English translation},
+snapshot \texttt{e7a259f3f8\allowbreak608ad3edf9\allowbreak bf6eead3fd\allowbreak504dd2d23e}, was used for comparison
+and drafting.
 
 English wording taken from Reinhold's translation remains his, and his CC~BY~4.0 notice applies to his contribution.
 
 \tableofcontents
 
 \mainmatter
+\renewcommand{\thesection}{\arabic{section}}
 
 \SGAInputRoot{INTRO}
 \input{body}
@@ -217,10 +250,8 @@ English wording taken from Reinhold's translation remains his, and his CC~BY~4.0
   \begin{figure}[H]
     \centering
     \SGAThreeNativeInput[#1]{#2}%
-    \caption{#3}
+    \phantomsection
     \label{#4}
-    \par\smallskip
-    {\footnotesize\itshape Source: #5.}
   \end{figure}%
 }
 \makeatother
@@ -249,10 +280,8 @@ English wording taken from Reinhold's translation remains his, and his CC~BY~4.0
   \begin{figure}[H]
     \centering
     \resizebox{#1}{!}{\SGAThreeNativeInput{#2}}%
-    \caption{#3}
+    \phantomsection
     \label{#4}
-    \par\smallskip
-    {\footnotesize\itshape Source: #5.}
   \end{figure}%
 }
 \input{body}
@@ -317,7 +346,7 @@ Applications to Algebraic Groups}
 \input{body}
 
 \SGAStartExpose{XX}
-\chapter*{Expos\'e XX\\Reductive Groups of Semisimple Rank 1}
+\chapter*{Expos\'e XX\\Reductive Groups of Semisimple Rank}
 \addcontentsline{toc}{chapter}{Expos\'e XX. Reductive Groups of Semisimple Rank 1}
 \begin{center}
   \textit{by M. Demazure}
@@ -325,10 +354,13 @@ Applications to Algebraic Groups}
 \input{body}
 
 \SGAStartExpose{XXI}
+\let\SGASavedSectionNumber\thesection
+\renewcommand{\thesection}{\arabic{section}}
 \counterwithin{theorem}{subsection}
 \renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
 \input{body}
 \counterwithin{theorem}{section}
+\let\thesection\SGASavedSectionNumber
 
 \SGAStartExpose{XXII}
 \input{body}
@@ -364,5 +396,21 @@ Applications to Algebraic Groups}
 \input{body}
 
 \clearpage
+
+\input{inputs/INDEX/tex/components/01_notation_I_p563.tex}
+\input{inputs/INDEX/tex/components/02_notation_I_p564.tex}
+\input{inputs/INDEX/tex/components/03_notation_II_p654.tex}
+\input{inputs/INDEX/tex/components/04_notation_III_p518.tex}
+\input{inputs/INDEX/tex/components/05_notation_III_p519.tex}
+\input{inputs/INDEX/tex/components/06_terminology_p520.tex}
+\input{inputs/INDEX/tex/components/07_terminology_p521.tex}
+\input{inputs/INDEX/tex/components/08_terminology_p522.tex}
+\input{inputs/INDEX/tex/components/09_terminology_p523.tex}
+\input{inputs/INDEX/tex/components/10_terminology_p524.tex}
+\input{inputs/INDEX/tex/components/11_terminology_p525.tex}
+\input{inputs/INDEX/tex/components/12_terminology_p526.tex}
+\input{inputs/INDEX/tex/components/13_terminology_p527.tex}
+\input{inputs/INDEX/tex/components/14_terminology_p528.tex}
+\input{inputs/INDEX/tex/components/15_terminology_p529.tex}
 
 \end{document}

@@ -8,189 +8,149 @@ Multiplicative Type, and Canonical Factorization}
 
 \medskip
 \noindent\SGARefTarget{sga3:ix:lemma:6:1}\textbf{Lemma 6.1.}
-\textit{Let \(S\) be a quasi-compact prescheme, and let \(G\) be a
+\textit{Let \(S\) be a quasi-compact prescheme, and let \(K\) be a
 commutative \(S\)-group prescheme, of finite presentation and
 quasi-finite over \(S\). Then there is an integer \(n>0\) such that
 \[
-  n\cdot\operatorname{id}_G=0,
+  n\cdot\operatorname{id}_K=0,
   \qquad\text{that is,}\qquad
-  G={}_nG.
+  K={}_nG.
 \]}
 
 \emph{Proof.}
 When \(S\) is the spectrum of a field \(k\), this was seen in
-VII\textsubscript{A} \SGARefLink{sga3:VIIA:8.5}{8.5}\footnote{Translator's note: the
-Gille--Polo draft re-edition (2009), Expos\'e~IX, adds that \(G\) is then
-finite over \(k\), as VII\textsubscript{A} 8.5 requires: a group quasi-finite
-and of finite type over a field is finite.}: it is enough to take
+VII\textsubscript{B} \SGARefLink{sga3:VIIA:8.5}{8.5}: it is enough to take
 \[
-  n=\deg(G/k).
+  n=\deg[K:k(s)].
 \]
 Suppose now that \(S=\operatorname{Spec}(A)\), where \(A\) is local
 Artinian. Let \(k\) be the residue field of \(A\), put
 \[
-  G_0=G\otimes_A k,
+  K_0=K\otimes_A k,
   \qquad
-  n_0=\deg(G_0/k),
+  n_0=\deg(K_0/k),
 \]
 and distinguish two cases.
 
 \smallskip
 \SGARefTarget{sga3:ix:lemma:6:1:proof:item:a}\noindent\textit{(a) \(k\) has characteristic zero.}
-Then \(G_0\) is separable over \(k\), and hence \(G\) is unramified over
-\(S\). The unit section of \(G\) is therefore an open immersion, so
+Then \(K_0\) is separable over \(k\), and hence \(K\) is unramified over
+\(S\). The unit section of \(K\) is therefore an open immersion, so
 \[
-  {}_nG=\operatorname{Ker}(n\cdot\operatorname{id}_G)
+  {}_nG=\operatorname{Ker}(n\cdot\operatorname{id}_K)
 \]
-is an open subscheme of \(G\). For it to equal \(G\), it is consequently
+is an open subscheme of \(K\). For it to equal \(K\), it is consequently
 enough that it do so set-theoretically; thus one may take \(n=n_0\).
 
 \smallskip
 \SGARefTarget{sga3:ix:lemma:6:1:proof:item:b}\noindent\textit{(b) \(k\) has characteristic \(p>0\).}
-Let \(\mathfrak m\) be the maximal ideal of \(A\), and put
-\[
-  S_r=\operatorname{Spec}(A/\mathfrak m^{r+1})
-  \qquad (r\geq0).
-\]
-Choose an integer \(m\) such that \(\mathfrak m^{m+1}=0\). We claim that
+Let \(\underline{\mathfrak m}\) be the maximal ideal of \(A\). Choose an integer \(m\) such that \(\underline{\mathfrak m}^{m+1}=0\). We claim that
 one may take \(n=p^mn_0\). Indeed, arguing by induction on \(m\) and
 putting \(n'=p^{m-1}n_0\), we may suppose that
-\(n'\cdot\operatorname{id}_G\) induces the zero endomorphism on
+\(n'\cdot\operatorname{id}_K\) induces the zero endomorphism on
 \[
-  G_{m-1}=G\times_S S_{m-1}.
+  K_{m-1}=K\otimes_A(A/\underline{\mathfrak m}^m).
 \]
-The set of endomorphisms \(u\) of \(G\) having this property is in
-one-to-one correspondence with \(H^1(G,M)\), where \(M\) is the group
+The set of endomorphisms \(u\) of \(K\) having this property is in
+one-to-one correspondence with \(H^1(K,M)\), where \(M\) is the group
 functor over \(S\) defined by
 \SGARefTarget{sga3:ix:lemma:6:1:display:01}
 \[
   T\longmapsto
-  \operatorname{Hom}_{\mathscr O_{T_0}}
+  \operatorname{Hom}_{\underline{O}_{T_0}}
   \bigl(
-    g_0^*(\Omega^1_{G_0/S_0}),
-    \mathfrak m^m\mathscr O_T
+    g_0^*(\underline{\Omega}^1_{K_0/S_0}),
+    \underline{\mathfrak m}^m\underline{O}_T
   \bigr)
 \]
 (\(g:T\to S\) denoting the structural projection, and
 \(g_0:T_0\to S_0\) the projection deduced by the base change
 \(S_0\to S\)); cf.\ \SGARefLink{sga3:iii:section:2}{III~2}. One checks that this one-to-one
 correspondence respects the group laws, which implies that the
-endomorphisms \(u\) in question satisfy \(pu=0\).\footnote{Translator's note: the
-Gille--Polo draft re-edition (2009), Expos\'e~IX, replaces this argument by a
-more direct one. In our formulation: an endomorphism \(u\) of \(G\) induces
-\(0\) on \(G_{m-1}\) if and only if, for every \(S\)-prescheme \(T\) and
-every \(x\in G(T)\), the restriction of \(u(x)\) to \(T\times_SS_{m-1}\) is
-the unit, that is, if and only if \(u\) factors through the kernel of the
-canonical homomorphism \(G\to\prod_{S_{m-1}/S}G_{m-1}\)
-(\SGARefLink{sga3:iii:remark:0-1-2}{III 0.1.2}). These endomorphisms thus
-form the group of homomorphisms from \(G\) to this kernel, the sum being
-computed in the kernel. As the ideal \(\mathfrak m^m\) defining \(S_{m-1}\)
-has square zero, \SGARefLink{sga3:iii:corollary:0-9}{III 0.9} identifies
-this kernel with \(M\), a functor in \(k\)-vector spaces; hence
-\(pu=0\).} Thus
+endomorphisms \(u\) in question satisfy \(pu=0\). Thus
 \[
-  pn'\cdot\operatorname{id}_G=0,
+  pn'\cdot\operatorname{id}_K=0,
   \qquad\text{that is,}\qquad
-  p^mn_0\cdot\operatorname{id}_G=0.
+  p^mn_0\cdot\operatorname{id}_K=0.
 \]
 
 Suppose now that \(S\) is Noetherian; this is the case to which the
 general assertion reduces by the usual reduction to the Noetherian
-case.\footnote{Translator's note: the Gille--Polo draft re-edition (2009),
-Expos\'e~IX, spells out this reduction. In our words: \(S\) is a finite
-union of affine open subsets, and the product of integers that work on each
-of them works on \(S\), so \(S\) may be assumed affine; then \(G\), being of
-finite presentation, comes with its group law by base change from a group
-over a subring of finite type over \(\mathbb Z\), which may be taken
-commutative and quasi-finite (EGA IV\(_3\), 8.8.2 and 8.10.5), and an
-integer killing that group kills \(G\).}
+case.
 It is enough to combine the foregoing with \SGARefLink{sga3:ix:lemma:6:2}{the following lemma}.
 
 \medskip
 \noindent\SGARefTarget{sga3:ix:lemma:6:2}\textbf{Lemma 6.2.}
 \textit{Let \(X\) be a quasi-finite prescheme over a Noetherian
-prescheme \(S\), and let \((X_i)_{i\in I}\) be an increasing filtered
-family of subpreschemes having the following property:
+prescheme \(S\), and consider an increasing filtered family of subpreschemes
+\((X^i)_{i\in I}\) with the following property: for every \(s\in S\) and
+integer \(n\geq0\), put
 \[
-\left\{
-\begin{aligned}
- &\text{for every \(s\in S\) and every \(n\geq0\), putting}\\
- &S_{s,n}
-   =\operatorname{Spec}
-      \bigl(\mathscr O_{S,s}/\mathfrak m^{n+1}\bigr),
-   \text{ there is an \(i\in I\) such that}\\
- &X_i\times_S S_{s,n}=X\times_S S_{s,n}.
-\end{aligned}
-\right.
+ S'=\operatorname{Spec}(\underline{O}_{S,s}/\underline{\mathfrak m}^{n+1}),
 \]
-Then there is an \(i\in I\) such that \(X_i=X\).}
+and denote by \(X',X'^{i}\) the preschemes deduced from \(X,X^i\) by the
+base change \(S'\to S\); there is an \(i\in I\) such that \(X'^{i}=X'\).
+Then there is an \(i\in I\) such that \(X^i=X\).}
 
 \emph{Proof.}
 Since \(S\) is Noetherian, there is a maximal open subset \(U\) on which
 \[
-  X|_U=X_i|_U
+  X|_U=X^i|_U
 \]
 for all sufficiently large \(i\). We shall prove that \(U=S\). In other
 words, if \(U\neq S\), we shall find an open subset \(U'\) strictly
 larger than \(U\), and an \(i\), such that
 \[
-  X|_{U'}=X_i|_{U'}.
+  X|_{U'}=X^i|_{U'}.
 \]
 Localizing at a maximal point \(s\) of \(S-U\), we reduce to the case in
 which \(S\) is local with closed point \(s\), and
 \[
-  U=S-\{s\}.
+  U=X-\{s\}.
 \]
-Indeed, put \(S'=\operatorname{Spec}(\mathscr O_{S,s})\). If
+Indeed, put \(S'=\operatorname{Spec}(\underline{O}_{S,s})\). If
 \[
-  X\times_S S'=X_i\times_S S'
+  X\times_S S'=X^i\times_S S'
 \]
 for some \(i\),
-there is an open neighborhood \(V\) of \(s\)\footnote{Translator's note: the
-Gille--Polo draft re-edition (2009), Expos\'e~IX, justifies this step. In our
-words: a quasi-finite morphism is of finite type (EGA II, 6.2.3), so \(X\) is
-of finite presentation over the Noetherian prescheme \(S\), and so is
-\(X_i\), the immersion \(X_i\to X\) being of finite type (EGA I, 6.3.5); as
-\(S'\) is the projective limit of the affine open neighborhoods of \(s\), the
-immersion \(X_i\to X\), which is an isomorphism over \(S'\), is one over
-some such neighborhood (EGA IV\(_3\), 8.8.2).} such that
+there is an open neighborhood \(V\) of \(s\) such that
 \[
-  X|_V=X_i|_V.
+  X|_V=X^i|_V.
 \]
-Taking \(i\) large enough that \(X_i|_U=X|_U\), we then have
+Taking \(i\) large enough that \(X^i|_U=X|_U\), we then have
 \[
-  X|_W=X_i|_W,
+  X|_W=X^i|_W,
   \qquad W=U\cup V.
 \]
 
 For all sufficiently large \(i\), the equality \(X|_U=X_i|_U\) shows
 that \(X_i\) is a closed subprescheme of \(X\), defined by an ideal
-\(\mathscr I^{(i)}\) whose support is contained in
+\(\underline{I}^{(i)}\) whose support is contained in
 \[
   X_0=X\times_S S_0,
 \]
 where
 \[
-  S_n=\operatorname{Spec}(A/\mathfrak m^{n+1}),
+  S_n=\operatorname{Spec}(A/\underline{\mathfrak m}^{n+1}),
   \qquad S=\operatorname{Spec}(A).
 \]
 Since \(X_0\) is quasi-finite over \(S\), it is a finite closed subset
-of the Noetherian prescheme \(X\). Hence \(\mathscr I^{(i)}\) is a
+of the Noetherian prescheme \(X\). Hence \(\underline{I}^{(i)}\) is a
 module of finite length. There is therefore an integer \(n\geq0\) such
 that
 \[
-  \mathscr I^{(i)}
-  \cap\mathfrak m^{n+1}\mathscr O_X=0.
+  \underline{I}^{(i)}
+  \cap\underline{\mathfrak m}^{n+1}\underline{O}_X=0.
 \]
 On the other hand, by the hypothesis of the lemma, after increasing
 \(i\) if necessary we may suppose that the image of
-\(\mathscr I^{(i)}\) in
+\(\underline{I}^{(i)}\) in
 \[
-  \mathscr O_{X_n}
-  =\mathscr O_X/\mathfrak m^{n+1}\mathscr O_X
+  \underline{O}_{X_n}
+  =\underline{O}_X/\underline{\mathfrak m}^{n+1}\underline{O}_X
 \]
-is zero. It follows that \(\mathscr I^{(i)}=0\), and therefore
-\(X_i=X\). \qed
+is zero. It follows that \(\underline{I}^{(i)}=0\), and therefore
+\(X^i=X\). \qed
 
 \medskip
 \noindent\SGARefTarget{sga3:ix:lemma:6:3}\textbf{Lemma 6.3.}
@@ -209,29 +169,19 @@ statement.}%
 
 \emph{Proof.}
 Let \(V\) be the set of points \(x\in K\) having the following
-property: if \(t\) is the image of \(x\) in \(S\), then \(K_t\) is
-quasi-finite (respectively, unramified) over \(\kappa(t)\) at \(x\);
-that is, \(x\) is isolated in \(K_t\) (respectively, it is isolated and
-its local ring in \(K_t\) is a separable extension of \(\kappa(t)\)).
+property: if \(s\) is the image of \(x\) in \(S\), then \(K_s\) is
+quasi-finite (respectively, unramified) over \(k(s)\) at \(x\);
+that is, \(x\) is isolated in \(K_s\) (respectively, it is isolated and
+its local ring in \(K_s\) is a separable extension of \(k(s)\)).
 The set \(V\) is open because \(K\) is locally of finite presentation
-over \(S\).\footnote{Translator's note: the Gille--Polo draft re-edition
-(2009), Expos\'e~IX, refers here to EGA IV\(_3\), 13.1.4, and EGA
-IV\(_4\), 17.4.1: the points isolated in their fiber form an open set, and so
-do, for a morphism locally of finite presentation, the points at which it is
-unramified, a condition that can be checked on the fiber.}
-If \(\epsilon\) denotes the unit section of \(K\), then
-\(\epsilon^{-1}(V)\) is open. By hypothesis it contains \(s\), and is
+over \(S\).
+If \(g\) denotes the unit section of \(K\), then
+\(g^{-1}(V)\) is open. By hypothesis it contains \(s\), and is
 therefore an open neighborhood \(U\) of \(s\). This \(U\) has the
 required property. Indeed, if \(t\in U\), then \(K_t\), being a group
 locally of finite type over \(\kappa(t)\), is locally quasi-finite
 (respectively, unramified) over \(\kappa(t)\) because it has that
-property at \(\epsilon(t)\); cf.\ VI\textsubscript{B} \SGARefLink{prop:sga3-VIB-1.3}{1.3}.\footnote{Translator's
-note: the 1970 text leaves the number blank (``cf.\ VI''); the Gille--Polo
-draft re-edition (2009), Expos\'e~IX, supplies VI\textsubscript{B} 1.3,
-which says that a morphism of groups over a field whose source is locally of
-finite type is locally quasi-finite (respectively, unramified) as soon as it
-is so at one point; it is applied here to the structural morphism of
-\(K_t\).} \qed
+property at the unit element; cf.\ \quad VI. \qed
 
 Combining \SGARefLink{sga3:ix:lemma:6:1}{6.1} and
 \SGARefLink{sga3:ix:lemma:6:3}{6.3}, one obtains:
@@ -281,12 +231,7 @@ Put \(K=\operatorname{Ker}(u)\). The hypothesis on \(u_s\) says that
 separated over \(S\), the group \(K\) is a closed subgroup of \(H\).
 If \(S\) is not assumed locally Noetherian, but \(G\) is assumed locally
 of finite presentation over \(S\), then \(K\) is locally of finite
-presentation over \(S\).\footnote{Translator's note: the Gille--Polo draft
-re-edition (2009), Expos\'e~IX, notes that it is enough here for \(G\) to be
-locally of finite type over \(S\): then \(u:H\to G\) is locally of finite
-presentation, since \(H\) is of finite presentation over \(S\) (EGA
-IV\(_1\), 1.4.3\,(v)), and so is its base change \(K\to S\) by the unit
-section \(S\to G\).} It is therefore of finite
+presentation over \(S\). It is therefore of finite
 presentation over \(S\), since it is separated over \(S\) (as \(H\)
 is) and quasi-compact over \(S\) (being closed in \(H\), which is
 quasi-compact over \(S\)). Corollary
@@ -315,9 +260,7 @@ The argument is the same as in
 be separated over \(S\) is unnecessary in order to ensure that
 \(K=\operatorname{Ker}(u)\) is closed in \(H\), since the assumption
 that all the \(u_s\) are monomorphisms implies that \(K\) is
-set-theoretically reduced to the unit section of \(H\).\footnote{Translator's
-note: the 1970 text, like the Gille--Polo draft re-edition (2009),
-Expos\'e~IX, has ``of \(G\)''.} \qed
+set-theoretically reduced to the unit section of \(G\). \qed
 
 \medskip
 \noindent\SGARefTarget{sga3:ix:theorem:6:8}\textbf{Theorem 6.8.}
@@ -343,11 +286,7 @@ is a subgroup of \(H\) of multiplicative type and of finite type, and
 \]
 where \(H/K\) is of multiplicative type and of finite type,
 \(u'\) is the canonical homomorphism and is faithfully flat, and
-\(u''\) is a monomorphism.\footnote{Translator's note: the Gille--Polo
-draft re-edition (2009), Expos\'e~IX, adds that \(u'\) is affine. Indeed
-\(H\) is affine over \(S\), and \(H/K\), being of multiplicative type, is
-separated over \(S\); a morphism of \(S\)-preschemes from a prescheme affine
-over \(S\) to a prescheme separated over \(S\) is affine.}
+\(u''\) is a monomorphism.
 \end{itshape}
 
 \emph{N.B.}
@@ -370,10 +309,7 @@ group \(K_s\) is a closed subgroup of
 \[
   H_s=D_{\kappa(s)}(M).
 \]
-By \SGARefLink{sga3:ix:proposition:8:1}{8.1},\footnote{Translator's note:
-the 1970 text refers here to ``IV 4.7.5'', a number that Expos\'e~IV does
-not have; the statement used is 8.1, to which the Gille--Polo draft
-re-edition (2009), Expos\'e~IX, corrects the reference.}
+By IV 4.7.5,
 it is therefore of the form \(D_{\kappa(s)}(N)\), where \(N\) is a
 quotient of \(M\). Put
 \[
@@ -383,7 +319,7 @@ Then \(K'\) is a subgroup of \(H\) of multiplicative type. Let
 \[
   v':K'\longrightarrow G
 \]
-be the homomorphism induced by \(u\).
+be the homomorphism induced by \(G\).
 By construction, \(v'_s\) is the unit homomorphism. Corollary
 \SGARefLink{sga3:ix:corollary:5:2}{5.2} therefore gives an open
 neighborhood \(U\) of \(s\) such that
@@ -449,7 +385,6 @@ multiplicative type and \(G\) affine. Then the canonical map
 \SGARefTarget{sga3:ix:theorem:7:1:equation:x}
 \begin{equation}
   \tag{x}
-  \theta:
   \operatorname{Hom}_{S\text{-}\mathrm{gr}}(H,G)
   \longrightarrow
   \varprojlim_n
@@ -492,10 +427,8 @@ where
   \qquad
   B_n=B\otimes_AA_n,
   \qquad
-  C_n=C\otimes_AA_n.
+  C=C\otimes_AA_n.
 \]
-\emph{[The source prints \(C=C\otimes_AA_n\) in the last equality;
-\(C_n\) is intended.]}
 Put
 \SGARefTarget{sga3:ix:theorem:7:1:display:02}
 \[
@@ -513,18 +446,10 @@ along the filter of complements of finite subsets of \(M\). In particular, the c
 \[
   B\longrightarrow\widehat B
 \]
-is injective, whence it follows at once that the map \(\theta\) of
-\SGARefLink{sga3:ix:theorem:7:1:equation:x}{\((x)\)} is injective.\footnote{Translator's
-note: the Gille--Polo draft re-edition (2009), Expos\'e~IX, spells out this
-step. In our words: for \(\varphi:C\to B\) compatible with the diagonal maps,
-the reductions \(\varphi_n=\varphi\otimes_AA_n\) define in the limit a
-homomorphism \(\widehat\varphi:\widehat C\to\widehat B\), which depends only
-on \((\varphi_n)_{n\geq0}\), and \(\varphi\) followed by \(B\to\widehat B\)
-equals \(C\to\widehat C\) followed by \(\widehat\varphi\). Since
-\(B\to\widehat B\) is injective, \(\varphi\) is determined by its
-reductions.}
+is injective, whence it follows at once that the map of
+\SGARefLink{sga3:ix:theorem:7:1:equation:x}{\((x)\)} is injective.
 
-We prove that \(\theta\) is surjective. Let
+We prove that this map is surjective. Let
 \((\varphi_n)_{n\geq0}\) be a projective system; we must show that it is
 obtained by reduction from some \(\varphi\) in the left-hand side of
 \SGARefLink{sga3:ix:theorem:7:1:equation:x}{\((x)\)}. A priori, the system \((\varphi_n)\) defines a homomorphism
@@ -568,7 +493,7 @@ Taking the projective limit of the analogous diagrams defined by the
     \arrow[r,"\Phi"]
     \arrow[d,"\Delta_G"']
   & \widehat B
-    \arrow[d,"\widehat\Delta_H"]
+    \arrow[d,"\Delta_H"]
   \\
   C\otimes_A C
     \arrow[r,"\Psi"]
@@ -578,7 +503,7 @@ Taking the projective limit of the analogous diagrams defined by the
 where \(\Psi\) is the composite
 \SGARefTarget{sga3:ix:theorem:7:1:display:04}
 \[
-  C\otimes_A C
+  C\xrightarrow{G}C\otimes_A C
   \xrightarrow{\ \Phi\otimes\Phi\ }
   \widehat B\otimes_A\widehat B
   \longrightarrow
@@ -589,20 +514,7 @@ every \(f\in C\), the element \(\Phi(f)\in\widehat B\) has the property
 that its image under \(\widehat\Delta_H\) is a ``decomposable'' element
 of \(\widehat{B\otimes_A B}\), namely an element in the image of
 \(\widehat B\otimes_A\widehat B\). It remains only to apply
-\SGARefLink{sga3:ix:lemma:7:2}{the following lemma}.\footnote{Translator's note:
-the Gille--Polo draft re-edition (2009), Expos\'e~IX, indicates how the lemma
-is applied. In our formulation: \(\widehat B\) is identified with the
-families \((a_m)\) of \(A^M\) tending to \(0\), and
-\(\widehat{B\otimes_AB}\), the completion of
-\(A(M\times M)=A(M)\otimes_AA(M)\), likewise with a submodule of
-\(A^{M\times M}\). As \(\Delta_H(e_m)=e_m\otimes e_m\) for the canonical
-basis \((e_m)\) of \(A(M)\), the map \(\widehat\Delta_H\) sends \((a_m)\) to
-the family equal to \(a_m\) at \((m,m)\) and to \(0\) off the diagonal,
-while the image of \(\widehat B\otimes_A\widehat B\) consists of families
-\(\bigl(\sum_ib^i_mc^i_{m'}\bigr)\) with finitely many \(b^i,c^i\) in
-\(\widehat B\subset A^M\). The lemma, applied to
-\(\widehat\Delta_H(\Phi(f))\), shows that \(\Phi(f)\) has finite support,
-that is, lies in \(B\).}
+\SGARefLink{sga3:ix:lemma:7:2}{the following lemma}.
 
 \medskip
 \noindent\SGARefTarget{sga3:ix:lemma:7:2}\textbf{Lemma 7.2.}
@@ -636,13 +548,13 @@ By \SGARefLink{sga3:ix:lemma:7:2:item:i}{(i)}, the family \((a_{m,m'})\) is dete
 \[
   a_m=a_{m,m}.
 \]
-For \(x=(x_n)_{n\in M}\in A(M)\), put
+For \(x=(x_n)_{n\in M}\in A^{(M)}\), put
 \[
   (u\cdot x)_m=\sum_{m'}a_{m,m'}x_{m'}.
 \]
 Thus \((a_{m,m'})\) is viewed as the matrix of a homomorphism
 \[
-  u:A(M)\longrightarrow A^M.
+  u:A^{(M)}\longrightarrow A^M.
 \]
 Condition \SGARefLink{sga3:ix:lemma:7:2:item:i}{(i)} gives simply
 \[
@@ -654,14 +566,14 @@ On the other hand, condition \SGARefLink{sga3:ix:lemma:7:2:item:ii}{(ii)} gives
 \[
   u\cdot x\in\sum_i A\cdot b^i.
 \]
-Hence \(u(A(M))\) lies in a finitely generated \(A\)-module. If
-\((e_m)_{m\in M}\) denotes the canonical basis of
+Hence \(u(A^{(I)})\) lies in a finitely generated \(A\)-module. If
+\((e^m)_{m\in M}\) denotes the canonical basis of
 \[
-  A(M)\subset A^M,
+  A^{(M)}\subset A^M,
 \]
-then all the elements \(a_me_m\) lie in a finitely generated
+then all the elements \(a_me^m\) lie in a finitely generated
 \(A\)-module. Since \(A\) is Noetherian, the module generated by these
-elements is itself finitely generated. Because the \(e_m\) are linearly
+elements is itself finitely generated. Because the \(e^m\) are linearly
 independent, all but finitely many of the \(a_m\) are zero. This proves
 the lemma, and hence Theorem \SGARefLink{sga3:ix:theorem:7:1}{7.1} when
 \(H\) is diagonalizable. \qed
@@ -702,7 +614,7 @@ diagonalizable. Moreover, \(S'\), and hence \(S''\), is affine. If
   S''=\operatorname{Spec}(A''),
 \]
 then \(A'\) and \(A''\) are separated and complete for the topologies
-defined by \(IA'\) and \(IA''\), respectively, because both are finite
+defined by \(JA'\) and \(JA''\), respectively, because both are finite
 over \(A\).
 
 Since \(S'\to S\) and \(S'_n\to S_n\) are covering morphisms, we obtain
@@ -794,7 +706,7 @@ multiplicative type.}
 
 \textit{The analogous statement with
 \[
-  G=H=\mathbf G_a
+  G=H=\underline{G}_a
 \]
 is false in general. Indeed, take \(A\) of characteristic \(p>0\), and
 define the \(u_n\), by reduction modulo \(I^{n+1}\), from an additive
@@ -807,16 +719,16 @@ where the \(a_n\in A\) tend to zero for the \(I\)-adic topology, but not
 for the discrete topology.}
 
 \textit{The statement of \SGARefLink{sga3:ix:theorem:7:1}{7.1} also becomes false if the hypothesis that
-\(G\) be affine is omitted, even when \(H=\mathbf G_m\). An example,
+\(G\) be affine is omitted, even when \(H=\underline{G}_m\). An example,
 with \(A\) a complete discrete valuation ring, is obtained from an
 elliptic curve over the fraction field \(K\) of \(A\) whose reduction,
-in the N\'eron--Kodaira theory, say, is the group \(\mathbf G_m\) over the
+in the N\'eron--Kodaira theory, say, is the group \(\underline{G}_m\) over the
 residue field \(k\). One then has a smooth commutative group scheme \(G\)
-over \(S\), with special fiber \(\mathbf G_{m,k}\). By \SGARefLink{sga3:ix:theorem:3:6}{3.6} this permits
+over \(S\), with special fiber \(\underline{G}_{m,k}\). By \SGARefLink{sga3:ix:theorem:3:6}{3.6} this permits
 the construction of a projective system of isomorphisms
 \[
   u_n:H_n\xrightarrow{\ \sim\ }G_n,
-  \qquad H=\mathbf G_{m,A},
+  \qquad H=\underline{G}_{m,A},
 \]
 while the generic fiber of \(G\) is an abelian variety. Consequently,
 there is no homomorphism of \(S\)-groups \(H\to G\) other than the zero

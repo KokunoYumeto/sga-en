@@ -22,8 +22,7 @@ holds: for every local prescheme \(S'\) over \(S\), with residue field
 \[
   \operatorname{Spec}(k)=S'_0\longrightarrow F,
 \]
-there exists an \(S\)-morphism \(S'\to F\) extending it.\footnote{Translator's note: the 1970 text has \(S'\to S\); the
-morphism extends \(S'_0\to F\), so its target is~\(F\).}}
+there exists an \(S\)-morphism \(S'\to S\) extending it.}
 
 \item[(iii)] \SGARefTarget{sga3:xi:proposition:3:1:item:iii}
 \textit{Suppose that \(S\) is locally noetherian.  Then \(F\) is a
@@ -142,16 +141,14 @@ implications.
 Assume \SGARefLink{sga3:xi:proposition:3:1:item:ii}{(ii)}.  Let \(U\) be the set of points \(s\in S\) for which the
 canonical monomorphism
 \[
-  \operatorname{Spec}\kappa(s)\longrightarrow S
+  \operatorname{Spec}k(s)\longrightarrow S
 \]
 factors through \(F\).  By the last condition in \SGARefLink{sga3:xi:proposition:3:1:item:ii}{(ii)}, for every
 \(s\in U\), the canonical map
-\(\operatorname{Spec}\mathscr O_{S,s}\to S\), equivalently its
-factorization through \(U\), factors through \(F\).  The local ring
-\(\mathscr O_{S,s}\) is the direct limit of the rings of affine
+\(\operatorname{Spec}\underline O_{S,s}\to U\), factors through \(F\).  The local ring
+\(\underline O_{S,s}\) is the direct limit of the rings of affine
 neighborhoods of \(s\).  Since \(F\) commutes with direct limits of
-rings, for every \(s\in U\)\footnote{Translator's note: the 1970 text has \(s\in S\) here; the
-argument, and the conclusion \(U^s\subset U\), need \(s\in U\).} there is an open neighborhood
+rings, for every \(s\in S\) there is an open neighborhood
 \(U^s\) such that the canonical immersion \(U^s\to S\) factors
 through \(F\).  It follows that \(U^s\subset U\), and hence that
 \(U\) is open.
@@ -171,7 +168,7 @@ spectrum of a field and hence has a single point \(s'\).  Let \(s\)
 be the point of \(S\) below \(s'\).  We claim that the given
 \(S\)-morphism \(S'\to F\) factors through
 \[
-  \operatorname{Spec}\kappa(s)=S_0\longrightarrow F.
+  \operatorname{Spec}k(s)=S_0\longrightarrow F.
 \]
 This implies \(s\in U\) and proves the assertion.  Since
 \(S'\to S_0\) is an fpqc covering and \(F\) is a sheaf for the fpqc
@@ -189,18 +186,18 @@ Now assume \SGARefLink{sga3:xi:proposition:3:1:item:iii}{(iii)}, with \(S\) loca
 prove the last condition of \SGARefLink{sga3:xi:proposition:3:1:item:ii}{(ii)}; by the preceding proof, it is
 enough to do so when
 \[
-  S'=\operatorname{Spec}\mathscr O_{S,s}
+  S'=\operatorname{Spec}\underline O_{S,s}
 \]
 for some \(s\in S\).  Put
 \[
-  A=\mathscr O_{S,s},
+  A=\underline O_{S,s},
   \qquad
-  A_n=A/\mathfrak m^{\,n+1},
+  A_n=A/\underline m^{\,n+1},
   \qquad
   S_n=\operatorname{Spec}(A_n).
 \]
 Because \(F\to S\) is infinitesimally smooth, the given morphism
-\(S'_0\to F\) extends to morphisms \(S_n\to F\).  Since \(F\to S\)
+\(S_0\to F\) extends to morphisms \(S_n\to F\).  Since \(F\to S\)
 is a monomorphism, these morphisms form an element of
 \(\varprojlim_n F(S_n)\).  Since \(F\) commutes with adic inverse
 limits of local artinian rings, they arise from a morphism
@@ -289,9 +286,9 @@ it is a sheaf, it commutes with direct limits of rings, and it
 commutes with adic inverse limits of local artinian rings.  Indeed,
 \(F\), \(X_i\), and \(X_j\) satisfy these conditions, and the
 conditions are stable under finite inverse limits, in particular
-under fiber products.  Since every \(X_i\to F\) is a monomorphism,
-both projections are monomorphisms, each being obtained from one of
-these maps by base change.  Finally, being infinitesimally étale is
+under fiber products.  Since \(X_i\to F\) is a monomorphism, so is
+\(v_{i,j}:X_{i,j}\to X_i\), obtained from it by the base change
+\(X_j\to F\); symmetrically, \(v_{j,i}\) is a monomorphism.  Finally, being infinitesimally étale is
 also preserved by base change.  Thus the hypotheses of \SGARefLink{sga3:xi:proposition:3:1:item:iii}{3.1(iii)} are
 satisfied.
 
@@ -301,15 +298,13 @@ to construct in the usual way an \(S\)-prescheme \(X\), in which the
 intersections \(X_i\cap X_j\), and \(v_{i,j}\), \(w_{i,j}\) with the
 canonical immersions.
 
-Put\footnote{Translator's note: the 1970 text writes \(\underline X\) for this coproduct,
-and \(R=\underline X\times_F\underline X\), but also \(R\rightrightarrows Y\) and \(X=Y/R\); we
-write \(Y\) throughout.}
+Put
 
 \SGARefTarget{sga3:xi:display:3:5:coproduct}
 \[
-  Y=\coprod_i X_i.
+  \underline X=\coprod_i X_i.
 \]
-Then \(X\) is also the quotient of \(Y\) by the equivalence relation
+Then \(X\) is also the quotient of \(\underline X\) by the equivalence relation
 
 \SGARefTarget{sga3:xi:display:3:5:relation}
 \[
@@ -320,25 +315,25 @@ whose two projections \(v,w\) are defined by the \(v_{i,j}\) and
 \(w_{i,j}\), respectively.
 
 More precisely, because \(F\) is an fpqc sheaf, the morphisms
-\(u_i:X_i\to F\) induce a morphism \(u:Y\to F\), and
+\(u_i:X_i\) arise from a morphism \(\underline u:\underline X\to F\), and
 
 \SGARefTarget{sga3:xi:display:3:5:kernel-relation}
 \[
-  R=Y\times_FY
+  R=\underline X\times_F\underline X
 \]
-is exactly the equivalence relation defined by \(u\).  The quotient
+is exactly the equivalence relation defined by \(\underline u\).  The quotient
 \(X=Y/R\) is also a quotient in the category of fpqc sheaves, and
 even in the category of Zariski sheaves; this follows directly from
-the definitions of quotient and sheaf.  Consequently, \(u\) factors
+the definitions of quotient and sheaf.  Consequently, \(\underline u\) factors
 uniquely through a morphism
 
 \SGARefTarget{sga3:xi:display:3:5:induced-map}
 \[
-  \overline u:X\longrightarrow F,
+  u:X\longrightarrow F,
 \]
 and \SGARefLink{sga3:xi:display:3:5:induced-map}{this morphism} is a monomorphism.
 
-It remains to show that \(\overline u\) is an isomorphism.  Since
+It remains to show that \(u\) is an isomorphism.  Since
 \(F\) is of local nature, we may assume that \(S\) is affine.  Since
 \(F\) also commutes with direct limits of rings, it is enough, by
 \SGARefLink{sga3:xi:remark:3:4}{3.4}, to verify that, for every

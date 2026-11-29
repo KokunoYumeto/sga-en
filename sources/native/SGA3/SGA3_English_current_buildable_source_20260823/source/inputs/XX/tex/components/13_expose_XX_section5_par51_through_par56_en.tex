@@ -25,13 +25,10 @@ isomorphic to \(\mathrm{GL}_{2,S}\).  It is therefore an affine smooth
 \noindent\textit{Remark.}
 Let \(L'\) and \(L''\) be invertible sheaves on \(S\) such that
 \[
- L=L'\otimes L''^{-1}.
+ L=L''\otimes L'^{-1}.
 \]
 Then the formulas \((x,y)\mapsto(ax+by,cx+dy)\) define an
-isomorphism of \(S\)-groups\footnote{Translator's note: the 1970 text has \(L=L''\otimes L'^{-1}\);
-the Gille--Polo re-edition (2011), Exposé~XX, corrects it. Since \(b\) is a section of \(L\) and
-\(y\) one of \(L''\), \(by\) must be a section of \(L'\), which requires \(L\otimes L''=L'\);
-likewise \(cx\), with \(c\) in \(L^{-1}\), must lie in \(L''\).}
+isomorphism of \(S\)-groups
 \[
  \mathrm{GL}_L\xrightarrow{\ \sim\ }\mathrm{GL}(L'\oplus L'').
 \]
@@ -82,7 +79,7 @@ relative codimension \(2\).  For \(s\in S\), let
  X\in\Gamma(s,L\otimes s)^\times.
 \]
 The section
-\(\begin{psmallmatrix}0&X\\-X^{-1}&0\end{psmallmatrix}\) of
+\(\begin{psmallmatrix}0&-X\\X^{-1}&0\end{psmallmatrix}\) of
 \(\mathrm{GL}_{L,s}\) normalizes \(t_G(\mathbb G_{m,s}^{\,2})\) and
 does not centralize it.  \SGARefLink{sga3:xix:definition:1:6:1}{Exposé XIX, 1.6} therefore shows that
 \(\mathrm{GL}_L\) is reductive of semisimple rank \(1\), with maximal
@@ -188,14 +185,7 @@ The morphism \(w_{\alpha_G}\) is then
  w_{\alpha_G}\begin{pmatrix}0&X\\0&0\end{pmatrix}
  =\begin{pmatrix}0&X\\-X^{-1}&0\end{pmatrix};
 \]
-the morphism \(a_{\alpha_G}\) is\footnote{Translator's note: the Gille--Polo re-edition (2011), Exposé~XX, describes these morphisms explicitly. In
-our formulation: \(N^\times\) consists of the matrices
-\(\left(\begin{smallmatrix}0&P\\Q&0\end{smallmatrix}\right)\) with \(P\) and \(Q\) invertible
-sections of \(L=\mathfrak g^{\alpha_G}\) and \(L^{-1}\); conjugation by such a matrix sends
-\(\left(\begin{smallmatrix}0&0\\Y&0\end{smallmatrix}\right)\) to
-\(\left(\begin{smallmatrix}0&PQ^{-1}Y\\0&0\end{smallmatrix}\right)\), so that
-\(a_{\alpha_G}(w)\in L^{\otimes2}\) acts on \(\mathfrak g^{-\alpha_G}=L^{-1}\) as multiplication by
-\(PQ^{-1}\).}
+the morphism \(a_{\alpha_G}\) is
 \[
  a_{\alpha_G}\begin{pmatrix}0&P\\Q&0\end{pmatrix}=PQ^{-1}.
 \]
@@ -221,26 +211,26 @@ Thus the following diagram is commutative:
 \begin{tikzpicture}[>=stealth,
   every node/.style={inner sep=2pt},
   every path/.style={line width=.45pt}]
-  \node (top) at (0,3.0) {$\mathbb G_{m,S}$};
+  \node (top) at (0,-3.0) {$\mathbb G_{m,S}$};
   \node (left) at (-5.5,0) {$\mathbb G_{m,S}$};
   \node (ts) at (-1.9,0) {$t_S(\mathbb G_{m,S})$};
   \node (tp) at (1.9,0) {$t_P(\mathbb G_{m,S})$};
   \node (right) at (5.5,0) {$\mathbb G_{m,S}$};
-  \node (bottom) at (0,-3.0) {$\mathbb G_{m,S}$};
+  \node (bottom) at (0,3.0) {$\mathbb G_{m,S}$};
 
-  \draw[->] (top) -- node[pos=.48,above left] {$\mathrm{id}$} (left);
-  \draw[->] (top) -- node[pos=.55,above left] {$\alpha_S^\ast$} (ts);
-  \draw[->] (top) -- node[pos=.55,above right] {$\alpha_P^\ast$} (tp);
-  \draw[->] (top) -- node[pos=.48,above right] {$2$} (right);
+  \draw[->] (top) -- node[pos=.48,below left] {$\mathrm{id}$} (left);
+  \draw[->] (top) -- node[pos=.55,below left] {$\alpha_S^\ast$} (ts);
+  \draw[->] (top) -- node[pos=.55,below right] {$\alpha_P^\ast$} (tp);
+  \draw[->] (top) -- node[pos=.48,below right] {$2$} (right);
 
   \draw[->] (left) -- node[above] {$t_S$} (ts);
   \draw[->] (ts) -- node[above] {$p_T$} (tp);
   \draw[->] (right) -- node[above] {$t_P$} (tp);
 
-  \draw[->] (left) -- node[pos=.48,below left] {$2$} (bottom);
-  \draw[->] (ts) -- node[pos=.55,below left] {$\alpha_S$} (bottom);
-  \draw[->] (tp) -- node[pos=.55,below right] {$\alpha_P$} (bottom);
-  \draw[->] (right) -- node[pos=.48,below right] {$\mathrm{id}$} (bottom);
+  \draw[->] (left) -- node[pos=.48,above left] {$2$} (bottom);
+  \draw[->] (ts) -- node[pos=.55,above left] {$\alpha_S$} (bottom);
+  \draw[->] (tp) -- node[pos=.55,above right] {$\alpha_P$} (bottom);
+  \draw[->] (right) -- node[pos=.48,above right] {$\mathrm{id}$} (bottom);
 \end{tikzpicture}
 \end{center}
 Its central portion is the commutative diagram of \SGARefLink{sga3:xx:4.1}{4.1}

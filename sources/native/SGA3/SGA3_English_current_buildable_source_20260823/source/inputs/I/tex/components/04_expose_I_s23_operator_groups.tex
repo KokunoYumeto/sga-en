@@ -73,10 +73,10 @@ sub-\(\widehat{\mathscr C}\)-groups of \(\mathbf G\) defined by
 \begin{align*}
   (\underline{\operatorname{Norm}}_{\mathbf G}\mathbf F)(S)
     &={}
-      \{g\in\mathbf G(S)\mid \rho(g)\mathbf F_S=\mathbf F_S\}\\
+      \{g\in\mathbf G(S)\mid \rho(g)\mathbf F_S\subset\mathbf F_S\}\\
     &={}
       \{g\in\mathbf G(S)\mid
-        \rho(g)\mathbf F(S')=\mathbf F(S')
+        \rho(g)\mathbf F(S')\subset\mathbf F(S')
         \text{ for every }S'\to S\},\\
   (\underline{\operatorname{Centr}}_{\mathbf G}\mathbf F)(S)
     &={}
@@ -87,42 +87,7 @@ sub-\(\widehat{\mathscr C}\)-groups of \(\mathbf G\) defined by
         \rho(g)|_{\mathbf F(S')}=\operatorname{id}
         \text{ for every }S'\to S\}.
 \end{align*}
-Here the vertical bar after \(\rho(g)\) denotes restriction.\footnote{Translator's note: in the definition of
-\(\underline{\operatorname{Norm}}_{\mathbf G}\mathbf F\), the 1970 text has
-the inclusions \(\rho(g)\mathbf F_S\subset\mathbf F_S\) and
-\(\rho(g)\mathbf F(S')\subset\mathbf F(S')\); the Gille--Polo re-edition
-(2011), Exposé~I, replaces them by equalities, so that one obtains a
-subgroup. With the inclusions, the set of such \(g\) is stable under
-products but not always under inverses: let the constant group
-\(S\mapsto\mathbb Z\) act by translations on the constant functor
-\(S\mapsto\mathbb Z\), and let \(\mathbf F\) be the constant subfunctor
-\(S\mapsto\mathbb N\); then \(1\) maps \(\mathbf F\) into itself and \(-1\)
-does not. See Exposé~VI\textsubscript{B}, \SGARefLink{prop:sga3-VIB-6.4}{6.4}, for conditions under
-which the two definitions agree.}
-
-\par\medskip\noindent\SGAInlineRefTarget{sga3:i:scholium:2-3-3-1}%
-\emph{Addition} (after the Gille--Polo re-edition (2011), Exposé~I, 2.3.3.1
-and 2.3.3.2; our formulation). A section \(x\in\Gamma(\mathbf E)\) (1.2),
-that is, a compatible family of elements \(x_S\in\mathbf E(S)\) (an element
-of \(\mathbf E(S_0)\) when \(\mathscr C\) has a final object \(S_0\)),
-defines the subobject \(S\mapsto\{x_S\}\) of \(\mathbf E\); its normalizer
-and its centralizer coincide, and this sub-\(\widehat{\mathscr C}\)-group,
-the \emph{stabilizer} \(\underline{\operatorname{Stab}}_{\mathbf G}(x)\) of
-\(x\), is given by
-\(\underline{\operatorname{Stab}}_{\mathbf G}(x)(S)=\{g\in\mathbf G(S)\mid\rho(g)x_S=x_S\}\).
-If \(\mathscr C\) has a final object \(S_0\) and fibre products,
-\(\mathbf G=\mathbf h_G\) and \(\mathbf E=\mathbf h_E\), then
-\(x:S_0\to E\), and \(\underline{\operatorname{Stab}}_{\mathbf G}(x)\) is
-represented by the fibre product \(G\times_ES_0\) of \(x\) and of the
-morphism \(G\to E\), \(g\mapsto gx\), composite of
-\(\operatorname{id}_G\times x:G\to G\times E\) and of the action. Moreover,
-the formation of \(\mathbf E^{\mathbf G}\),
-\(\underline{\operatorname{Norm}}_{\mathbf G}\mathbf F\) and
-\(\underline{\operatorname{Centr}}_{\mathbf G}\mathbf F\) commutes with base
-change: \((\mathbf E^{\mathbf G})_S=(\mathbf E_S)^{\mathbf G_S}\), and
-similarly for the other two, their values at an object \(S'\to S\) only
-involving the objects over \(S'\).
-\par\medskip
+Here the vertical bar after \(\rho(g)\) denotes restriction.
 
 \medskip
 \noindent\SGAInlineRefTarget{sga3:i:definition:2-3-4}\textbf{Definition 2.3.4.}
@@ -219,26 +184,6 @@ We say that the sub-\(\widehat{\mathscr C}\)-group \(\mathbf H\) of
 \(\underline{\operatorname{Norm}}_{\mathbf G}(\mathbf H)=\mathbf G\),
 or, equivalently, if \(\mathbf H(S)\) is invariant in \(\mathbf G(S)\)
 for every \(S\).
-
-\par\medskip\noindent\SGAInlineRefTarget{sga3:i:definition:2-3-6-1}%
-\emph{Addition} (after the Gille--Polo re-edition (2011), Exposé~I, 2.3.6.1
-and 2.3.6.2, and a note to 2.3.6; our formulation). The \emph{kernel} of a
-morphism of \(\widehat{\mathscr C}\)-groups \(f:\mathbf G\to\mathbf G'\) is the
-sub-\(\widehat{\mathscr C}\)-group \(\operatorname{Ker}f\) of \(\mathbf G\)
-with \((\operatorname{Ker}f)(S)=\operatorname{Ker}(f(S))\); it is invariant in
-\(\mathbf G\). It is the fibre product of \(f\) and of the unit section of
-\(\mathbf G'\); so, if \(\mathscr C\) has a final object \(S_0\) and fibre
-products and \(f\) comes from a morphism of \(\mathscr C\)-groups
-\(G\to G'\), it is represented by \(S_0\times_{G'}G\). An action of
-\(\mathbf G\) on an object \(\mathbf E\) is \emph{faithful} if the kernel of
-\(\rho:\mathbf G\to\underline{\operatorname{Aut}}(\mathbf E)\) is trivial,
-that is, if an element \(g\in\mathbf G(S)\) acting trivially on every
-\(\mathbf E(S')\), \(S'\to S\), is the unit element. A
-sub-\(\widehat{\mathscr C}\)-group \(\mathbf H\) of \(\mathbf G\) is
-\emph{central} if
-\(\underline{\operatorname{Centr}}_{\mathbf G}(\mathbf H)=\mathbf G\), that
-is, if \(\mathbf H(S)\) is central in \(\mathbf G(S)\) for every \(S\).
-\par\medskip
 
 Many definitions and propositions from elementary group theory carry
 over readily. We record only the following one, which will be useful to

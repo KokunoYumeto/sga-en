@@ -12,7 +12,7 @@
 Suppose first that the base is a field \(k\), not necessarily
 algebraically closed. Since conditions \SGARefLink{sga3:xiii:theorem:2:1}{2.1} \SGARefLink{sga3:xiii:theorem:2:1:item:i-bis}{(i bis)}, \SGARefLink{sga3:xiii:theorem:2:1:item:iv-bis}{(iv bis)}, \SGARefLink{sga3:xiii:theorem:2:1:item:v}{(v)},
 and \SGARefLink{sga3:xiii:theorem:2:1:item:vi}{(vi)} are invariant under extension of the base field, passage to
-the algebraic closure \(\overline{k}\) of \(k\) shows that they are
+the algebraic closure \(k\) of \(k\) shows that they are
 equivalent to one another, and equivalent to the assertion that
 \(H_{\overline{k}}\) contains a Cartan subgroup of
 \(G_{\overline{k}}\). When \SGARefLink{sga3:xiii:theorem:2:1:item:i}{this condition} is satisfied, it is still
@@ -44,11 +44,7 @@ called the \emph{open subset of regular points} of \(G\). It is also
 characterized by the following property: for every algebraically
 closed extension \(K\) of \(k\) and every \(g\in G(K)\), the point
 \(g\) is regular in \(G_K\) if and only if \(g\in U(K)\). If
-\(g\in U(k)\),\footnote{Translator's note: the 1970 text has
-\(g\in G(k)\). The Cartan subgroup containing \(g\) is unique when \(g\) is
-regular (\SGARefLink{sga3:xiii:corollary:3:2}{3.2}), not in general (the
-unit element lies in every Cartan subgroup); the Gille--Polo draft
-re-edition (2009), Exposé~XIII, corrects the text accordingly.} then \(g\) is contained in one and only one Cartan
+\(g\in G(k)\), then \(g\) is contained in one and only one Cartan
 subgroup of \(G\), as we shall prove below under more general
 hypotheses.
 
@@ -117,23 +113,21 @@ localizing on \(S\), we may therefore suppose that these two integers
 are constant, say \(\rho\) and \(n\). Consider the Killing polynomial
 \[
   P_G(t)=t^n+c_1t^{n-1}+\cdots+c_n\in A[t],
-  \qquad A=\Gamma(G,\mathcal O_G).
+  \qquad A=\Gamma(G,\underline{\mathcal O}_G).
 \]
 The restriction of this polynomial to the fibers \(G_s\) of \(G\),
 and in particular to the fibers at the maximal points of \(S\), is
-divisible by \((t-1)^\rho\). This says that certain linear
+divisible by \((t-1)^r\). This says that certain linear
 combinations of the \(c_i\), with integer coefficients, vanish on the
 fibers \(G_s\). When \(S\) is reduced, as we may assume in order to
 prove that \(U\) is open, it follows that these combinations
 themselves vanish. Hence the Killing polynomial itself is divisible
-by \((t-1)^\rho\), say\footnote{Translator's note: the 1970 text prints the undefined
-exponent \(n-r-1\). It is corrected to \(n-\rho-1\), as required by
-the degree \(n-\rho\) of the second factor.}
+by \((t-1)^\rho\), say
 \[
   P_G(t)
   =
   (t-1)^\rho
-  \bigl(t^{n-\rho}+b_1t^{n-\rho-1}+\cdots+b_{n-\rho}\bigr).
+  \bigl(t^{n-\rho}+b_1t^{n-r-1}+\cdots+b_{n-\rho}\bigr).
 \]
 Let \(b\) be the sum of the coefficients
 \(b_0=1,b_1,\ldots,b_{n-\rho}\) of the second factor. By \SGARefLink{sga3:xiii:corollary:2:7}{2.7}, applied
@@ -147,7 +141,7 @@ To prove that \(\psi^{-1}(U)\to U\) is an isomorphism, SGA~1,
 I~5.7 reduces us to checking this fiber by fiber. We are thereby
 reduced to the case of a base field, which may be assumed
 algebraically closed. There is then a Cartan subgroup \(C\) of \(G\).
-If \(N\) is its normalizer, the conjugacy theorem \SGARefLink{sga3:xii:7.1}{XII~7.1} a) and b)
+If \(N\) is its normalizer, the conjugacy theorem \SGARefLink{sga3:xii:7.1}{7.1} a) and b)
 identifies \(\mathcal C\) with \(G/N\), and the morphism
 \(\psi:X\to G\) considered here is precisely the one defined in
 \SGARefLink{sga3:xiii:section:2}{Section~2}. The conclusion follows from \SGARefLink{sga3:xiii:theorem:2:6:item:b}{2.6 b)}. The same argument also
@@ -211,7 +205,7 @@ transcendental extension of \(k\).
 Indeed, let \(k'\) be a finite separable extension of \(k\) that
 splits \(T\) (\SGARefLink{sga3:x:proposition:1:4}{X~1.4}). Then \(T\otimes_k k'\) is a rational
 variety: it contains a dense open subset isomorphic to a dense open
-subset of affine \(n\)-space \(\mathbb A^n_{k'}\). Hence
+subset of Euclidean \(n\)-space \(\underline E^n_k\). Hence
 \[
   T'
   =
@@ -222,9 +216,9 @@ is a rational variety, since it has a dense open subset isomorphic to
 a dense open subset of
 \[
   \prod_{\operatorname{Spec}(k')/\operatorname{Spec}(k)}
-  \mathbb A^n_{k'},
+  E^n_{k'},
 \]
-which is isomorphic to affine \(mn\)-space over \(k\), where
+which is isomorphic to Euclidean \(mn\)-space over \(k\), where
 \(m=[k':k]\). Consider the norm homomorphism from \(T'\) to \(T\),
 which is defined whenever \(T\) is a commutative group scheme over
 \(k\). The composite
@@ -238,7 +232,7 @@ unirational.
 Return to the hypotheses of \SGARefLink{sga3:xiii:theorem:3:1}{3.1}, but suppose in addition that \(G\)
 locally admits a maximal torus for the fpqc topology (\SGARefLink{sga3:xii:7.1}{XII~7.1}). Let
 \(Y\) be the maximal torus of the Cartan subgroup \(X\) of
-\(G_{\mathcal C}\). The morphism \(\psi:X\to G\) then induces a
+\(G\). The morphism \(\psi:X\to G\) then induces a
 morphism \(Y\to G\) whose set-theoretic image consists of the
 semisimple elements of the fibers of \(G\) (XII~8). Finally, \SGARefLink{sga3:xiii:theorem:3:1}{3.1}
 shows that the restriction of \(\psi\) to the open subset
@@ -319,7 +313,7 @@ most \(\dim T\), and therefore
 \[
   \dim\operatorname{Im}(\varphi)
   \geq
-  \dim(Z\times C)-\dim T
+  \dim(Z\times C)=\dim T
   =
   \dim Z+\dim C-\dim T.
 \]
@@ -372,10 +366,10 @@ to dispense with the hypothesis of characteristic zero. We begin by
 recalling in \SGARefLink{sga3:xiii:section:4}{this section} several well-known notions and results.
 
 Let \(\mathfrak g\) be a Lie algebra over a ring \(k\). For every
-\(a\in\mathfrak g\), denote by \(\operatorname{ad}(a)\) the
+\(a\in\mathfrak g\), denote by \(\operatorname{Ad}(a)\) the
 endomorphism
 \[
-  \operatorname{ad}(a)\cdot x=[a,x]
+  \operatorname{Ad}(a)\cdot x=[a,x]
 \]
 of \(\mathfrak g\); it is a derivation of the Lie algebra
 \(\mathfrak g\). For every derivation \(D\) of \(\mathfrak g\), the
@@ -392,7 +386,7 @@ We set
 \[
   \operatorname{Nil}(a,\mathfrak g)
   =
-  \text{nil-space of }\operatorname{ad}(a)
+  \text{nil-space of }\operatorname{Ad}(a)
   =
   \bigcup_{m\geq0}\operatorname{Ker}\operatorname{ad}(a)^m.
 \]
@@ -412,19 +406,16 @@ words, every element of
 \(\mathfrak g/\operatorname{Nil}(a,\mathfrak g)\) annihilated by the
 adjoint representation of \(\operatorname{Nil}(a,\mathfrak g)\) on
 this quotient must be zero. This is immediate, since every element
-of the quotient annihilated by \(\operatorname{ad}(a)\)\footnote{Translator's
-note: in \S~4 the 1970 text writes \(\operatorname{Ad}(a)\), as well as
-\(\operatorname{ad}(a)\), for the endomorphism \(x\mapsto[a,x]\) defined
-above; this translation writes \(\operatorname{ad}(a)\) throughout.} is zero.
+of the quotient annihilated by \(\operatorname{Ad}(a)\) is zero.
 
 For the remainder of \SGARefLink{sga3:xiii:section:4}{this section}, suppose that \(k\) is a field and
 that \(\mathfrak g\) is finite-dimensional over \(k\). We denote by
 \(W(\mathfrak g)\) the scheme over \(k\) defined by \(\mathfrak g\);
 its points in a \(k\)-algebra \(A\) are the elements of
 \(\mathfrak g\otimes_k A\). If \(a\in\mathfrak g\), the
-characteristic polynomial of \(\operatorname{ad}(a)\) is also called
+characteristic polynomial of \(\operatorname{Ad}(a)\) is also called
 the \emph{characteristic polynomial}, or the \emph{Killing
-polynomial}, of \(a\) in \(\mathfrak g\):
+polynomial}, of \(a\) in \(G\):
 \[
   P_{\mathfrak g}(a,t)
   =
@@ -487,16 +478,16 @@ The first assertion is immediate, since by definition
 \]
 Suppose now that \(c_{n-r}(a)\neq0\). We prove that
 \(\operatorname{Nil}(a)\) is nilpotent, which is equivalent to saying
-that \(\operatorname{ad}_{\operatorname{Nil}(a)}(x)\) is a nilpotent
+that \(\operatorname{Ad}_{\operatorname{Nil}(a)}(x)\) is a nilpotent
 endomorphism for every \(x\in\operatorname{Nil}(a)\). We may suppose
 that \(k\) is algebraically closed. Since
 \[
-  \operatorname{ad}(a)_{\mathfrak g/\operatorname{Nil}(a)}
+  \operatorname{Ad}(a)_{\mathfrak g/\operatorname{Nil}(a)}
 \]
 is injective, there is a nonempty open subset
 \(U\subset W(\operatorname{Nil}(a))\) such that, for every
 \(x\in U(k)\), the endomorphism
-\(\operatorname{ad}(x)_{\mathfrak g/\operatorname{Nil}(a)}\) is
+\(\operatorname{Ad}(x)_{\mathfrak g/\operatorname{Nil}(a)}\) is
 injective and hence
 \(\operatorname{Nil}(x)\subset\operatorname{Nil}(a)\). We may further
 suppose that \(U\) is contained in the open subset on which
@@ -508,7 +499,7 @@ dimension, so
   \operatorname{Nil}(x)=\operatorname{Nil}(a).
 \]
 It follows that
-\(\operatorname{ad}(x)_{\operatorname{Nil}(a)}\) is nilpotent for
+\(\operatorname{Ad}(x)_{\operatorname{Nil}(a)}\) is nilpotent for
 every \(x\in U(k)\). By the principle of extension of algebraic
 identities, this remains true for every
 \(x\in\operatorname{Nil}(a)\), and hence \(\operatorname{Nil}(a)\) is
@@ -610,9 +601,7 @@ direct sum of finitely many nonzero stable vector subspaces \(V_i\),
 \(1\leq i\leq n\), such that, for every \(i\) and every
 \(x\in\mathfrak d\), the restriction \(u(x)|_{V_i}\) has a single
 eigenvalue \(\lambda_i(x)\) (cf. Bourbaki, \emph{Groupes et Algèbres
-de Lie}, \(\S\)4, Exercise~22).\footnote{Translator's note: of
-Chapter~I, as the Gille--Polo draft re-edition (2009), Exposé~XIII,
-specifies.} Let \(c_i(x)\) be the
+de Lie}, \(\S\)4, Exercise~22). Let \(c_i(x)\) be the
 constant term of the characteristic polynomial of
 \(u(x)|_{V_i}\), so that
 \[
@@ -658,15 +647,7 @@ For \SGARefLink{sga3:xiii:proposition:4:6:item:a}{a)}, if \(a\) is regular, then
 \(\mathfrak g\), since this is true after an infinite extension
 \(k'\) of \(k\). It follows at once from \SGARefLink{sga3:xiii:corollary:4:3}{4.3} that every Cartan
 subalgebra of \(\mathfrak g\) containing \(a\) is equal to this one.
-For \SGARefLink{sga3:xiii:proposition:4:6:item:b}{b)}, observe that the nullity\footnote{Translator's
-note: here, as in the proof of \SGARefLink{sga3:xiii:corollary:2:8}{2.8}~c), the
-nullity of an endomorphism is the dimension of its nil-space (for
-\(\operatorname{ad}(a)_{\mathfrak g}\), the rank of
-\(\operatorname{Nil}(a,\mathfrak g)\)); so understood it is additive along
-\(0\to\mathfrak d\to\mathfrak g\to\mathfrak g/\mathfrak d\to0\), and that
-of \(\operatorname{ad}(a)_{\mathfrak d}\) is \(r\) because \(\mathfrak d\)
-is nilpotent of rank \(r\). The Gille--Polo draft re-edition (2009),
-Exposé~XIII, makes this meaning explicit.} of
+For \SGARefLink{sga3:xiii:proposition:4:6:item:b}{b)}, observe that the nullity of
 \(\operatorname{ad}(a)_{\mathfrak g}\) is the sum of the nullities of
 \(\operatorname{ad}(a)_{\mathfrak d}\) and
 \(\operatorname{ad}(a)_{\mathfrak g/\mathfrak d}\). Since the first
@@ -689,24 +670,18 @@ by base change; write \(a_A\) for the image of \(a\) in
 \]
 if and only if
 \[
-  u(a_A)\in\mathfrak d_A.
+  u(a_A)\subset\mathfrak d_A.
 \]
 \end{corollary}
 
 The condition is plainly necessary; let us prove that it is
 sufficient. Suppose it holds. Then
 \[
-  \mathfrak d'=u^{-1}(\mathfrak d_A)
+  \mathfrak d'=u(\mathfrak d_A)
 \]
 is a Lie subalgebra containing \(a_A\), and every \(b\in\mathfrak d'\)
-is such that \(\operatorname{ad}(b)_{\mathfrak d'}\) is
-nilpotent.\footnote{Translator's note: the 1970 text prints
-\(\mathfrak d'=u(\mathfrak d_A)\) and
-\(\operatorname{Ad}(b)_{\mathfrak d}\). Under the hypothesis
-\(u(a_A)\in\mathfrak d_A\), the inverse image
-\(u^{-1}(\mathfrak d_A)\) is the subalgebra that contains \(a_A\),
-and the nilpotence assertion concerns its restriction
-\(\operatorname{ad}(b)_{\mathfrak d'}\).}
+is such that \(\operatorname{Ad}(b)_{\mathfrak d}\) is
+nilpotent.
 Indeed, \(\mathfrak d'\) is isomorphic to \(\mathfrak d_A\), which
 has this property, as follows immediately from the definition of
 ``nilpotent'' in Bourbaki, \emph{Groupes et Algèbres de Lie},
@@ -737,7 +712,7 @@ equivalent:
 \item[(ii)]\SGARefTarget{sga3:xiii:proposition:4:8:item:a:ii}
 \(\mathfrak h\) contains a regular element \(a\) of \(\mathfrak g\),
 and an element \(b\) such that
-\(\operatorname{ad}(b)_{\mathfrak g/\mathfrak h}\) is injective.
+\(\operatorname{Ad}(b)_{\mathfrak g/\mathfrak h}\) is injective.
 \item[(iii)]\SGARefTarget{sga3:xiii:proposition:4:8:item:a:iii}
 \(\mathfrak h\) has the same nilpotent rank as \(\mathfrak g\), and
 contains a regular element of \(\mathfrak g\).
@@ -750,7 +725,7 @@ These conditions are invariant under extension of the base field
 infinite extension \(k'\) of \(k\). For \(a\in\mathfrak h\), the
 element \(a\) is regular in \(\mathfrak g\) if and only if it is
 regular in \(\mathfrak h\) and
-\(\operatorname{ad}(a)_{\mathfrak g/\mathfrak h}\) is injective;
+\(\operatorname{Ad}(a)_{\mathfrak g/\mathfrak h}\) is injective;
 equivalently, if and only if
 \[
   \operatorname{Nil}(a,\mathfrak h)
@@ -778,7 +753,7 @@ contains the Cartan subalgebra
   \mathfrak d=\operatorname{Nil}(a,\mathfrak g),
 \]
 then \(a\) is a regular element of \(\mathfrak g\) such that
-\(\operatorname{ad}(a)_{\mathfrak g/\mathfrak h}\) is injective.
+\(\operatorname{Ad}(a)_{\mathfrak g/\mathfrak h}\) is injective.
 Thus \SGARefLink{sga3:xiii:proposition:4:8:item:a:i}{(i)} \(\Rightarrow\) \SGARefLink{sga3:xiii:proposition:4:8:item:a:ii}{(ii)}. Conversely, if \SGARefLink{sga3:xiii:proposition:4:8:item:a:ii}{(ii)} holds, then a
 ``sufficiently general'' element \(a\) of \(\mathfrak h\)
 simultaneously satisfies both conditions in \SGARefLink{sga3:xiii:proposition:4:8:item:a:ii}{(ii)}. Hence
@@ -789,14 +764,13 @@ Conditions \SGARefLink{sga3:xiii:proposition:4:8:item:a:i}{(i)} and \SGARefLink{
 Suppose they hold, and let \(a\) vary in \(\mathfrak h\). Then
 \SGARefTarget{sga3:xiii:equation:4:8:x}
 \[
-\tag{x}
   \operatorname{rank}_k\operatorname{Nil}(a,\mathfrak g)
   =
   \operatorname{rank}_k\operatorname{Nil}(a,\mathfrak h)
   +
   \operatorname{rank}_k
   \operatorname{Nil}\bigl(
-    \operatorname{ad}(a)_{\mathfrak g/\mathfrak h}
+    \operatorname{Ad}(a)_{\mathfrak g/\mathfrak h}
   \bigr).
 \]
 The two terms on the right are respectively at least \(r'\), the
@@ -814,7 +788,7 @@ It follows that \(r=r'\), and that \(a\) is regular if and only if
 the two terms on the right-hand side of \(\SGARefLink{sga3:xiii:equation:4:8:x}{\mathrm{(x)}}\) are
 respectively \(r'\) and \(0\); that is, if and only if \(a\) is
 regular in \(\mathfrak h\) and
-\(\operatorname{ad}(a)_{\mathfrak g/\mathfrak h}\) is injective.
+\(\operatorname{Ad}(a)_{\mathfrak g/\mathfrak h}\) is injective.
 This proves \SGARefLink{sga3:xiii:proposition:4:8:item:b}{b)}, and \SGARefLink{sga3:xiii:proposition:4:8:item:c}{c)} follows immediately by taking an element
 \(a\in\mathfrak d\) regular in \(\mathfrak g\), so that
 \(\operatorname{Nil}(a,\mathfrak g)=\mathfrak d\).

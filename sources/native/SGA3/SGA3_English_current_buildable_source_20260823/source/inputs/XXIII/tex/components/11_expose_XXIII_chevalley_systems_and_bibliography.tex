@@ -1,7 +1,7 @@
 \SGANextSectionTarget{sga3:xxiii:section:6}\SGASection{6}{Chevalley Systems}
 
 The explicit calculations of \SGARefLink{sga3:xxiii:section:3}{Section 3} have important numerical
-consequences.
+consequences. Let us first give the following definition.
 
 \SGARefTarget{sga3:XXIII:6.1}
 \SGAStatement{Definition 6.1}{Let \(S\) be a scheme and
@@ -10,7 +10,7 @@ consequences.
 \[
   (X_\alpha)_{\alpha\in R},
   \qquad
-  X_\alpha\in\Gamma(S,\mathfrak g^\alpha)^\times,
+  X_\alpha\in\Gamma(S,\mathfrak g^\alpha)^*,
 \]
 satisfying:
 \begin{description}
@@ -26,17 +26,13 @@ Recall (\SGARefLink{sga3:xx:3.1}{Exposé~XX, 3.1}) that
   w_\alpha(X_\alpha)
     =\exp(X_\alpha)\exp(-X_\alpha^{-1})\exp(X_\alpha).
 \]
-Condition (SC) implies, in particular,\footnote{Translator's note: the 1970 text has
-\(X_{-\alpha}=\pm X_\alpha\) here, and refers for the relation below, which it writes
-\(\operatorname{Ad}(w_\alpha(X_\alpha))X_\alpha=-X_{-\alpha}\) with \(X_{-\alpha}\) as in
-1.2, to Exp.~XX, 2.10; the Gille--Polo re-edition (2011), Exposé~XXIII, corrects this
-reference to XX, 3.7.}
+Condition (SC) implies, in particular,
 \[
-  X_{-\alpha}=\pm X_\alpha^{-1}\qquad(\alpha\in R)
+  X_{-\alpha}=\pm X_\alpha\qquad(\alpha\in R)
 \]
-by the relation (\SGARefLink{sga3:xx:3.7}{Exposé~XX, 3.7})
+by the relation (Exposé~XX, 2.10)
 \[
-  \operatorname{Ad}(w_\alpha(X_\alpha))X_\alpha=-X_\alpha^{-1}.
+  \operatorname{Ad}(w_\alpha(X_\alpha))X_\alpha=-X_{-\alpha}.
 \]
 
 \SGARefTarget{sga3:XXIII:6.2}
@@ -101,7 +97,7 @@ It remains to prove the following lemma.
 be a pinned \(S\)-group. If \(\alpha_i\), \(0\le i\le n+1\), are
 simple roots such that
 \[
-  s_{\alpha_1}\cdots s_{\alpha_n}(\alpha_{n+1})=\alpha_0,
+  \operatorname{int}(s_{\alpha_1}\cdots s_{\alpha_n})(\alpha_{n+1})=\alpha_0,
 \]
 then
 \[
@@ -111,15 +107,15 @@ then
 
 Arguing as in \SGARefLink{sga3:XXIII:2.3.4}{2.3.4}, using Tits's lemma, reduces the proof to:
 \begin{enumerate}
-  \item[\SGAInlineRefTarget{sga3:XXIII:6.3:item:a}(a)] \(G\) has semisimple rank at most \(2\); or
-  \item[\SGAInlineRefTarget{sga3:XXIII:6.3:item:b}(b)] \(w_{\alpha_1}\cdots w_{\alpha_n}\) is a section of
+  \item[\SGAInlineRefTarget{sga3:XXIII:6.3:item:a}(1)] \(G\) has semisimple rank at most \(2\); or
+  \item[\SGAInlineRefTarget{sga3:XXIII:6.3:item:b}(2)] \(w_{\alpha_1}\cdots w_{\alpha_n}\) is a section of
     \(T\).
 \end{enumerate}
-In case \SGARefLink{sga3:XXIII:6.3:item:a}{(a)}, note that 6.3 is a consequence of 6.2, and that 6.2 has
+In case \SGARefLink{sga3:XXIII:6.3:item:a}{(1)}, note that 6.3 is a consequence of 6.2, and that 6.2 has
 been verified in \SGARefLink{sga3:XXIII:3.1.2:item:ii}{3.1.2} (respectively \SGARefLink{sga3:XXIII:3.2.1:item:ii}{3.2.1}, \SGARefLink{sga3:XXIII:3.3.1:item:ii}{3.3.1},
 \SGARefLink{sga3:XXIII:3.4.1:item:ii}{3.4.1}), (ii).
 
-In case \SGARefLink{sga3:XXIII:6.3:item:b}{(b)}, it suffices to show that if
+In case \SGARefLink{sga3:XXIII:6.3:item:b}{(2)}, it suffices to show that if
 \[
   s_{\alpha_1}\cdots s_{\alpha_n}=1,
 \]
@@ -142,8 +138,10 @@ for which
   t=s_{\alpha_1}\cdots s_{\alpha_i}
       (t_{\alpha_{i+1}\alpha_{i+2}}).
 \]
-The assertion is now immediate from the values of
-\(t_{\alpha_1\alpha_2}\) computed in \SGARefLink{sga3:XXIII:3.1.2:item:i}{3.1.2(i)}, \SGARefLink{sga3:xxiii:proposition:3-2-1:item:i}{3.2.1(i)},
+It remains to verify that for every pair of simple roots
+\((\alpha_1,\alpha_2)\) and every root \(\beta\in R\), one has
+\(\beta(t_{\alpha_1\alpha_2})=\pm1\). This is immediate from the values of
+\(t_{\alpha_1\alpha_2}\) computed in Section 3, part (i) of \SGARefLink{sga3:XXIII:3.1.2:item:i}{3.1.2(i)}, \SGARefLink{sga3:xxiii:proposition:3-2-1:item:i}{3.2.1(i)},
 \SGARefLink{sga3:xxiii:proposition:3-3-1:item:i}{3.3.1(i)}, and \SGARefLink{sga3:xxiii:proposition:3-4-1:item:i}{3.4.1(i)}.
 
 \SGARefTarget{sga3:XXIII:6.4}
@@ -217,7 +215,7 @@ lies in \(U_{\alpha\alpha'}\), so it follows
 from the rank-two calculations of Section 3 and condition (SC).
 
 \SGARefTarget{sga3:XXIII:6.5}
-\SGAStatement{Corollary 6.5 (Chevalley's rule)}{Let
+\SGAStatement{Corollary 6.5 (Chevalley's rule)}{Let \(S\) be a scheme and let
 \((X_\alpha)_{\alpha\in R}\) be a Chevalley system of the split
 \(S\)-group \(G\). If \(\alpha,\beta,\alpha+\beta\in R\), then
 \[
@@ -241,33 +239,6 @@ If \(R'\subset R\) is such that
 is a Lie subalgebra of \(\mathfrak g\), then \(R'\) is a closed
 subset of \(R\) (\SGARefLink{sga3:XXI:3.1.4}{Exposé~XXI, 3.1.4}).}
 
-\emph{Addition} (after the Gille--Polo re-edition (2011), Exposé~XXIII; our
-formulation). A proof of 6.6, under a weaker hypothesis. Let
-\((X_\gamma)_{\gamma\in R}\) be a Chevalley system of \(G\)
-(\SGARefLink{sga3:XXIII:6.2}{6.2}), and let \(\alpha,\beta\in R'\) with
-\(\alpha+\beta\in R\). By \SGARefLink{sga3:XXIII:6.5}{6.5},
-\([X_\alpha,X_\beta]=\pm pX_{\alpha+\beta}\), where \(p\) is the least integer \(>0\)
-such that \(\beta-p\alpha\) is not a root; as the \(\alpha\)-string through \(\beta\) has
-at most four terms (\SGARefLink{sga3:XXIII:6.4}{6.4}), \(p\in\{1,2,3\}\). Since
-\(\mathfrak g_{R'}\) is a Lie subalgebra, \([X_\alpha,X_\beta]\) is a section of
-\(\mathfrak g_{R'}\); its component in \(\mathfrak g^{\alpha+\beta}\) for the
-decomposition \(\mathfrak g=\mathfrak t\oplus\bigoplus_{\gamma\in R}\mathfrak g^\gamma\)
-is \(\pm p\,X_{\alpha+\beta}\), which is nonzero as soon as \(p\cdot1_S\ne0\), because
-\(X_{\alpha+\beta}\) is a basis of \(\mathfrak g^{\alpha+\beta}\). In that case
-\(\mathfrak g^{\alpha+\beta}\subset\mathfrak g_{R'}\), that is, \(\alpha+\beta\in R'\).
-Hence \(R'\) is closed (\SGARefLink{sga3:XXI:3.1.3}{Exposé~XXI, 3.1.3}) as soon as
-\(2\cdot1_S\ne0\) and \(3\cdot1_S\ne0\); this follows from \(6\cdot1_S\ne0\), but also
-holds, for example, for \(S=\operatorname{Spec}(\mathbf Z/6\mathbf Z)\). Some such
-hypothesis is needed. Suppose that \(2\cdot1_S=0\) and that \(R\) is of type \(B_n\) or
-\(C_n\) (\(n\ge2\)) or \(F_4\) (respectively that \(3\cdot1_S=0\) and that \(R\) is of
-type \(G_2\)), and let \(R'\) be the set of short roots. If \(\alpha,\beta\in R'\) and
-\(\alpha+\beta\) is a long root, then \(p=2\) (respectively \(p=3\)) in 6.5, so that
-\([X_\alpha,X_\beta]=0\); hence \(\mathfrak g_{R'}\) is a Lie subalgebra of \(\mathfrak g\),
-but \(R'\) is not closed. For example, over a field of characteristic \(2\), the special
-orthogonal group of the quadratic form \(x_1y_1+\cdots+x_ny_n\) is contained in the
-symplectic group of its polar form, and its roots with respect to the diagonal maximal
-torus are the short roots of the root system \(C_n\) of the latter.
-
 \SGARefTarget{sga3:XXIII:6.7}
 \SGAParagraph{6.7}
 The exact signs in this section can be determined by studying
@@ -280,22 +251,3 @@ which is an extension of \(W(R)\) by an abelian group of type
 \((2,2,\ldots,2)\), and which accounts for the signs.\footnote{J.~Tits, \textit{Sur les constantes de
 structure et le théorème d'existence des algèbres de Lie semi-simples}, Publ.\ Math.\
 I.H.É.S., no.~31.}
-
-\emph{Addition} (after the Gille--Polo re-edition (2011), Exposé~XXIII; our
-formulation). If \(\alpha\ne\beta\) are simple roots of a pinned group, the elements
-\(a=w_\alpha\) and \(b=w_\beta\) satisfy the braid relation \(aba\cdots=bab\cdots\),
-with \(n_{\alpha\beta}\) factors on each side; this applies in particular to the elements
-\(w_\alpha\) of \(W^*\). Since \(a\) and \(b\) lie in \(Z_{\alpha\beta}\), it suffices to
-treat the four types of no.~3; recall that \(a^2=t_\alpha\) and \(b^2=t_\beta\), with
-\(t_\alpha^2=t_\beta^2=e\). Type \(A_1\times A_1\): \(ab=ba\)
-(\SGARefLink{sga3:xxiii:lemma:3-1-1:item:ii}{3.1.1~(ii)}). Type \(A_2\): by
-\SGARefLink{sga3:XXIII:3.2.1:item:i}{3.2.1~(i)}, \(bab=(aba)^{-1}=a^{-1}b^{-1}a^{-1}\), so
-\(aba=bab\) amounts to \(t_\alpha bt_\alpha=b^{-1}\), that is, to
-\(s_\beta(t_\alpha)\,t_\alpha=t_\beta\); this holds, since
-\(s_\beta(t_\alpha)=t_\alpha t_\beta^{-1}\) by
-\SGARefLink{sga3:XXIII:3.1.1:item:iv}{3.1.1~(iv)}. Type \(B_2\): the first two formulas of
-\SGARefLink{sga3:XXIII:3.3.6}{3.3.6} give \(babab=(aba)\,t_\beta\), hence
-\(baba=aba\,t_\beta b^{-1}=abab\). Type \(G_2\): the second and third formulas of
-\SGARefLink{sga3:XXIII:3.4.9}{3.4.9} give \(abababa=(babab)\,t_\alpha\), hence
-\(ababab=babab\,t_\alpha a^{-1}=bababa\). See also J.~Tits, \textit{Normalisateurs de
-tores I. Groupes de Coxeter étendus}, J.~Algebra \textbf{4} (1966), 96--116.

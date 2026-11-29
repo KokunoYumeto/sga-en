@@ -37,7 +37,7 @@ to the usual meaning of these words.
 subcategory, and let \(P\) be a set of families of morphisms in
 \(\mathscr C\) with common target, stable under base change and composition
 (that is, satisfying axioms \SGARefLink{sga3:iv:definition:4:2:5:item:p:1:01}{(P~1)} and \SGARefLink{sga3:iv:definition:4:2:5:item:p:2:01}{(P~2)} of \SGARefLink{sga3:iv:definition:4:2:5}{4.2.5}). Let \(P'\) be a set
-of families of morphisms in \(\mathscr C'\). Suppose that \(P'\) contains
+of morphisms in \(\mathscr C'\). Suppose that \(P'\) contains
 every singleton family consisting of an identity isomorphism \SGARefLink{sga3:iv:definition:4:2:5:item:p:3:01}{(P~3)} and
 satisfies the following condition:}
 
@@ -66,12 +66,12 @@ satisfies the following condition:}
     \[
     \begin{array}{ccccc}
       & & S_{ijk} & &\\
-      & & \scriptstyle(P')\,\Big\downarrow & &\\[-0.25em]
-      S_i & \xleftarrow{\ (P)\ } & S_{ij} & &\\
-      \scriptstyle(P')\,\Big\downarrow & & & &\\[-0.25em]
+      & & \Big\downarrow & &\\[-0.25em]
+      S_i & \longleftarrow & S_{ij} & &\\
+      \Big\downarrow & & & &\\[-0.25em]
       S & & & &
     \end{array}
-    \tag{6.2.1.c}\label{sga3:iv:proposition:6:2:1:eq:6:2:1:c:01}
+    \label{sga3:iv:proposition:6:2:1:eq:6:2:1:c:01}
     \]
     \textit{where \(S,S_i,S_{ij},S_{ijk}\) are objects of
     \(\mathscr C'\), where \(\{S_i\to S\}\in P'\),
@@ -85,7 +85,7 @@ satisfies the following condition:}
       & \searrow & \Big\downarrow\\[-0.25em]
       & & S .
     \end{array}
-    \tag{6.2.1.d}\label{sga3:iv:proposition:6:2:1:eq:6:2:1:d:01}
+    \label{sga3:iv:proposition:6:2:1:eq:6:2:1:d:01}
     \]
 \end{enumerate}
 
@@ -115,13 +115,12 @@ Let \(S\in\operatorname{Ob}\mathscr C\). By \SGARefLink{sga3:iv:proposition:6:2:
 \(\{S_i\xrightarrow{\operatorname{id}_{S_i}}S_i\}\) belong to \(P'\) by
 hypothesis. Hence the maximal sieve \(S\) of \(S\) has the required form:
 \[
-\begin{array}{ccc}
-  S_i & \longrightarrow & S\\
-  \scriptstyle(P')\,\Big\downarrow\rlap{\(\scriptstyle\operatorname{id}\)}
-      & & \Big\downarrow\rlap{\(\scriptstyle\operatorname{id}_S\)}\\[-0.25em]
-  S_i & \xrightarrow{\ (P)\ } & S .
-\end{array}
-\tag{6.2.1.T4}\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t4:01}
+\begin{tikzcd}[column sep=small,row sep=small]
+ S_i \arrow[d,"\sim"'] \arrow[dr] & \\
+ S_i \arrow[d] & S \arrow[dl]\\
+ S &
+\end{tikzcd}
+\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t4:01}
 \]
 
 \smallskip
@@ -130,48 +129,40 @@ This is evident.
 
 \smallskip
 \noindent\textit{Axiom \SGARefLink{sga3:iv:definition:4:2:1:item:t:2:01}{(T~2)}.}
-Let \(R\) be a sieve of \(S\) of the required form, and let \(C\) be a
-sieve of
-\(S\) such that, for every \(T\in\operatorname{Ob}\mathscr C\) and every
-morphism \(T\to S\) factoring through \(R\), the sieve \(C\times_ST\) of
-\(T\) has the required form.\footnote{Translator's note: the 1970 text takes \(C\) to be an
-arbitrary sieve of \(S\), calls \(C_{ij}\) a sieve of \(S\), and invokes ``the
-hypothesis''; the hypothesis meant is that of (T~2), stated here, and
-\(C_{ij}\) is a sieve of \(S_{ij}\). We follow the Gille--Polo re-edition
-(2011), Expos\'e~IV.} Since \(S_{ij}\to S\) factors through \(R\),
-the sieve
+Let \(R\) be a sieve of \(S\) of the required form, and let \(C\) be any
+sieve of \(S\). Since \(S_{ij}\to S\) factors through \(R\), the sieve
 \[
   C_{ij}=C\times_SS_{ij}
 \]
-of \(S_{ij}\) has the required form; it is represented schematically by
+of \(S\) has the required form by hypothesis; it is represented schematically by
 \[
 \begin{array}{ccccc}
     & & S_{ij} & \longleftarrow & C_{ij}\\
-    & \swarrow & \scriptstyle(P')\,\Big\downarrow & &\\[-0.25em]
+    & \swarrow & \Big\downarrow & &\\[-0.25em]
     & & S_i & & \Bigg\downarrow\\[-0.25em]
-    & & \scriptstyle(P)\,\Big\downarrow & &\\[-0.25em]
+    & & \Big\downarrow & &\\[-0.25em]
   R & \longrightarrow & S & \longleftarrow & C .
 \end{array}
-\tag{6.2.1.T2a}\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t2a:01}
+\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t2a:01}
 \]
 Consequently, for every pair \(ij\), there is a diagram of the form
 \[
 \begin{array}{ccccc}
   S_{ijkl} & & & &\\
-  \scriptstyle(P')\,\Big\downarrow & \searrow & & &\\[-0.25em]
+  \Big\downarrow & \searrow & & &\\[-0.25em]
   S_{ijk} & & & &\\
-  \scriptstyle(P)\,\Big\downarrow & & & &\\[-0.25em]
+  \Big\downarrow & & & &\\[-0.25em]
   S_{ij} & \longleftarrow & C_{ij}. & &
 \end{array}
-\tag{6.2.1.T2b}\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t2b:01}
+\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t2b:01}
 \]
 We have therefore produced a composite family
 \[
-  S_{ijkl}\xrightarrow{\ (P')\ }S_{ijk}
-  \xrightarrow{\ (P)\ }S_{ij}
-  \xrightarrow{\ (P')\ }S_i
-  \xrightarrow{\ (P)\ }S
-\tag{6.2.1.T2c}\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t2c:01}
+  S_{ijkl}\longrightarrow S_{ijk}
+  \longrightarrow S_{ij}
+  \longrightarrow S_i
+  \longrightarrow S
+\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t2c:01}
 \]
 belonging to \(P\circ P'\circ P\circ P'\), factoring through \(C\), and
 having every object other than \(S\) in \(\mathscr C'\).
@@ -182,12 +173,12 @@ factors through one of the \(S_{ijkl}\), and hence through \(C\):
 \[
 \begin{array}{ccccc}
   T_{in} & \longrightarrow & S_{ijkl}\\
-  \scriptstyle(P')\,\Big\downarrow & & \Big\downarrow\\[-0.25em]
+  \Big\downarrow & & \Big\downarrow\\[-0.25em]
   S_i & & C\\
-  \scriptstyle(P)\,\Big\downarrow & \swarrow &\\[-0.25em]
+  \Big\downarrow & \swarrow &\\[-0.25em]
   S & &
 \end{array}
-\tag{6.2.1.T2d}\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t2d:01}
+\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t2d:01}
 \]
 Thus the sieve \(C\) of \(S\) has the required form, completing the
 verification of \SGARefLink{sga3:iv:definition:4:2:1:item:t:2:01}{(T~2)}.
@@ -199,14 +190,14 @@ a morphism in \(\mathscr C\). Consider the commutative configuration
 \[
 \begin{array}{ccccccc}
   & & S_{ij} & \multicolumn{3}{c}{\xleftarrow{\hspace{6em}}} & U_{ikj}\\
-  & \swarrow & \scriptstyle(P')\,\Big\downarrow & & & &
-    \scriptstyle(P')\,\Big\downarrow\\[-0.25em]
-  & & S_i & \longleftarrow & T_i & \xleftarrow{\ (P)\ } & U_{ik}\\
-  & & \scriptstyle(P)\,\Big\downarrow & &
-    \scriptstyle(P)\,\Big\downarrow & \swarrow_{\scriptstyle(P)} &\\[-0.25em]
+  & \swarrow & \Big\downarrow & & & &
+    \Big\downarrow\\[-0.25em]
+  & & S_i & \longleftarrow & T_i & \longleftarrow & U_{ik}\\
+  & & \Big\downarrow & &
+\Big\downarrow & &\\[-0.25em]
   R & \longrightarrow & S & \longleftarrow & T & & .
 \end{array}
-\tag{6.2.1.T1a}\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t1a:01}
+\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t1a:01}
 \]
 Put \(T_i=S_i\times_ST\). The family \(\{T_i\to T\}\) belongs to \(P\),
 by \SGARefLink{sga3:iv:definition:4:2:5:item:p:1:01}{(P~1)}. By \SGARefLink{sga3:iv:proposition:6:2:1:item:b:01}{(b)}, choose families \(\{U_{ik}\to T_i\}\in P\) with
@@ -218,12 +209,11 @@ by \SGARefLink{sga3:iv:definition:4:2:5:item:p:1:01}{(P~1)}. By \SGARefLink{sga3
 is an object of \(\mathscr C'\) and that, for each \(ik\),
 \(\{U_{ikj}\to U_{ik}\}\in P'\). The commutative diagram
 \[
-\begin{array}{ccccc}
-  R & \longleftarrow & U_{ikj}\\
-  \Big\downarrow & & \scriptstyle(P')\,\Big\downarrow\\[-0.25em]
-  S & \longleftarrow & T & \xleftarrow{\ (P)\ } U_{ik}
-\end{array}
-\tag{6.2.1.T1b}\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t1b:01}
+\begin{tikzcd}[column sep=large,row sep=large]
+ U_{ikj} \arrow[r] \arrow[d] & R \arrow[d,hook]\\
+ T \arrow[r] & S
+\end{tikzcd}
+\label{sga3:iv:proposition:6:2:1:eq:6:2:1:t1b:01}
 \]
 shows that the morphisms \(U_{ikj}\to T\) factor through the sieve
 \(T\times_SR\) of \(T\). This sieve therefore has the required form, and
@@ -260,10 +250,7 @@ a sheaf) if and only if the map}
 
 The conditions are necessary because the families in question are
 covering. If \(C\) is a sieve of \(S\) generated by a family of morphisms
-of the type indicated,\footnote{Translator's note: the Gille--Polo re-edition (2011), Expos\'e~IV, specifies
-\(C\) as the image of a composite family \(\{S_{ij}\to S_i\to S\}\) with
-\(\{S_i\to S\}\in P\) and \(\{S_{ij}\to S_i\}\in P'\), as in
-\SGARefLink{sga3:iv:proposition:6:2:1}{6.2.1}.} a straightforward diagram chase shows that the conditions of \SGARefLink{sga3:iv:corollary:6:2:3}{the
+of the type indicated, a straightforward diagram chase shows that the conditions of \SGARefLink{sga3:iv:corollary:6:2:3}{the
 corollary} imply that
 \[
   \operatorname{Hom}(S,F)
@@ -278,14 +265,10 @@ contains a sieve \(C\) of this form, and there is a commutative diagram
   & \searrow_{\scriptstyle g} & \Big\downarrow\rlap{\(\scriptstyle h\)}\\[-0.25em]
   & & \operatorname{Hom}(C,F).
 \end{array}
-\tag{6.2.3.1}\label{sga3:iv:corollary:6:2:3:eq:6:2:3:1:01}
+\label{sga3:iv:corollary:6:2:3:eq:6:2:3:1:01}
 \]
 Since \(g\) is injective, so is \(f\), and hence \(F\) is separated.
-Moreover, \(C\) is a refinement of \(R\), so \(h\) is also injective.\footnote{Translator's note: the 1970 text, followed by the
-Gille--Polo re-edition (2011), Expos\'e~IV, has ``\(R\) is a refinement of
-\(C\)''. Since \(C\subset R\) and \(C\) is covering, \(C=C\times_SR\) is a
-refinement of \(R\) by \((T'1)\), and 4.3.2 then gives the injectivity of
-\(h\).} If \(g\) is
+Moreover, \(R\) refines \(C\), so \(h\) is also injective. If \(g\) is
 bijective, then \(f\) is bijective as well, and \(F\) is a sheaf.
 
 \medskip
@@ -348,11 +331,7 @@ Since \(P'_1\supset P'_2\supset P'_3\supset P'_4\), one has
     \(1\leq i\leq3\), if and only if there exist a covering
     \((S_p)\) of \(S\) by affine open subschemes and, for every \(p\), a
     family \(\{S_{pq}\to S_p\}\in P'_i\), with all \(S_{pq}\) affine,
-    such that every morphism \(S_{pq}\to S\) factors through \(R\).}\footnote{Translator's note: the Gille--Polo re-edition (2011), Expos\'e~IV, notes
-that, the families of \(P'_i\) being finite, the sum
-\(S'_p=\coprod_qS_{pq}\) is affine, and each family
-\(\{S_{pq}\to S_p\}\) may be replaced by the single morphism
-\(S'_p\to S_p\), which still belongs to \(P'_i\).}
+    such that every morphism \(S_{pq}\to S\) factors through \(R\).}
 
   \item[(ii)]\SGARefTarget{sga3:iv:proposition:6:3:1:item:ii:01} \textit{A presheaf \(F\) on \(\mathbf{Sch}\) is a sheaf for
     \((\mathrm{fpqc})\) (respectively, \((\mathrm{fppf})\),
@@ -411,7 +390,7 @@ an open covering of \(S\). Let \((T_{ijk})\) be an affine open covering of
   \Big\downarrow & \swarrow & & &\\[-0.25em]
   S & & & &
 \end{array}
-\tag{6.3.1.iv}\label{sga3:iv:proposition:6:3:1:eq:6:3:1:iv:01}
+\label{sga3:iv:proposition:6:3:1:eq:6:3:1:iv:01}
 \]
 and the morphisms \(S_{ijk}\to T_{ijk}\) are surjective, flat and open
 (respectively, flat, of finite presentation and quasi-finite; \'{e}tale;
@@ -436,36 +415,8 @@ through the given family, which is therefore covering:
   \Big\downarrow & & \Big\downarrow & \swarrow &\\[-0.25em]
   S & \longleftarrow & T_j & &
 \end{array}
-\tag{6.3.1.v}\label{sga3:iv:proposition:6:3:1:eq:6:3:1:v:01}
+\label{sga3:iv:proposition:6:3:1:eq:6:3:1:v:01}
 \]
-
-\par\medskip\noindent
-\emph{Addition} (after the Gille--Polo re-edition (2011), Expos\'e~IV; our
-formulation).  In the \((\mathrm{fppf})\) case the
-argument given for \SGARefLink{sga3:iv:proposition:6:3:1:item:iv:01}{(iv)} needs affine open subschemes \(S_{ij}\) covering \(S_i\)
-and quasi-finite over \(S\), which need not exist: if \(S\) is nonempty, no
-nonempty open subscheme of the affine line \(\mathbf A^1_S\) is quasi-finite
-over \(S\). In the \((\mathrm{\acute etf})\) case the morphisms
-\(S_{ijk}\to T_{ijk}\) need not be finite, an affine open subscheme of \(S_i\)
-not being finite over \(S\) in general. The re-edition argues as follows,
-\(S\) being affine. In the \((\mathrm{\acute etf})\) case each \(S_i\) is
-finite over \(S\), hence affine; the images of the \(S_i\) being open,
-finitely many of them cover \(S\), and the sum \(S'\) of the corresponding
-\(S_i\) is affine, with \(S'\to S\) finite, \'etale and surjective, so that
-\(S'\to S\) belongs to \(P'_4\). In the \((\mathrm{fppf})\) case, let
-\(s\in S\); by EGA~IV\textsubscript{4}, 17.16.1 (as in the proof of 17.16.2),
-there are an \(i\) and an affine subscheme \(X(s)\) of \(S_i\), whose image
-contains \(s\), such that \(X(s)\to S\) is flat, of finite presentation and
-quasi-finite; its image is an open neighbourhood of \(s\)
-(EGA~IV\textsubscript{2}, 2.4.6). Finitely many of these images cover \(S\);
-the sum \(S'\) of the corresponding \(X(s)\) is affine, and \(S'\to S\), which
-is flat, of finite presentation, quasi-finite and surjective, belongs to
-\(P'_2\). In both cases \(S'\to S\) is covering and factors through the given
-family, which is therefore covering. The re-edition also observes that
-\((\mathrm{fppf})\) is generated by \(P\) and the finite surjective families
-of flat morphisms of finite presentation between affine schemes: by the
-argument just given, such families are covering for \((\mathrm{fppf})\).
-\par\medskip
 
 \medskip
 \noindent\SGARefTarget{sga3:iv:corollary:6:3:2}\textbf{Corollary 6.3.2.}
@@ -473,25 +424,14 @@ argument just given, such families are covering for \((\mathrm{fppf})\).
 \begin{align*}
  (M_1)&:\ \text{faithfully flat quasi-compact morphisms};\\
  (M_2)&:\ \text{faithfully flat morphisms locally of finite presentation};\\
- (M_3)&:\ \text{surjective \'{e}tale morphisms};\\
- (M_4)&:\ \text{surjective finite \'{e}tale morphisms}.
+ (M_3)&:\ \text{\'{e}tale morphisms};\\
+ (M_4)&:\ \text{finite \'{e}tale morphisms}.
 \end{align*}
 \textit{The family \((M_i)\) satisfies axioms \SGARefLink{sga3:iv:para:4:6:3:item:a:01}{(a)}, \SGARefLink{sga3:iv:para:4:6:3:item:b:01}{(b)}, \SGARefLink{sga3:iv:para:4:6:3:item:c:01}{(c)},
-\SGARefLink{sga3:iv:para:4:6:3:item:d:mathcal:t:01}{\((d_{T_i})\)}, and \SGARefLink{sga3:iv:para:4:6:3:item:e:mathcal:t:01}{\((e_{T_i})\)} of \SGARefLink{sga3:iv:para:4:6:3}{4.6.3}.}\footnote{Translator's note: the 1970 text has ``\'etale
-morphisms'' and ``\'etale and finite morphisms'' for \((M_3)\) and \((M_4)\);
-the Gille--Polo re-edition (2011), Expos\'e~IV, adds surjectivity, which
-\((d_{T_i})\) requires: a non-surjective \'etale morphism, for instance the
-inclusion of an open subscheme \(U\ne S\), is not covering. For \((M_1)\) and
-\((M_2)\) it is part of faithful flatness.}
+\SGARefLink{sga3:iv:para:4:6:3:item:d:mathcal:t:01}{\((d_{T_i})\)}, and \SGARefLink{sga3:iv:para:4:6:3:item:e:mathcal:t:01}{\((e_{T_i})\)} of \SGARefLink{sga3:iv:para:4:6:3}{4.6.3}.}
 
 Conditions \SGARefLink{sga3:iv:para:4:6:3:item:a:01}{(a)}, \SGARefLink{sga3:iv:para:4:6:3:item:b:01}{(b)}, and \SGARefLink{sga3:iv:para:4:6:3:item:c:01}{(c)} are classical (see EGA and SGA~1,
-passim).\footnote{Translator's note: the Gille--Polo re-edition (2011), Expos\'e~IV, gives
-references: EGA~I, 6.6.4 (quasi-compact morphisms), EGA~II, 6.1.5 (finite
-morphisms), EGA~IV\textsubscript{2}, 2.2.13 (faithfully flat morphisms),
-EGA~IV\textsubscript{4}, 17.3.3 (\'etale morphisms); for morphisms locally of
-finite presentation it cites EGA~IV\textsubscript{1}, 1.6.2, which concerns
-morphisms of finite presentation, the corresponding statement being
-EGA~IV\textsubscript{1}, 1.4.3.}
+passim).
 By \SGARefLink{sga3:iv:proposition:6:3:1:item:iv:01}{6.3.1(iv)},\SGARefLink{sga3:iv:proposition:6:3:1:item:v:01}{(v)}, \((M_i)\) satisfies \SGARefLink{sga3:iv:para:4:6:3:item:d:mathcal:t:01}{\((d_{T_i})\)}. It remains to verify
 \SGARefLink{sga3:iv:para:4:6:3:item:e:mathcal:t:01}{\((e_{T_i})\)}. It is enough to verify \SGARefLink{sga3:iv:para:4:6:3:item:e:mathcal:t:01}{\((e_{T_1})\)}, which implies all the
 others; this follows from SGA~1, VIII, \S\S4--5.
@@ -543,10 +483,7 @@ equivalence relation in \(X\). Suppose that \(R\to X\) is faithfully flat
 and quasi-compact, and that \(R\to X\times X\) is a closed immersion
 (respectively, open, quasi-compact, or quasi-compact open). Then the sheaf
 quotient \(X/R\) is the same for the \((\mathrm{fpqc})\) topology as for
-the canonical topology. For every scheme \(S\),}\footnote{Translator's note: a subscheme \(Z\) of a scheme \(T\) is
-\emph{retrocompact} if the immersion \(Z\to T\) is quasi-compact
-(EGA~0\textsubscript{III}, 9.1.1); the Gille--Polo re-edition (2011),
-Expos\'e~IV, recalls this.}
+the canonical topology. For every scheme \(S\),}
 \[
 (X/R)(S)=
 \left\{
@@ -560,7 +497,7 @@ Expos\'e~IV, recalls this.}
 \text{\(R_Z\rightrightarrows Z\to S\) is exact}
 \end{array}
 \right\}.
-\tag{6.4.3.1}\label{sga3:iv:corollary:6:4:3:eq:6:4:3:1:01}
+\label{sga3:iv:corollary:6:4:3:eq:6:4:3:1:01}
 \]
 
 \SGARefTarget{sga3:iv:subsection:6:5}\subsection*{6.5. Principal Homogeneous Bundles}
@@ -578,7 +515,7 @@ We merely record the terminology:
  \\
  (\mathrm{Zar})&\text{locally trivial principal homogeneous bundles}.
 \end{array}
-\tag{6.5.1}\label{sga3:iv:subsection:6:5:eq:6:5:1:01}
+\label{sga3:iv:subsection:6:5:eq:6:5:1:01}
 \]
 
 \SGARefTarget{sga3:iv:subsection:6:6}\subsection*{6.6. Other Topologies}
@@ -606,55 +543,8 @@ homogeneous bundles are called \emph{isotrivial}.
   & \searrow & & \swarrow &\\[-0.25em]
   & & (\text{chaotic}) & &
 \end{array}
-\tag{6.6.1}\label{sga3:iv:subsection:6:6:eq:6:6:1:01}
+\label{sga3:iv:subsection:6:6:eq:6:6:1:01}
 \]
-
-\par\medskip\noindent
-\SGARefTarget{sga3:iv:definition:6:7:1}\emph{Addition} (after the Gille--Polo re-edition (2011), Expos\'e~IV; our
-formulation).  \emph{Homogeneous spaces.} The re-edition
-ends this section with a subsection on homogeneous spaces (its 6.7), after
-M.~Raynaud, \emph{Faisceaux amples sur les sch\'emas en groupes et les espaces
-homog\`enes}, Lecture Notes in Mathematics 119, Springer, 1970, Definition
-VI.1.1. Let \(G\) be an \(S\)-group scheme acting on the left on an
-\(S\)-scheme \(X\), and let \(\Phi\colon G\times_SX\to X\times_SX\) be
-\((g,x)\mapsto(gx,x)\). By 5.1, \(X\) is formally principal homogeneous under
-\(G\) when \(\Phi\) is an isomorphism (of functors or, equivalently, of
-schemes). Requiring only that \(\Phi\) be an epimorphism of functors, that is,
-that every \(X(T)\) be empty or homogeneous under \(G(T)\), gives too narrow a
-notion: over the real numbers, let \(G=X=\mathbf G_{m,\mathbf R}\), with
-\(t\cdot x=t^2x\); then \(\Phi\) is finite, \'etale and surjective, hence
-covering for \((\mathrm{\acute etf})\), and an epimorphism of sheaves for that
-topology, but \((1,-1)\) is not in the image of
-\(G(\mathbf R)\times X(\mathbf R)\), \(-1\) not being a square. (The
-implications ``epimorphism of presheaves \(\Rightarrow\) epimorphism of sheaves
-\(\Rightarrow\) epimorphism in \(\mathscr C\)'' are strict in general.) So, for
-a topology \(\mathcal T\) on \((\mathbf{Sch}/S)\) coarser than the canonical
-topology, one calls \(X\) \emph{formally homogeneous} under \(G\) (for
-\(\mathcal T\)) if \(\Phi\) is an epimorphism of \(\mathcal T\)-sheaves, that
-is, covering (\SGARefLink{sga3:iv:proposition:4:4:3}{4.4.3}): for all \(T\to S\) and \(x,y\in X(T)\), there are a
-covering family \(\{T_k\to T\}\) and elements \(g_k\in G(T_k)\) with
-\(y|_{T_k}=g_k\cdot x|_{T_k}\). Then \(\Phi\) is a universal effective
-epimorphism of schemes, hence surjective (see the note to \SGARefLink{sga3:iv:definition:1:3}{1.3}). One calls
-\(X\) \emph{homogeneous} under \(G\) (for \(\mathcal T\)) if \(\Phi\) and
-\(X\to S\) are covering, the latter meaning that \(X\to S\) has sections
-locally (\SGARefLink{sga3:iv:remark:4:4:8:bis}{4.4.8}). This holds if and only if, locally on \(S\) for
-\(\mathcal T\), \(X\) with its action is the quotient sheaf of \(G\) by a
-subgroup scheme: there are a covering family \(\{S_k\to S\}\) and subgroup
-schemes \(H_k\) of \(G_k=G\times_SS_k\) such that \(X_k=X\times_SS_k\)
-represents \(G_k/H_k\). Indeed, if so, the image of the unit section is a
-section of \(X_k\to S_k\); and if \(\pi\colon G_k\to X_k\) is the quotient
-morphism, the morphism \(G_k\times G_k\to X_k\times X_k\),
-\((g,g')\mapsto(\pi(gg'),\pi(g'))\), is covering and equals
-\(\Phi_k\circ(\operatorname{id}\times\pi)\), so that \(\Phi_k\) is covering
-(C~3) and \(\Phi\) is covering (C~5). Conversely, if \(X\to S\) has a section
-\(\sigma\), as it does locally, then \(\pi\colon G\to X\),
-\(g\mapsto g\sigma\), is the base change of \(\Phi\) by
-\(x\mapsto(x,\sigma)\), hence covering; its fibre \(H\) over \(\sigma\) is the
-stabilizer of \(\sigma\), a subgroup scheme of \(G\) (\(\sigma\) is an
-immersion, EGA~I, 5.3.13); and \(\pi\) induces a covering monomorphism from
-the presheaf \(T\mapsto G(T)/H(T)\) to the sheaf \(X\), so that \(X\) is the
-associated sheaf \(G/H\) (\SGARefLink{sga3:iv:corollary:4:3:12}{4.3.12}).
-\par\medskip
 
 \SGARefTarget{sga3:iv:section:bibliography}\section*{Bibliography}
 \addcontentsline{toc}{section}{Bibliography}
@@ -671,15 +561,5 @@ associated sheaf \(G/H\) (\SGARefLink{sga3:iv:corollary:4:3:12}{4.3.12}).
 
   \item[{[TDTE I]}]\SGARefTarget{sga3:iv:bib:tdte:i} A.~Grothendieck, \emph{Techniques de descente
     \ldots\ I. G\'en\'eralit\'es. Descente par morphismes fid\`element plats},
-    S\'eminaire Bourbaki, December 1959.\footnote{Translator's note: the Gille--Polo re-edition (2011), Expos\'e~IV, completes
-these references and adds others: [AS] is Expos\'e~256 of the S\'eminaire
-Bourbaki; [D] appeared in M\'em.\ Soc.\ Math.\ France \textbf{2} (1964),
-iii--viii and 1--150; [TDTE~I] is Expos\'e~190 of the S\'eminaire Bourbaki,
-\emph{Techniques de descente et th\'eor\`emes d'existence en g\'eom\'etrie
-alg\'ebrique~I}. It also lists SGA~1, \emph{Rev\^etements \'etales et groupe
-fondamental}, Lecture Notes in Mathematics 224 (1971), re-edited as
-Documents Math\'ematiques~3, Soc.\ Math.\ France, 2003; SGA~4,
-\emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas}, Lecture Notes
-in Mathematics 269, 270 (1972) and 305 (1973); and M.~Raynaud's book cited in
-the addition at the end of section~6.}
+    S\'eminaire Bourbaki, December 1959.
 \end{description}

@@ -1,7 +1,7 @@
 
 If \(S\) is a prescheme, \(H\) a commutative \(S\)-group
 prescheme, and \(G\) an \(S\)-group prescheme acting on \(H\), we
-denote by \(H^i(G,H)\) the \(i\)-th Hochschild cohomology group of \(G\)
+denote by \(H_0^i(G,H)\) the \(i\)-th Hochschild cohomology group of \(G\)
 with values in \(H\) (Appendix I, 1).
 
 To prove \SGARefLink{sga3:xvii:theorem:5-1-1}{5.1.1}, we shall proceed in several steps.
@@ -27,11 +27,7 @@ cases:
 
 Assertion \SGARefLink{sga3:xvii:lemma:5:2:1:item:a}{(a)} follows simply from the surjectivity of
 \(E(k)\to H(k)\).  We have \SGARefLink{sga3:xvii:lemma:5:2:1:item:b}{(b)}\(\Rightarrow\)\SGARefLink{sga3:xvii:lemma:5:2:1:item:c}{(c)} by \SGARefLink{sga3:xvii:lemma:4:1:2:item:b}{4.1.2(b)}
-and \SGARefLink{sga3:xvii:lemma:2:3:bis}{2.3 bis},\footnote{Translator's note: 4.1.2(b)
-concerns forms of \((\mathbb G_a)^r\); it is applied to the
-successive quotients of the composition series of \(U\) given by
-\SGARefLink{sga3:xvii:proposition:4-1-1}{4.1.1}, (i)\(\Rightarrow\)(iii). \SGARefLink{sga3:xvii:corollary:4:1:3}{Corollary 4.1.3} gives
-(b)\(\Rightarrow\)(c) directly.} so it is enough to treat case \SGARefLink{sga3:xvii:lemma:5:2:1:item:c}{(c)}.  Let \(x\) be a
+and \SGARefLink{sga3:xvii:lemma:2:3:bis}{2.3 bis}, so it is enough to treat case \SGARefLink{sga3:xvii:lemma:5:2:1:item:c}{(c)}.  Let \(x\) be a
 point of \(H\).  It is an open and closed subset of \(H\), and
 the induced subscheme is isomorphic to \(\operatorname{Spec}K\),
 where \(K\) is a finite separable extension of \(k\).  Let \(X\)
@@ -118,14 +114,14 @@ follows from \(H^1(k,\mathbb G_a)=0\).)  An immediate dévissage
 then shows that it is enough to prove the conjugacy of two lifts
 \(H'\) and \(H''\) in \(E\) when \(U\) is commutative.  In short,
 it is enough to prove \SGARefLink{sga3:xvii:lemma:5:2:3:item:i}{(i)}\SGARefLink{sga3:xvii:lemma:5:2:3:item:i:a}{(a)}.  In that case the extension \(E\)
-is trivial provided that \(H^2(H,U)=0\) (Appendix I, \SGARefLink{sga3:xvii:proposition:a-3-1}{3.1}), and
-\(H'\) and \(H''\) are conjugate provided that \(H^1(H,U)=0\).
+is trivial provided that \(H_0^2(H,U)=0\) (Appendix I, \SGARefLink{sga3:xvii:proposition:a-3-1}{3.1}), and
+\(H'\) and \(H''\) are conjugate provided that \(H_0^1(H,U)=0\).
 We now use the following lemma.
 
 \SGAStatement{Lemma 5.2.4}{Let \(S\) be a prescheme, \(U\) a
 commutative \(S\)-group prescheme, and \(H\) an étale finite
 \(S\)-group prescheme of rank \(n\) acting on \(U\).  Then the
-groups \(H^i(H,U)\), for \(i>0\), are annihilated by \(n\) in
+groups \(H_0^i(H,U)\), for \(i>0\), are annihilated by \(n\) in
 each of the following cases:
 \begin{enumerate}
 \item[(a)] \SGARefTarget{sga3:xvii:lemma:5:2:4:item:a}
@@ -138,27 +134,18 @@ each of the following cases:
 \SGAProof{Proof of \SGARefLink{sga3:xvii:lemma:5:2:4:item:a}{(a)}}
 By hypothesis, \(H\) is the constant group associated with an
 ordinary group \(\{H\}\) of order \(n\).  It is
-clear that \(H^i(H,U)\) is isomorphic
+clear that \(H_0^i(H,U)\) is isomorphic
 to the \(i\)-th cohomology group
 \[
   H^i(\{H\},U(S))
 \]
-of the group \(\{H\}\) with values in the ordinary group \(U(S)\).\footnote{Translator's
-note: the Gille--Polo draft re-edition (2009), Exposé~XVII, gives a
-reference here: M.~Demazure and P.~Gabriel, \emph{Groupes
-algébriques}~I, Masson \& North-Holland (1970), III, \S6, 4.2. The
-isomorphism holds because the fibre product over \(S\) of \(i\)
-copies of \(H\) is the disjoint union of copies of \(S\) indexed by
-\(\{H\}^i\): an \(i\)-cochain of \(H\) with values in \(U\)
-(Appendix~I, 1) is therefore a map \(\{H\}^i\to U(S)\), and the
-Hochschild coboundary becomes the coboundary of the cohomology of
-\(\{H\}\) acting on \(U(S)\).}
+of the group \(\{H\}\) with values in the ordinary group \(U(S)\).
 It is classical that these groups are annihilated by \(n\)
 (J.-P. Serre, \emph{Corps locaux}, Chapter VIII, Proposition 4,
 Corollary 1).
 
 \SGAProof{Proof of \SGARefLink{sga3:xvii:lemma:5:2:4:item:b}{(b)}}
-Let \(x\in H^i(H,U)\), where \(i>0\), and represent it by an
+Let \(x\in H_0^i(H,U)\), where \(i>0\), and represent it by an
 \(i\)-cocycle
 \[
   f:H^{(i)}\longrightarrow U,
@@ -177,11 +164,7 @@ by
     =\sum_{h\in H(K)}
       f_K(h_1,\ldots,h_{i-1},h),
 \]
-then, up to sign,\footnote{Translator's note: for the coboundary of
-Exposé~I, 5.1 the sign is \((-1)^i\): summing over \(h\in H(K)\) the
-cocycle identity for \(f_K\) at \((h_1,\ldots,h_i,h)\) gives
-\(d(F_K)=(-1)^i nf_K\). The argument only uses that \(nf_K\) and
-\(nf\) are coboundaries.}
+then, up to sign,
 \[
   d(F_K)=nf_K,
   \qquad d\text{ denoting the coboundary operator}.

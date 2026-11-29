@@ -1,14 +1,11 @@
 
-\section*{5. Restricted \texorpdfstring{\(p\)}{p}-Lie Algebras}
+\section*{5. \texorpdfstring{\(p\)}{p}-Lie Algebras}
 \phantomsection
 \label{sga3:VIIA:5}
-\addcontentsline{toc}{section}{5. Restricted p-Lie Algebras}
+\addcontentsline{toc}{section}{5. p-Lie Algebras}
 
 We first recall some results from the \emph{S\'eminaire Sophus
-Lie}.\footnote{Translator's note: the Gille--Polo re-edition (2011),
-Expos\'e~VII\textsubscript{A}, gives the reference: P.~Cartier,
-Exemples d'hyperalg\`ebres, S\'eminaire ``Sophus Lie'', 2e ann\'ee
-(1955/56), expos\'e~3 (available on Numdam).}
+Lie}.
 
 \medskip
 \noindent\textbf{5.1.}
@@ -21,7 +18,7 @@ characteristic \(p\), and let \(A\) be an associative
 \[
   [a,b]=ab-ba,
   \qquad
-  a\cdot b=L_a(b)=R_b(a).
+  ab=L_a(b)=R_b(a).
 \]
 Then
 \[
@@ -48,12 +45,12 @@ one has (cf.\ \SGARefLink{sga3:VIIA:4.2}{4.2})
 \begin{aligned}
   N(a_1\otimes\cdots\otimes a_p)
   &=
-  \sum_{\sigma\in\mathfrak S_p}
-    a_{\sigma(1)}\cdots a_{\sigma(p)} \\
+  \sum_{\sigma}
+    a_{\sigma1}\cdots a_{\sigma p} \\
   &=
-  \sum_{\tau\in\mathfrak S_{p-1}}
-  [a_{\tau(1)},
-    [a_{\tau(2)},
+  \sum_{\tau}
+  [a_{\tau1},
+    [a_{\tau2},
       [\cdots,
         [a_{\tau(p-1)},a_p]
       \cdots]
@@ -66,13 +63,11 @@ Here \(\sigma\) ranges over the permutations of \(p\) letters and
 
 Indeed, the right-hand side is equal to
 \[
-  \sum_{\tau}
-  \sum_{r=0}^{p-1}
-  \sum_{i_1<\cdots<i_r}
+  \sum
   (-1)^s
-  a_{\tau(i_1)}\cdots a_{\tau(i_r)}
+  a_{\tau i_1}\cdots a_{\tau i_r}
   a_p
-  a_{\tau(j_s)}\cdots a_{\tau(j_1)},
+  a_{\tau j_s}\cdots a_{\tau j_1},
 \]
 where \(\tau\) ranges over the permutations of \(p-1\) letters;
 \(i_1,\ldots,i_r\) ranges over the strictly increasing sequences
@@ -81,15 +76,15 @@ sequence of those integers of \([1,p-1]\) which are different
 from \(i_1,\ldots,i_r\). For fixed \(r\), the sum of the terms
 \[
   (-1)^s
-  a_{\tau(i_1)}\cdots a_{\tau(i_r)}
+  a_{\tau i_1}\cdots a_{\tau i_r}
   a_p
-  a_{\tau(j_s)}\cdots a_{\tau(j_1)}
+  a_{\tau j_s}\cdots a_{\tau j_1}
 \]
 is plainly
 \[
   (-1)^s\binom{p-1}{s}
-  \sum_{\rho}
-  a_{\rho(1)}\cdots a_{\rho(r)}
+  \sum
+  a_{\rho1}\cdots a_{\rho r}
   a_p
   a_{\rho(r+1)}\cdots a_{\rho(p-1)},
 \]
@@ -108,7 +103,7 @@ In particular, if \(x_0\) and \(x_1\) are two elements of \(A\), then
   (x_0+x_1)^p
   =
   x_0^p+x_1^p+
-  \sum_z x_{z(1)}x_{z(2)}\cdots x_{z(p)},
+  \sum x_{z(1)}x_{z(2)}\cdots x_{z(p)},
 \]
 where \(z\) ranges over the nonconstant maps
 \([1,p]\to\{0,1\}\). It follows that
@@ -121,21 +116,11 @@ where \(z\) ranges over the nonconstant maps
   \sum_{0<r<p}
   \frac{1}{r!(p-r)!}\,
   N(
-    \underbrace{x_0,\ldots,x_0}_{r},
-    \underbrace{x_1,\ldots,x_1}_{p-r}
+    x_0,x_0,\ldots,x_0,x_1,\ldots,x_1
   ).
 \end{aligned}
 \]
-whence Jacobson's second formula\footnote{Translator's note: the
-Gille--Polo re-edition (2011), Expos\'e~VII\textsubscript{A}, inserts the
-intermediate step, after M.~Demazure and P.~Gabriel, \textit{Groupes
-alg\'ebriques}, tome~I, Masson and North-Holland, 1970, II, \S7, 3.2. In
-our words: applying \((*)\) with \(a_p=x_1\), each map
-\(t:[1,p-1]\to\{0,1\}\) taking the value \(0\) exactly \(r\) times comes
-from \(r!(p-1-r)!\) permutations \(\tau\), so
-\(N(x_0,\ldots,x_0,x_1,\ldots,x_1)=r!(p-1-r)!\sum_t
-[x_{t(1)},[x_{t(2)},[\cdots,[x_{t(p-1)},x_1]\cdots]]]\); and
-\(r!(p-1-r)!/r!(p-r)!=1/(p-r)=-1/r\) in \(\mathbb F_p\).}
+whence Jacobson's second formula
 \begin{equation}
   \tag{ii}\label{sga3:vii:paragraph:5-1:equation:ii}
 \begin{aligned}
@@ -161,12 +146,12 @@ value \(0\) exactly \(r\) times.
 \phantomsection
 \label{sga3:VIIA:5.2}
 
-Let now \(\mathfrak g\) be an \(R\)-Lie algebra. A map
+Let now \(\underline{g}\) be an \(R\)-Lie algebra. A map
 \[
   x\longmapsto x^{(p)}
 \]
-from \(\mathfrak g\) to itself is said to make \(\mathfrak g\) a
-\emph{restricted \(p\)-Lie algebra over \(R\)} if the following
+from \(\underline{g}\) to itself is said to make \(\underline{g}\) a
+\emph{\(p\)-Lie algebra over \(R\)} if the following
 conditions hold:
 \[
 \begin{array}{ll}
@@ -175,13 +160,13 @@ conditions hold:
   =
   \lambda^p x^{(p)}
   \quad
-  (\lambda\in R,\ x\in\mathfrak g), \\[0.4em]
+  (\lambda\in R,\ x\in\underline{g}), \\[0.4em]
   (i) &
   \operatorname{ad}x^{(p)}
   =
   (\operatorname{ad}x)^p
   \quad
-  (x\in\mathfrak g),
+  (x\in\underline{g}),
 \end{array}
 \]
 and
@@ -204,13 +189,10 @@ and
 \]
 where \(t\) ranges over the maps
 \([1,p-1]\to\{0,1\}\) which take the value \(0\) exactly \(r\)
-times, and \(x_0,x_1\in\mathfrak g\).\footnote{Translator's note: the
-Gille--Polo re-edition (2011), Expos\'e~VII\textsubscript{A}, names the
-map \(x\mapsto x^{(p)}\) the \emph{symbolic \(p\)-th power}, the term the
-text uses below for it.}
+times, and \(x_0,x_1\in\underline{g}\).
 
 For example, if \(A\) is an \(R\)-algebra, we saw in \SGARefLink{sga3:VIIA:5.1}{5.1} that one
-obtains a \(p\)-Lie algebra \(A_{\mathrm{Lie}}\) by taking the
+obtains a \(p\)-Lie algebra \(A_{\underline{g}}\) by taking the
 \(R\)-module underlying \(A\) and setting
 \[
   [x,y]=xy-yx,
@@ -219,11 +201,11 @@ obtains a \(p\)-Lie algebra \(A_{\mathrm{Lie}}\) by taking the
   \qquad
   x,y\in A.
 \]
-We say that \(A_{\mathrm{Lie}}\) is the \(p\)-Lie algebra underlying
+We say that \(A_{\underline{g}}\) is the \(p\)-Lie algebra underlying
 \(A\).
 
-We shall chiefly consider restricted \(p\)-Lie subalgebras of
-algebras of the form \(A_{\mathrm{Lie}}\). Here is one example.
+We shall chiefly consider \(p\)-Lie subalgebras of
+algebras of the form \(A_{\underline{g}}\). Here is one example.
 Let \(S\) be a scheme of characteristic \(p>0\), and let \(X\) be
 an \(S\)-scheme. Recall that a derivation of \(X\) over \(S\) is
 an endomorphism \(D\) of the sheaf of abelian groups
@@ -249,7 +231,7 @@ shows that \(D^p\) is again a derivation of \(X\) over \(S\), since
   \qquad(i\ne0,p).
 \]
 It follows that the algebra \(\operatorname{Der}_{X/S}\) of
-derivations of \(X\) over \(S\) is a restricted \(p\)-Lie subalgebra of
+derivations of \(X\) over \(S\) is a \(p\)-Lie subalgebra of
 the algebra over \(\Gamma(S,\mathcal O_S)\) of differential operators of
 \(X\) over \(S\).
 
@@ -257,26 +239,26 @@ the algebra over \(\Gamma(S,\mathcal O_S)\) of differential operators of
 \noindent\textbf{5.2.1.}
 \phantomsection
 \label{sga3:VIIA:5.2.1}
-If \(\mathfrak g\) and \(\mathfrak h\) are two restricted
+If \(\underline{g}\) and \(\underline{h}\) are two restricted
 \(p\)-Lie algebras, a \emph{homomorphism}
 \[
-  h:\mathfrak g\longrightarrow\mathfrak h
+  h:\underline{g}\longrightarrow\underline{h}
 \]
-is an \(R\)-linear map such that, for \(x,y\in\mathfrak g\),
+is an \(R\)-linear map such that, for \(x,y\in\underline{g}\),
 \[
   h([x,y])=[h(x),h(y)],
   \qquad
   h(x^{(p)})=h(x)^{(p)}.
 \]
 The composite of two homomorphisms is again a homomorphism, so we
-may speak of the \emph{category of restricted \(p\)-Lie algebras
+may speak of the \emph{category of \(p\)-Lie algebras
 over \(R\)}.
 
-Likewise, if \((X,\mathcal R)\) is a ringed space, we say that an
-\(\mathcal R\)-module \(\mathfrak g\) is endowed with the
-structure of a restricted \(p\)-Lie algebra over \(\mathcal R\) if,
+Likewise, if \((X,\underline{R})\) is a ringed space, we say that an
+\(\underline{R}\)-module \(\underline{g}\) is endowed with the
+structure of a \(p\)-Lie algebra over \(\underline{R}\) if,
 for every open subset \(U\), the module
-\(\Gamma(U,\mathfrak g)\) is a restricted \(p\)-Lie algebra over
-\(\Gamma(U,\mathcal R)\), and if all restriction maps are
+\(\Gamma(U,\underline{g})\) is a \(p\)-Lie algebra over
+\(\Gamma(U,\underline{R})\), and if all restriction maps are
 homomorphisms.
 

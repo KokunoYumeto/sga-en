@@ -82,20 +82,12 @@ flat over \(\mathcal O_S\), then so is \(\mathcal S(\mathcal F)\); this is a cor
 of a result of Daniel Lazard, according to which every flat module over a ring is a
 filtered direct limit of free modules of finite type.
 
-Let us now prove \textup{(ii)}.\footnote{Translator's note: the Gille--Polo re-edition (2011),
-Expos\'e~VI\textsubscript{B}, works in 11.4--11.6 with
-\(\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathrm W(\mathcal E),\mathrm W(\mathcal F))\), isomorphic to
-\(\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathrm V(\mathcal F),\mathrm V(\mathcal E))\) (I,
-\SGARefLink{sga3:i:proposition:4-6-2}{4.6.2} and \SGARefLink{sga3:i:proposition:4-6-3}{4.6.3}), and obtains (ii)
-without (i): a morphism of \(S\)-functors from \(X\) to this functor is an element of
-\(\operatorname{Hom}_{\mathcal O_X}(f^*\mathcal E,f^*\mathcal F)=\operatorname{Hom}_{\mathcal O_S}(\mathcal E,f_*f^*\mathcal F)\),
-and the canonical morphism \(\mathcal F\otimes_{\mathcal O_S}\mathcal A(X)\to f_*f^*(\mathcal F)\) is an isomorphism
-when \(f\) is affine (EGA~II, 1.4.7) or \(\mathcal F\) is flat ((b) of the Addition after 11.0).} Let \(\alpha\) be a morphism of \(S\)-functors from
+Let us now prove \textup{(ii)}. Let \(\alpha\) be a morphism of \(S\)-functors from
 \(X\) to \(\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathrm V(\mathcal F),\mathrm V(\mathcal E))\);
 there corresponds to it a homomorphism \(\rho\) of \(\mathcal O_S\)-modules from
 \(\mathcal E\) to
 \(\mathcal A(X\times_S\mathrm V(\mathcal F))=\mathcal A(X)\otimes_{\mathcal O_S}\mathcal S(\mathcal F)\)
-such that, if \(\eta\) is an \(S\)-section of \(X\), the homomorphism
+such that, if \(\rho\) is an \(S\)-section of \(X\), the homomorphism
 \[
   (\mathcal A(\eta)\otimes\mathrm{id}_{\mathcal S(\mathcal F)})\circ\rho:
   \mathcal E\longrightarrow\mathcal O_S\otimes_{\mathcal O_S}\mathcal S(\mathcal F)
@@ -136,11 +128,8 @@ homomorphism from \(\mathcal E\otimes_{\mathcal O_S}\mathcal O_T\) to
 \(\mathcal F\otimes_{\mathcal O_S}\mathcal O_T\); hence
 \(\alpha(\eta)\in\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathrm V(\mathcal F),\mathrm V(\mathcal E))(T)\),
 which shows that \(\alpha\) is a morphism from \(X\) to
-\(\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathrm V(\mathcal F),\mathrm V(\mathcal E))\);
-this proves \textup{(ii)}.\footnote{Translator's note: the 1970 text has ``si \(\rho\) est une
-\(S\)-section de \(X\)'' for \(\eta\) in the first paragraph of this proof of (ii), and
-\(\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathrm V(\mathcal E),\mathrm V(\mathcal F))\) for
-\(\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathrm V(\mathcal F),\mathrm V(\mathcal E))\) at its end.}
+\(\underline{\operatorname{Hom}}_{\mathcal O_S}(\mathrm V(\mathcal E),\mathrm V(\mathcal F))\);
+this proves \textup{(ii)}.
 
 \medskip
 \phantomsection\label{par:sga3-VIB-11.6}%
@@ -197,17 +186,16 @@ deduced from \(\theta\) satisfies the following two axioms:
 \phantomsection\label{cond:sga3-VIB-11.6-CM1}%
 \noindent\textup{(CM 1)} If
 \(\Delta:\mathcal A\to\mathcal A\otimes\mathcal A=\mathcal A(G\times_SG)\)
-is the homomorphism \(\mathcal A(\mu)\),\footnote{Translator's note: the 1970
-text has \(\mathcal A(\theta)\).} the diagram
+is the homomorphism \(\mathcal A(\theta)\), the diagram
 \begin{center}
   \phantomsection\label{diag:sga3-VIB-11.6-CM1}%
   \begin{tikzcd}[row sep=large,column sep=large]
-    \mathcal A\otimes\mathcal A\otimes\mathcal E &
+    \mathcal A\otimes\mathcal A\otimes\mathcal A &
     \mathcal A\otimes\mathcal E
       \arrow[l,"\mathrm{id}_{\mathcal A}\otimes\rho"'] \\
     \mathcal A\otimes\mathcal E
       \arrow[u,"\Delta\otimes\mathrm{id}_{\mathcal E}"] &
-    \mathcal E \arrow[l,"\rho"] \arrow[u,"\rho"']
+    \mathcal A \arrow[l,"\rho"] \arrow[u,"\rho"']
   \end{tikzcd}
 \end{center}
 is commutative.
@@ -238,23 +226,6 @@ operations of \(G\) on \(\mathcal E\) and operations of
 
 \medskip
 \phantomsection\label{prop:sga3-VIB-11.6.1}%
-\noindent
-\emph{Addition} (after the Gille--Polo re-edition (2011), Expos\'e~VI\textsubscript{B}; our formulation).
-The re-edition expresses 11.4--11.6 by means of \(\mathrm W(\mathcal E)\) and states the outcome of 11.6 as a
-proposition (its 11.6.1). Let \(G\) be flat, quasi-compact and quasi-separated over \(S\), with \(\mathcal A(G)\)
-flat over \(\mathcal O_S\), and let \(\mathcal E\) be a quasi-coherent \(\mathcal O_S\)-module, flat or not.
-(i) \emph{An \(\mathcal A(G)\)-comodule structure on \(\mathcal E\) is the same as an operation of
-\(G_{\mathrm{af}}\) on \(\mathcal E\), and therefore defines, through the morphism of groups
-\(\tau_G\colon G\to G_{\mathrm{af}}\) of the Addition after 11.3, an operation of \(G\) on \(\mathcal E\).} This
-holds because \(G_{\mathrm{af}}\) is affine over \(S\), with algebra \(\mathcal A(G)\) (I,
-\SGARefLink{sga3:i:paragraph:4-7-2}{4.7.2}). In particular, 11.7 below holds for every quasi-coherent
-\(\mathcal E\) whose operation is given by a comodule structure, without assuming \(G\) affine or \(\mathcal E\)
-flat; the re-edition states 11.7 in this form.
-\phantomsection\label{concl:sga3-VIB-11.6.1-ii}%
-(ii) \emph{If \(\mathcal E\) is flat, every operation of \(G\) on \(\mathcal E\) factors through
-\(G_{\mathrm{af}}\) and comes from a unique \(\mathcal A(G)\)-comodule structure}: this is the last assertion of
-11.6. The argument of 11.6 gives (ii) also when \(G\) is affine over \(S\) and \(\mathcal E\) is arbitrary, by
-11.5, case~\hyperref[concl:sga3-VIB-11.5-a]{\textup{a)}}; this case is used in 11.7--11.10.
 
 \medskip
 \phantomsection\label{lem:sga3-VIB-11.7}%

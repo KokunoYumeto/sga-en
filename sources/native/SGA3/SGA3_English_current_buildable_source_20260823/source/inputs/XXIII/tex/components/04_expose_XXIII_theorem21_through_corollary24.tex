@@ -124,12 +124,7 @@ roots and every \(x_\alpha\in U_\alpha(S')\),
 \]
 By \SGARefLink{sga3:xxii:cor:5.5.2}{Exposé~XXII, 5.5.2}, there are elements
 \(x_\gamma\in U_\gamma(S')\), where
-\(\gamma=i\alpha+j\beta\in R\), \(i>0\), \(j\geq0\),\footnote{Translator's note: the 1970 text has \(i,j>0\),
-here and in the next display; the Gille--Polo re-edition (2011), Exposé~XXIII,
-corrects this. By \SGARefLink{sga3:xxii:cor:5.5.2}{Exposé~XXII, 5.5.2},
-\(x_\beta x_\alpha x_\beta^{-1}\) is the product of \(x_\alpha\) and of factors
-\(x_\gamma\) with \(\gamma=i\alpha+j\beta\), \(i,j>0\); so the term \(\gamma=\alpha\)
-(\(i=1\), \(j=0\)) must be allowed.} such that
+\(\gamma=i\alpha+j\beta\in R\), \(i,j>0\), such that
 \[
   x_\beta x_\alpha x_\beta^{-1}=\prod_\gamma x_\gamma.
 \]
@@ -137,7 +132,7 @@ It remains to verify
 \[
   f_\beta(x_\beta)f_\alpha(x_\alpha)f_\beta(x_\beta^{-1})
    =
-  \prod_{\substack{\gamma=i\alpha+j\beta\\i>0,\ j\geq0}}
+  \prod_{\substack{\gamma=i\alpha+j\beta\\i,j>0}}
   f_\gamma(x_\gamma).
 \]
 By \SGARefLink{sga3:XXI:3.5.4}{Exposé~XXI, 3.5.4}, there is a \(w\in W\) such that
@@ -218,14 +213,14 @@ By \SGARefLink{sga3:xxii:cor:5.6.8}{Exposé~XXII, 5.6.8}, write
 \[
   g=ax_{-\alpha}tx_\alpha b,
 \]
-where \(a\in U^-_{-\widehat\alpha}(S')\),
+where \(a\in U_{-\widehat\alpha}(S')\),
 \(x_{-\alpha}\in U_{-\alpha}(S')\), \(t\in T(S')\),
 \(x_\alpha\in U_\alpha(S')\), and
 \(b\in U_{\widehat\alpha}(S')\). By \SGARefLink{sga3:XXIII:2.1.3}{2.1.3} and \SGARefLink{sga3:XXIII:2.1.4}{2.1.4}, and because
 \(s_\alpha\) permutes the positive roots other than \(\alpha\)
 (\SGARefLink{sga3:XXI:3.3.2}{Exposé~XXI, 3.3.2}),
 \[
-  \operatorname{int}(w_\alpha)a\in U^-_{-\widehat\alpha}(S'),
+  \operatorname{int}(w_\alpha)a\in U_{-\widehat\alpha}(S'),
   \qquad
   \operatorname{int}(w_\alpha)b\in U_{\widehat\alpha}(S').
 \]
@@ -284,8 +279,7 @@ We now prove \SGARefLink{sga3:XXIII:2.1.2}{Proposition 2.1.2}. Let \(x,x'\in\Ome
 so \(xx'=vt(uv')t'u'\). By \SGARefLink{sga3:XXIII:2.1.6}{2.1.6} and
 \(U^-(S')\Omega(S')U(S')=\Omega(S')\), it suffices to show that
 \(f(uv')=f(u)f(v')\) whenever \(uv'\in\Omega(S')\). Choose
-\(n\in\operatorname{Norm}_G(T)(S')\) as in \SGARefLink{sga3:XXIII:2.1.5}{2.1.5}.\footnote{Translator's note: the 1970
-text has ``comme dans 2.1.5 (ii)''; Lemma 2.1.5 has no part (ii).} Then
+\(n\in\operatorname{Norm}_G(T)(S')\) as in \SGARefLink{sga3:XXIII:2.1.5}{2.1.5} (ii). Then
 \[
 \begin{aligned}
  f(u)&=f_N(n)^{-1}f(nun^{-1})f_N(n),\\
@@ -364,14 +358,15 @@ a necessarily unique morphism of groups \(f:G\to H\) inducing
       (h_\alpha f_\alpha(u_\alpha))^3=e;
     \end{equation}
   \item[\SGAInlineRefTarget{sga3:XXIII:2.3:item:v}(v)] for every distinct
-    \(\alpha,\beta\in\Delta\), there exists a morphism
-    \(f_{\alpha\beta}:U_{\alpha\beta}\to H\) such that
+    \(\alpha,\beta\in\Delta\), there exists a morphism of groups
+    \(f_{\alpha\beta}:U_{\alpha\beta}\to H\) satisfying the following two conditions:
+    \textup{a)} One has
     \begin{equation}
     \tag{5}\label{sga3:XXIII:2.3:eq5}
       f_{\alpha\beta}|_{U_\alpha}=f_\alpha,\qquad
       f_{\alpha\beta}|_{U_\beta}=f_\beta,
     \end{equation}
-    and, for every \(\gamma\in R^+_{\alpha\beta}\) with
+    \textup{b)} For every \(\gamma\in R^+_{\alpha\beta}\) with
     \(\gamma\ne\alpha\) (respectively \(\gamma\ne\beta\)) and every
     \(x\in U_\gamma(S')\), \(S'\to S\),
     \begin{equation}
@@ -381,8 +376,7 @@ a necessarily unique morphism of groups \(f:G\to H\) inducing
     \end{equation}
     (respectively
     \(\operatorname{int}(h_\beta)f_{\alpha\beta}(x)
-     =f_{\alpha\beta}(\operatorname{int}(w_\beta)x)\)).\footnote{Translator's note: the 1970 text has
-\(\operatorname{int}(w_\alpha)x\) in this last formula.}
+     =f_{\alpha\beta}(\operatorname{int}(w_\alpha)x)\)).
 \end{enumerate}}
 
 \SGAProof
@@ -426,11 +420,14 @@ There exist \(t\in T(S)\) and a sequence
   n=tw_{\alpha_k}\cdots w_{\alpha_1}.
 \]
 Condition \eqref{sga3:XXIII:2.3:eq1} treats \(n=t\), so we may omit
-\(t\). Proceed by induction on \(k\), and set
+\(t\). Proceed by induction on \(k\), that is, suppose the assertion
+proved for every \(n\) expressible as a product of fewer than \(k-1\)
+fundamental reflections and satisfying the hypotheses of the lemma. Set
 \[
   \gamma_i=s_{\alpha_i}\cdots s_{\alpha_1}(\alpha).
 \]
-If every \(\gamma_i\) is positive, condition \SGARefLink{sga3:XXIII:2.3:item:v}{(v)} yields
+If every \(\gamma_i\) is positive, that is, belongs to
+\(R^+_{\alpha\beta}\), condition \SGARefLink{sga3:XXIII:2.3:item:v}{(v)} yields
 \[
   \operatorname{int}\bigl(f_N(w_{\alpha_i}\cdots w_{\alpha_1})\bigr)
      f_\alpha(x)
@@ -440,12 +437,8 @@ If every \(\gamma_i\) is positive, condition \SGARefLink{sga3:XXIII:2.3:item:v}{
 \]
 and \(i=k\) gives the result. Otherwise there is a \(j<k\) such that
 \(\gamma_j\in R^+\) but \(\gamma_{j+1}\notin R^+\). Since
-\(\gamma_{j+1}=s_{\alpha_{j+1}}(\gamma_j)\), \SGARefLink{sga3:XXI:3.3.2}{Exposé~XXI, 3.3.2} gives
-\(\gamma_j=\alpha_{j+1}\),\footnote{Translator's note: the 1970 text has \(s_{\alpha_j}\) and
-\(\alpha_j\) here. By the definition of the \(\gamma_i\),
-\(\gamma_{j+1}=s_{\alpha_{j+1}}(\gamma_j)\); then \(n''\) carries \(\alpha\) to
-\(\gamma_j=\alpha_{j+1}\), and \(n'\) carries \(\alpha_{j+1}\) to \(n(\alpha)\).} hence
-\(\gamma_j\) is \(\alpha\) or \(\beta\).
+\(\gamma_{j+1}=s_{\alpha_j}(\gamma_j)\), \SGARefLink{sga3:XXI:3.3.2}{Exposé~XXI, 3.3.2} gives
+\(\gamma_j=\alpha_j\), hence \(\gamma_j\) is \(\alpha\) or \(\beta\).
 Decompose
 \[
  n=n'n'',\qquad
@@ -453,7 +446,7 @@ Decompose
  n''=w_{\alpha_j}\cdots w_{\alpha_1}.
 \]
 Both \(n'\) and \(n''\) satisfy the lemma's hypotheses and involve
-fewer than \(k\) reflections, so induction applies.
+fewer than \(k-1\) reflections, so induction applies.
 
 \SGARefTarget{sga3:XXIII:2.3.4}
 \SGAStatement{Lemma 2.3.4}{Let \(\alpha\in R\). Suppose
@@ -462,21 +455,18 @@ fewer than \(k\) reflections, so induction applies.
 \(n(\alpha)=\beta\) and \(n'(\alpha)=\beta'\). Then, for every
 \(x\in U_\alpha(S')\), \(S'\to S\),
 \[
- \operatorname{int}(f_N(n)^{-1})f_\beta(nx n^{-1})
+ \operatorname{int}(f_T(n)^{-1})f_\beta(nx n^{-1})
  =
- \operatorname{int}(f_N(n')^{-1})f_{\beta'}(n'x n'^{-1}).
+ \operatorname{int}(f_T(n')^{-1})f_{\beta'}(n'x n'^{-1}).
 \]}
 
 It suffices to prove that if \(n(\alpha)=\beta\), with
-\(\alpha,\beta\in\Delta\), then\footnote{Translator's note: the 1970 text writes \(f_T(n)\) for
-\(f_N(n)\) in the statement and in this formula, and refers to Exp.~XXI, 5.1, for
-Tits's lemma, which is \SGARefLink{sga3:XXI:5.6}{Exposé~XXI, 5.6}; the Gille--Polo
-re-edition (2011), Exposé~XXIII, corrects the second point.}
+\(\alpha,\beta\in\Delta\), then
 \[
-  \operatorname{int}(f_N(n))\circ f_\alpha
+  \operatorname{int}(f_T(n))\circ f_\alpha
     =f_\beta\circ\operatorname{int}(n).
 \]
-By Tits's lemma (\SGARefLink{sga3:XXI:5.6}{Exposé~XXI, 5.6}), there are simple roots
+By Tits's lemma (\SGARefLink{sga3:XXI:5.1}{Exposé~XXI, 5.1}), there are simple roots
 \[
   \alpha_0=\alpha,\alpha_1,\ldots,\alpha_m=\beta
 \]
@@ -498,7 +488,8 @@ Induction reduces the assertion to \SGARefLink{sga3:XXIII:2.3.3}{Lemma 2.3.3}.
 \begin{enumerate}
   \item[\SGAInlineRefTarget{sga3:XXIII:2.3.5:item:i}(i)] for \(\alpha\in\Delta\),
     \(f'_\alpha=f_\alpha\) and
-    \(f'_{-\alpha}=F_\alpha|_{U_{-\alpha}}\);
+    \(f'_{-\alpha}=F_\alpha|_{U_{-\alpha}}\), where \(F_\alpha\)
+    is defined in \SGARefLink{sga3:XXIII:2.3.2}{2.3.2};
   \item[\SGAInlineRefTarget{sga3:XXIII:2.3.5:item:ii}(ii)] if \(\alpha,\beta\in\Delta\) and
     \(\gamma\in R^+_{\alpha\beta}\), then
     \(f'_\gamma=f_{\alpha\beta}|_{U_\gamma}\);
@@ -561,10 +552,9 @@ this is independent of \(\alpha\), since
    =F_{\alpha\beta}|_T
    =F_{\beta\beta}|_T.
 \]
-Set\footnote{Translator's note: in this formula the 1970 text writes \(p_\alpha\) (the
-notation of 1.2) for \(f_\alpha\).}
+Set
 \[
-  f_\alpha=F_{\alpha\alpha}|_{U_\alpha},\qquad
+  p_\alpha=F_{\alpha\alpha}|_{U_\alpha},\qquad
   h_\alpha=F_{\alpha\alpha}(w_\alpha),\qquad
   f_{\alpha\beta}=F_{\alpha\beta}|_{U_{\alpha\beta}}.
 \]
@@ -574,3 +564,5 @@ Thus there is a morphism \(f:G\to H\) extending \(f_T\) and all
 \(f_\alpha\), and satisfying \(f(w_\alpha)=h_\alpha\). It agrees
 with \(F_{\alpha\beta}\) on the generators of \(Z_{\alpha\beta}\);
 hence \(f|_{Z_{\alpha\beta}}=F_{\alpha\beta}\).
+
+We also have the following technical corollary.
