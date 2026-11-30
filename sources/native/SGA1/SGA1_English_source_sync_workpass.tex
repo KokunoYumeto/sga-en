@@ -20,34 +20,34 @@
 \usepackage{bookmark}
 \usepackage{xspace}
 
-\newtheorem{proposition}{Proposition}[section]
-\newtheorem{theorem}[proposition]{Theorem}
-\newtheorem{corollary}[proposition]{Corollary}
-\newtheorem{lemma}[proposition]{Lemma}
-\newtheorem{lemme}[proposition]{Lemma}
-\newtheorem{definition}[proposition]{Definition}
+\newtheorem{proposition}[subsection]{Proposition}
+\newtheorem{theorem}[subsection]{Theorem}
+\newtheorem{corollary}[subsection]{Corollary}
+\newtheorem{lemma}[subsection]{Lemma}
+\newtheorem{lemme}[subsection]{Lemma}
+\newtheorem{definition}[subsection]{Definition}
 \newtheorem{sectiondefinition}{Definition}[section]
-\newtheorem{corollaries}[proposition]{Corollaries}
-\newtheorem{corollaire}[proposition]{Corollary}
-\newtheorem{theoreme}[proposition]{Theorem}
-\newtheorem{example}[proposition]{Example}
-\newtheorem{exemples}[proposition]{Examples}
-\newtheorem{exemple}[proposition]{Example}
+\newtheorem{corollaries}[subsection]{Corollaries}
+\newtheorem{corollaire}[subsection]{Corollary}
+\newtheorem{theoreme}[subsection]{Theorem}
+\newtheorem{example}[subsection]{Example}
+\newtheorem{exemples}[subsection]{Examples}
+\newtheorem{exemple}[subsection]{Example}
 \newenvironment{definitions}
-  {\refstepcounter{proposition}\par\medskip\noindent
-   \textbf{Definitions \theproposition.}\ }
+  {\refstepcounter{subsection}\par\medskip\noindent
+   \textbf{Definitions \thesubsection.}\ }
   {\par\medskip}
 \newtheorem*{serrecriterion}{Serre's criterion}
 \newtheorem*{theoremstar}{Theorem}
-\newtheorem{theoremedepurete}[proposition]{Purity theorem}
-\newtheorem{theoremedefinition}[proposition]{Theorem and definition}
-\newtheorem{subproposition}[proposition]{Proposition}
-\newtheorem{subdefinition}[proposition]{Definition}
-\newtheorem{sublemme}[proposition]{Lemma}
-\newtheorem{subremarque}[proposition]{Remark}
+\newtheorem{theoremedepurete}[subsection]{Purity theorem}
+\newtheorem{theoremedefinition}[subsection]{Theorem and definition}
+\newtheorem{subproposition}[subsubsection]{Proposition}
+\newtheorem{subdefinition}[subsubsection]{Definition}
+\newtheorem{sublemme}[subsubsection]{Lemma}
+\newtheorem{subremarque}[subsubsection]{Remark}
 \theoremstyle{remark}
-\newtheorem{remarques}[proposition]{Remarks}
-\newtheorem{remarque}[proposition]{Remark}
+\newtheorem{remarques}[subsection]{Remarks}
+\newtheorem{remarque}[subsection]{Remark}
 \newtheorem*{remarquestar}{Remark}
 \newtheorem*{remarquesstar}{Remarks}
 \newenvironment{remarqueMR}
@@ -167,8 +167,10 @@
 
 \renewcommand{\thechapter}{\Roman{chapter}}
 \renewcommand{\thesection}{\thechapter.\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
 \numberwithin{equation}{section}
-\setcounter{secnumdepth}{1}
+\setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{1}
 \makeatletter
 \newcommand{\sgaFixedHeading}[2]{#1*{#2}\def\@currentlabel{#2}}
