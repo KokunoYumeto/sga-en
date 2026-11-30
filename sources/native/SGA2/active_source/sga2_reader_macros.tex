@@ -274,9 +274,9 @@
 \newtheorem{lemme}[subsection]{Lemma}
 \newtheorem{lemma}{Lemma}[section]
 \newtheorem{proposition}[subsection]{Proposition}
-\newtheorem{propositionblah}[subsection]{Proposition}
+\newtheorem{propositionblah}[subsubsection]{Proposition}
 \newtheorem{sublemme}[subsubsection]{Lemma}
-\newtheorem{subsublemme}[subsubsection]{Lemma}
+\newtheorem{subsublemme}[paragraph]{Lemma}
 \newtheorem{conjecture}[subsection]{Conjecture}
 \newtheorem{probleme}[subsection]{Problem}
 \theoremstyle{definition}
@@ -306,6 +306,12 @@
   {\par\medskip}
 
 \renewcommand{\Ref}[1]{\textup{\ref{#1}}}
+% numbered paragraphs without a title (XIV 1.8.1, 1.8.2, 4.2.0: \subsubsection{}), run in, as in the French
+\setcounter{secnumdepth}{3}
+\makeatletter
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {1.2ex\@plus.5ex\@minus.2ex}{-0.6em}{\normalfont\normalsize\bfseries}}
+\makeatother
 \renewcommand{\thechapter}{\Roman{chapter}}
 \renewcommand{\chaptername}{Expos\'e}
 
