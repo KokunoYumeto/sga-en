@@ -106,6 +106,9 @@ Laszlo, the editor of the re-edition. In SGA 3, the English follows the 1970 pri
 Additions that gave what the re-edition by Philippe Gille and Patrick Polo adds were removed (26–29 November 2026). In SGA 4, the editorial
 notes ("N.D.E.") of the French LaTeX edition distributed by Fabrice Orgogozo are not reproduced (removed on 28 November 2026).
 
+The reading texts of SGA 4½, SGA 5, SGA 6 and SGA 7 (14 November 2026), the newest text of these volumes, are in LaTeX in
+[`sources/reading/`](sources/reading/README.md).
+
 The LaTeX sources in this repository are in `sources/native/`, one folder per volume, each with a README that names
 its main file: [SGA 1](sources/native/SGA1/README.md) · [SGA 2](sources/native/SGA2/README.md) ·
 [SGA 3](sources/native/SGA3/README.md) · [SGA 4](sources/native/SGA4/README.md) ·
