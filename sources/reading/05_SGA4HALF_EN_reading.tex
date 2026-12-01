@@ -102,11 +102,24 @@
   \newcommand{\pr}{\mathrm{pr}} % projection map
 
 
+% 1 December 2026: the print numbers Arcata's statements "(4.2)" within its chapters I to VI and those of the exposés after it
+% "1.1", "1.1.4" (until then these readers had set Arcata's numbers in every exposé).
+\newif\ifSGAArcataNumbers \SGAArcataNumberstrue
+\newcommand{\SGAThmNumber}[1]{\ifSGAArcataNumbers(#1)\else#1\fi}
+\newcommand{\SGANumbersOfArcata}{\SGAArcataNumberstrue
+  \renewcommand*\thesection{\Roman{section}}%
+  \renewcommand*\thesubsection{\arabic{subsection}}%
+  \renewcommand*\thesubsubsection{\arabic{subsection}.\arabic{subsubsection}}}
+\newcommand{\SGANumbersOfTheOtherExposes}{\SGAArcataNumbersfalse
+  \renewcommand*\thesection{\arabic{section}}%
+  \renewcommand*\thesubsection{\thesection.\arabic{subsection}}%
+  \renewcommand*\thesubsubsection{\thesubsection.\arabic{subsubsection}}}
+
 % theorem types
   \newtheoremstyle{sga-source}
     {\topsep}{\topsep}{\itshape}{}{\bfseries}{.}
     {5pt plus 1pt minus 1pt}
-    {\thmname{#1} \thmnumber{(#2)}\thmnote{ (#3)}}
+    {\thmname{#1} \thmnumber{\SGAThmNumber{#2}}\thmnote{ (#3)}}
   \theoremstyle{sga-source}
   \newtheorem{proposition}[subsubsection]{Proposition}
   \newtheorem{corollary}[subsubsection]{Corollary}
@@ -118,7 +131,7 @@
   \newtheoremstyle{sga-source-dash}
     {\topsep}{\topsep}{\itshape}{}{\bfseries}{ --}
     {5pt plus 1pt minus 1pt}
-    {\thmname{#1} \thmnumber{(#2)}\thmnote{ (#3)}}
+    {\thmname{#1} \thmnumber{\SGAThmNumber{#2}}\thmnote{ (#3)}}
   \theoremstyle{sga-source-dash}
   \newtheorem{theoremdash}[subsubsection]{Theorem}
   \newtheorem{propositiondash}[subsubsection]{Proposition}
@@ -128,7 +141,7 @@
   \newtheoremstyle{sga-source-dotdash}
     {\topsep}{\topsep}{\itshape}{}{\bfseries}{. --}
     {5pt plus 1pt minus 1pt}
-    {\thmname{#1} \thmnumber{(#2)}\thmnote{ (#3)}}
+    {\thmname{#1} \thmnumber{\SGAThmNumber{#2}}\thmnote{ (#3)}}
   \theoremstyle{sga-source-dotdash}
   \newtheorem{theoremdotdash}[subsubsection]{Theorem}
   \newtheorem{propositiondotdash}[subsubsection]{Proposition}
@@ -139,28 +152,28 @@
   \newtheoremstyle{sga-source-number-note-dash}
     {\topsep}{\topsep}{\itshape}{}{\bfseries}{ --}
     {5pt plus 1pt minus 1pt}
-    {\thmnumber{(#2)}\thmnote{ #3}}
+    {\thmnumber{\SGAThmNumber{#2}}\thmnote{ #3}}
   \theoremstyle{sga-source-number-note-dash}
   \newtheorem{sourcenameddash}[subsubsection]{}
 
   \newtheoremstyle{sga-source-note-number-dotdash}
     {\topsep}{\topsep}{\itshape}{}{\bfseries}{. --}
     {5pt plus 1pt minus 1pt}
-    {\thmnote{#3 }\thmnumber{(#2)}}
+    {\thmnote{#3 }\thmnumber{\SGAThmNumber{#2}}}
   \theoremstyle{sga-source-note-number-dotdash}
   \newtheorem{sourcenamedfirstdotdash}[subsubsection]{}
 
   \newtheoremstyle{sga-source-example-dotdash}
     {\topsep}{\topsep}{\normalfont}{}{\bfseries}{. --}
     {5pt plus 1pt minus 1pt}
-    {\thmnote{#3 }\thmnumber{(#2)}}
+    {\thmnote{#3 }\thmnumber{\SGAThmNumber{#2}}}
   \theoremstyle{sga-source-example-dotdash}
   \newtheorem{sourceexampledotdash}[subsubsection]{}
 
   \newtheoremstyle{sga-source-inline-number}
     {\topsep}{\topsep}{\normalfont}{}{\bfseries}{}
     {0.75em}
-    {\thmnumber{(#2)}}
+    {\thmnumber{\SGAThmNumber{#2}}}
   \theoremstyle{sga-source-inline-number}
   \newtheorem{sourceinline}[subsubsection]{}
 
@@ -202,7 +215,7 @@
   \else\ifnum\pdfstrcmp{#1}{subsection}=0
     \csname the#1\endcsname.\quad
   \else\ifnum\pdfstrcmp{#1}{subsubsection}=0
-    (\csname the#1\endcsname)\quad
+    \SGAThmNumber{\csname the#1\endcsname}\ifSGAArcataNumbers\else.\fi\quad
   \else
     \csname the#1\endcsname\quad
   \fi\fi\fi}
@@ -3730,6 +3743,7 @@ sheaf $\sF$ on $X$, the sheaves $\eR^if_*\sF$ on $S$ are constructible
 \end{description}
 
 % END COMPONENT 1
+\SGANumbersOfTheOtherExposes
 
 % BEGIN COMPONENT 2
 
@@ -6304,6 +6318,7 @@ The method of \hyperref[II]{Report} \S\ref{II:6} now reduces \ref{III:4-1} to th
 
 \begingroup
 \renewcommand*{\thesubsection}{4.1bis}
+\renewcommand*{\theHsubsection}{\theHsection.4.1bis}
 \begin{theorem_}\label{III:4-1bis}
 Let $\bar S_0$ be a smooth projective curve, let
 $j:S_0\hookrightarrow \bar S_0$ be a dense open subscheme of $\bar S_0$,
@@ -6313,6 +6328,7 @@ spaces on $S_0$. One has
   \sum_{x\in S^F} \tr\left(F_x^*,G_x\right) = \sum_i (-1)^i \tr\left(F^*,\h_c^i(S,G)\right) \text{.}
 \end{equation*}
 \end{theorem_}
+\addtocounter{subsection}{-1}
 \endgroup
 \begin{proof}
 Apply \ref{III:3-3} to $(S_0,\bar S_0,G_0)$. The coherent extension
@@ -13636,6 +13652,7 @@ follows.
 
 % END COMPONENT 7
 
+\SGANumbersOfArcata
 % BEGIN COMPONENT 8
 
 \chapter{Derived categories}\label{VIII}\PrintPage{262}
