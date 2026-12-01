@@ -39,7 +39,7 @@ text; their release notes name the models of each step with their effort setting
 The translation is complete, as the table below shows. Errors may remain. The readers of SGA 4 (reading text),
 SGA 4½, SGA 5, SGA 6 and SGA 7 of 14 November 2026 are built from the French text checked page by page against the
 printed volumes; SGA 6 is now compared in full with the French text. SGA 3 follows the original printing of 1970.
-The cumulative reader of 30 November 2026 holds the newest English text of every volume.
+The cumulative reader of 1 December 2026 holds the newest English text of every volume.
 
 ## Other editions of SGA
 
@@ -75,7 +75,7 @@ New readers of SGA 4 (reading text), SGA 4½, SGA 5, SGA 6 and SGA 7, built from
 
 The complete readers of SGA 1, SGA 2, SGA 3 and SGA 4 and the cumulative reader of all volumes are attached to the same release, rebuilt on 15 November 2026 for the PDF check; the release of 12 November 2026 below stays as it was. On 30 November 2026 the cumulative reader was rebuilt from the newest reader of every volume (SGA 1 and SGA 2 of 30 November, SGA 3 and SGA 4 of 29 November, SGA 4½ to SGA 7 of 14 November): release [v2026-11-30-cumulative](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-30-cumulative), 3,849 pages; the reader of 14–15 November stays on its release. On 28 November 2026 the SGA 4 complete reader was rebuilt without the editorial notes ("N.D.E.") of Fabrice Orgogozo's LaTeX edition, which it had carried in translation; its PDF and LaTeX on that release were replaced by the new files of the same names (856 pages). The build records of every reader are in [`raw/pro_returns/`](raw/pro_returns/), the PDF check in [`raw/pdf_check_20261114/`](raw/pdf_check_20261114/).
 
-On 1 December 2026 the numbers of SGA 4½ were corrected in all three forms: the readers of 14 November had set Arcata's numbering in every exposé, so that the statements of the six exposés from the *Report* to the *Finiteness theorems* had lost their section number ("Theorem (1)" for 1.1). They are numbered as in the print in release [v2026-12-01-sga4half](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-01-sga4half); the text is unchanged.
+On 1 December 2026 the numbers of SGA 4½ were corrected in all three forms: the readers of 14 November had set Arcata's numbering in every exposé, so that the statements of the six exposés from the *Report* to the *Finiteness theorems* had lost their section number ("Theorem (1)" for 1.1). They are numbered as in the print in release [v2026-12-01-sga4half](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-01-sga4half); the text is unchanged. The cumulative reader was rebuilt with it ([v2026-12-01-cumulative](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-01-cumulative)).
 
 On 30 November 2026 the numbers of the English SGA 1 were corrected. Numbered paragraphs without a title had printed no number, and the statements were counted apart from them, so 109 of the 690 labelled statements, paragraphs and formulas printed a wrong number or none: in Exposé X everything after 1.5 in § 1 and after 2.7 in § 2 (the theorem that the fundamental group of a proper scheme is topologically finitely generated is X 2.9, and had printed as X 2.8), XII 1.2, 1.3, § 4 and 5.0, most of XIII, and VIII 4.10 and XI 4.7–4.9. All of them are now numbered as in the French text it translates (the 2003 re-edition), by its own rule (one count for statements and paragraphs). The remark after X 2.13, which Michel Raynaud added in 2003, is marked as his, like his other remarks. No other text changed. Found and corrected by Claude Opus 5.5 at effort max. The reader (261 pages) and its LaTeX are in release [v2026-11-30-sga1](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-30-sga1). The same day the English SGA 2 was corrected in the same way: Proposition XI 3.7.1 had been counted as 3.8, so 3.8 to 3.18 had printed one higher (Samuel's conjecture, XI 3.14, as 3.15), and XIV 1.8.1, 1.8.2, 1.8.2.1 and 4.2.0 had no or a wrong number; its reader (176 pages) and its LaTeX are in release [v2026-11-30-sga2](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-30-sga2). Both are in the cumulative reader of 30 November 2026.
 
@@ -86,8 +86,8 @@ On 29 November 2026 the English SGA 4 was completed: the 643 places where the tw
 ## Contents
 
 The cumulative reader holds the newest English text of every volume, with links between them:
-[PDF, 3,849 pages](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-30-cumulative/00_SGA_EN_CUMULATIVE_LINKED_READER.pdf) (release of
-[30 November 2026](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-30-cumulative)). The single
+[PDF, 3,850 pages](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-01-cumulative/00_SGA_EN_CUMULATIVE_LINKED_READER.pdf) (release of
+[1 December 2026](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-01-cumulative)). The single
 volumes are below; the cumulative LaTeX and the editable-source ZIP of the edition of 12 November 2026 are in
 [its release](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-12-english-edition).
 
