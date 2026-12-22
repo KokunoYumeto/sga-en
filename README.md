@@ -45,7 +45,7 @@ The cumulative reader of 1 December 2026 holds the newest English text of every 
 
 - Spanish: [sga-es](https://github.com/KokunoYumeto/sga-es): complete, SGA 1–7 and SGA 4½ (13 books).
 - Brazilian Portuguese: [ega-fga-sga-pt-br](https://github.com/KokunoYumeto/ega-fga-sga-pt-br): SGA 4½ complete;
-  SGA 3, Exposés VIII and IX; SGA 5, Exposés III, III B, X and XV.
+  SGA 5 complete; SGA 3, Exposés VIII and IX.
 - Vietnamese: [ega-fga-sga-vi](https://github.com/KokunoYumeto/ega-fga-sga-vi): no SGA volume yet.
 
 All editions of EGA, FGA and SGA made in this project are listed in
