@@ -1,12 +1,10 @@
 # SGA 4: English reading text, raw build of 12 November 2026
 
-This folder holds the English reading text of SGA 4 (*Théorie des topos et cohomologie étale des schémas*, Tomes 1–3, Exposés I–XIX including V bis) and the records of the build that made it.
+This folder belongs to the English reading text of SGA 4 (*Théorie des topos et cohomologie étale des schémas*, Tomes 1–3, Exposés I–XIX including V bis): it holds the records of the build of 12 November 2026.
 
-- `EN/SGA4_EN_reading.pdf` (863 pages): the plain reading text. It carries the corrected mathematical text without the critical apparatus, the dispute records, the possible-misprints appendix and the editorial notes of the LaTeX edition. The original tome and page numbers stand in the margin.
+- The reading text of this build (863 pages) is replaced by the [book of 22 December 2026](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-22-sga4) and is no longer kept here, because it carried some passages that the LaTeX edition had added to the text. In the tables of `RECORDS/` those passages are replaced by the mark “[passage of the LaTeX edition, not reproduced]”.
 - `RECORDS/`: the build records that reproduce no editorial-note text: change decisions, misprint placements and judgments, apparatus counts, the French–English glossary, compile logs and diagnostics, PDF checks of the reading forms, verification results and the build scripts. Start with `RECORDS/README.md` (the build's own README).
 - `RECORDS/FRONTMATTER_FIXES.json`: the front-matter corrections described below.
-
-The French reading text of the same build is in the French repository: https://github.com/KokunoYumeto/sga-fr/tree/main/raw/pro_returns/SGA4_READERS_20261112
 
 The same build also made diplomatic and corrected-with-apparatus readers in both languages and an annotated master per language. They are not published here, and neither are the TeX sources of any form, because they contain the full text of the LaTeX edition's editorial notes (N.D.E.). Our editions give an editor's notes in our own words, with credit; that version is not written yet. Thirty-five record files that quote those notes are held back for the same reason. On 28 November 2026 four published records that still quoted a note (one French note, and part of an English one) were given "[N.D.E. of the LaTeX edition: not reproduced]" in its place.
 

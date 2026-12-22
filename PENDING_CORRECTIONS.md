@@ -43,6 +43,5 @@ what the print has (read on the scan), what our texts have, and what to carry wh
 
 ## SGA 4: nothing pending here
 
-The six misprints of XII 6.5 (tome 3, pp. 103–105) are corrected in the English reading books of 29 Nov 2026 (EN-V01357,
-EN-V01196, EN-V01197, EN-V01358, EN-V01870, EN-V01871), and the hypothesis that XVI 2.2 omits (p. 214) is restored there
-(OM-SOL-0863). The French reading books still lack the XII 6.5 corrections (sga-fr, `PENDING_CORRECTIONS.md`).
+The six misprints of XII 6.5 (tome 3, pp. 103–105) and the hypothesis that XVI 2.2 omits (p. 214) are corrected, in English and in French, in the
+books of 22 December 2026.

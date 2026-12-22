@@ -1,4 +1,4 @@
-# SGA 4 in English and French: the completed readers (29 November 2026)
+# SGA 4: records of the completion of 29 November 2026
 
 *Théorie des topos et cohomologie étale des schémas* (SGA 4), edited by M. Artin, A. Grothendieck and
 J.-L. Verdier with the collaboration of N. Bourbaki, P. Deligne and B. Saint-Donat (Lecture Notes in Mathematics
@@ -6,9 +6,7 @@ J.-L. Verdier with the collaboration of N. Bourbaki, P. Deligne and B. Saint-Don
 printed), corrected with apparatus (every change listed with its reason), and reading text (the corrected text,
 with our notes as footnotes). Each form is built from one annotated master by a single switch.
 
-- `EN/SGA4_EN_diplomatic.pdf` (1,112 pages), `EN/SGA4_EN_corrected_apparatus.pdf` (1,648), `EN/SGA4_EN_reading.pdf`
-  (915), and `EN/SGA4_EN_annotated_master.tex` (the corrected form's source); each PDF with its single-file LaTeX
-  source. The French readers are in sga-fr: https://github.com/KokunoYumeto/sga-fr/tree/main/raw/pro_returns/SGA4_COMPLETION_20261129
+- The books of this build are replaced by those of 22 December 2026: [English](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-22-sga4), [French](https://github.com/KokunoYumeto/sga-fr/releases/tag/v2026-12-22-sga4). They are no longer kept here, because they carried some passages that the LaTeX edition had added to the text. In the tables of `RECORDS/` those passages are replaced by the mark “[passage of the LaTeX edition, not reproduced]”.
 - `RECORDS/`: the completion run's records: the 643 disputed places decided against the page images
   (`DISPUTES_DECIDED.tsv`), the 1,601 one-model misprint reports (`MISPRINTS_DECIDED.tsv`), the 293 English fixes
   placed (`ENGLISH_FIXES_PLACED.tsv`), the 57 pages transcribed (summaries, front matter, indexes, V bis p. 138;
