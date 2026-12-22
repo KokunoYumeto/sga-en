@@ -14,7 +14,7 @@ English of SGA 6 there is abridged in Exposés III, V, VI, VII and XIII, and the
 
 | Volume | File | SHA-256 |
 |---|---|---|
-| SGA 4½ | [05_SGA4HALF_EN_reading.tex](05_SGA4HALF_EN_reading.tex) | `10b08477ee4e7bc8619ee78a491bcb51e4d89ca7c6deee4cd4dd84567a3ad878` |
+| SGA 4½ | [05_SGA4HALF_EN_reading.tex](05_SGA4HALF_EN_reading.tex) | `0b98a3a88507ca1d8fbcde894e6fa622332fc848defe4da8d3700bc709cd82c5` |
 | SGA 5 | [06_SGA5_EN_reading.tex](06_SGA5_EN_reading.tex) | `1b4aabb03b8233aebbaaf52d5c3f79a332f0bb024cec5bb48c82968aee399477` |
 | SGA 6 | [07_SGA6_EN_reading.tex](07_SGA6_EN_reading.tex) | `78b3b95e3e68302010d272a658eec5dd66a921b9f35f2a2aba34d98a5ddf0a34` |
 | SGA 7 I and II | [08_SGA7_EN_reading.tex](08_SGA7_EN_reading.tex) | `73f881247affd9085e1b656f6bb4394abb32f386c0813d0a14e7ce1d48b84dbe` |
