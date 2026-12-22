@@ -1,5 +1,5 @@
 \documentclass[oneside]{book}
-% Inlined baseline: Daniel Miller style, as preserved in the diplomatic tree.
+% The preamble goes back to Daniel Miller's typesetting of the French text.
 % !TEX root = sga4.5.tex
 
 \usepackage[T1]{fontenc}
@@ -345,6 +345,7 @@
 \providecommand\EditionMode{2}
 \providecommand\EditionLanguage{en}
 \usepackage{xcolor}
+\usepackage{longtable,array}
 \usepackage{marginnote}
 \setlength{\marginparwidth}{0.55in}
 \setlength{\marginparsep}{0.12in}
@@ -417,282 +418,87 @@
 
 \renewcommand{\chaptername}{Exposé}\renewcommand{\bibname}{Bibliography}\renewcommand{\proofname}{Proof}\renewcommand{\contentsname}{Contents}
 
-\providecommand\EditionIsMaster{0}
 \begin{document}
 \hypersetup{pageanchor=false}
+\begin{titlepage}
+\centering
+\vspace*{2cm}
+{\Large Séminaire de Géométrie Algébrique du Bois-Marie\par}
+\vspace{0.7cm}
+{\Huge\bfseries SGA 4\textonehalf\par}
+\vspace{0.8cm}
+{\huge Étale cohomology\par}
+\vspace{1cm}
+{\Large Pierre Deligne\par}
+\vspace{0.5cm}
+with the collaboration of\\[0.3em]
+J.-F. Boutot, A. Grothendieck, L. Illusie and J.-L. Verdier
+\vfill
+{\Large \ifcase\EditionMode Diplomatic text\or Corrected text with apparatus\or Reading text\fi\par}
+\vspace{0.7cm}
+Lecture Notes in Mathematics 569, Springer, 1977\\[0.4em]
+Edition checked against the printed volume\\
+22 December 2026
+\end{titlepage}
+
+\chapter*{Sources, credits and rights}
+Pierre Deligne, \emph{Cohomologie étale}, Séminaire de Géométrie Algébrique
+du Bois-Marie SGA 4\textonehalf, with the collaboration of J.-F. Boutot,
+A. Grothendieck, L. Illusie and J.-L. Verdier, Lecture Notes in Mathematics
+569, Springer, 1977; in English. The authors and writers of the individual
+exposés are named in place.
+
+\medskip
+The French text was set in \LaTeX\ by Daniel Miller, and every form of this
+edition rests on that typesetting. Sheaves are denoted there by script instead of
+roman letters; $\Hom$ stands for the sheaf of homomorphisms, $\rHom$ for its
+derived functor, and $\rhom$ for the derived functor of the ordinary Hom functor.
+The original repository, \url{https://github.com/dkmiller/sga4.5}, is no longer
+online; a copy survives at \url{https://github.com/NomiL/sga4.5} (commit
+\texttt{d5266b27}).
+
+\medskip
+The English is AI-translated from that French text: OpenAI Codex (GPT-5.6 Sol,
+reasoning effort ultra, 2026). Further work by AI: corrections by OpenAI Codex
+(August 2026); a first check of the French against the page images by GPT-6.1 Sol
+(OpenAI API, reasoning effort max, 12 November 2026); the second check, the
+decisions, the passages restored from the print with their translation, the
+alignment of the two languages and the building of these books by GPT-6 Astra
+(OpenAI, ChatGPT Pro mode, 13 November 2026); the numbers of the statements brought
+back to those of the print by Claude Opus 5.5 (Anthropic, effort max, 1 December
+2026); the revision of the front matter and credits and the glossary by Claude Opus
+5.6 (Anthropic, effort max, 22 December 2026). No human reader has checked the whole.
+
+\medskip
+The rights in the original work belong to its author or the author's representatives or heirs.
+Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are
+dedicated to the public domain under CC0 1.0. This edition is published for educational, non-profit purposes,
+and we claim no rights we do not hold. If you hold rights in this work and object to its publication here,
+please open a GitHub issue and we will take it down.
+
+\chapter*{Preface to this form}
 \ifcase\EditionMode
-
-\begin{titlepage}
-\centering
-\vspace*{2cm}
-{\Large Séminaire de Géométrie Algébrique du Bois-Marie\par}
-\vspace{0.7cm}
-{\Huge\bfseries SGA 4\textonehalf\par}
-\vspace{0.8cm}
-{\huge Étale cohomology\par}
-\vspace{1cm}
-{\Large Pierre Deligne\par}
-\vspace{0.5cm}
-with the collaboration of\\[0.3em]
-J.-F. Boutot, A. Grothendieck, L. Illusie et J.-L. Verdier
-\vfill
-{\Large \ifnum\EditionIsMaster=1\relax Annotated master\else Diplomatic text\fi\par}
-\vspace{0.7cm}
-Lecture Notes in Mathematics 569, Springer, 1977\\[0.4em]
-Edition checked against the printed volume\\
-13 November 2026
-\end{titlepage}
-
-\chapter*{Sources, credits and rights}
-Pierre Deligne, \emph{Cohomologie étale}, Séminaire de Géométrie Algébrique
-du Bois-Marie SGA 4\textonehalf, with the collaboration of J.-F. Boutot,
-A. Grothendieck, L. Illusie and J.-L. Verdier, Lecture Notes in Mathematics
-569, Springer, 1977. The authors and writers of the individual exposés
-retain their credits in place.
-
-\medskip
-SGA 4\textonehalf\ preserves Daniel Miller’s \LaTeX\ typesetting and its
-original typesetter’s note. It is not attributed to AI. His repository
-(\url{https://github.com/dkmiller/sga4.5}) is no longer online; the French
-text is in \texttt{sga-fr}, and a copy survives at
-\url{https://github.com/NomiL/sga4.5}, commit \texttt{d5266b27}.
-Every layer of this edition rests on his typesetting.
-
-\medskip
-The English text is AI-translated from Miller’s French typesetting.
-The English project’s general credits record OpenAI Codex (GPT-5.6 Sol:
-translation; GPT-6 Astra: corrections and assembly, September--October
-2026) and Claude Opus 5.5 (Anthropic: the SGA 2 and SGA 3 sources of
-26 October 2026, and the translation of SGA 3 revised against the 1970
-printing in November 2026). These collection-wide credits do not attribute
-Miller’s human contribution to AI.
-
-\medskip
-Codex’s corrections (August 2026), the scan-check proposals by GPT-6.1 Sol
-(OpenAI API, maximum reasoning effort, 12 November 2026), and this edition’s
-corrections are AI-produced corrections. Restored French passages are
-AI-transcribed, and their new English translations are AI-translated.
-The second scan check, adjudication, restoration, bilingual alignment and
-this build are by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
-Additional English translation is AI-translated; subsequent corrections,
-editing, reconstruction and typesetting are AI-produced. The
-source-specific human credits and genuine third-party notices remain
-applicable; attribution does not establish permission or endorsement.
-
-\medskip
-The rights in the original work belong to its author or the author's representatives or heirs.
-Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are
-dedicated to the public domain under CC0 1.0. This edition is published for educational, non-profit purposes,
-and we claim no rights we do not hold. If you hold rights in this work and object to its publication here,
-please open a GitHub issue and we will take it down.
-
-\chapter*{Preface to this form}
-This English text follows the printed work, retaining misprints
-where they change the English reading. Transcription errors have been
-repaired. Page markers identify the original pagination. Miller’s
-typesetter’s note is reproduced under his name, with its email address
-omitted.
-
-The photographed title and copyright pages are not reproduced; their
-bibliographic information is supplied above with the present rights
-notice. The original unnumbered general contents are retained. The
-accompanying audit records document the scan check, variants and source
-differences.
-
-\ifnum\EditionIsMaster=1\relax
-This master contains both readings of every variant; its PDF displays the corrected form with apparatus.
-\fi
-
-\clearpage
-
+This text follows the print, and keeps its misprints where they change the
+English. Errors of transcription have been repaired. The numbers in the margin
+give the pagination of the original.
 \or
-
-\begin{titlepage}
-\centering
-\vspace*{2cm}
-{\Large Séminaire de Géométrie Algébrique du Bois-Marie\par}
-\vspace{0.7cm}
-{\Huge\bfseries SGA 4\textonehalf\par}
-\vspace{0.8cm}
-{\huge Étale cohomology\par}
-\vspace{1cm}
-{\Large Pierre Deligne\par}
-\vspace{0.5cm}
-with the collaboration of\\[0.3em]
-J.-F. Boutot, A. Grothendieck, L. Illusie et J.-L. Verdier
-\vfill
-{\Large \ifnum\EditionIsMaster=1\relax Annotated master\else Corrected text with apparatus\fi\par}
-\vspace{0.7cm}
-Lecture Notes in Mathematics 569, Springer, 1977\\[0.4em]
-Edition checked against the printed volume\\
-13 November 2026
-\end{titlepage}
-
-\chapter*{Sources, credits and rights}
-Pierre Deligne, \emph{Cohomologie étale}, Séminaire de Géométrie Algébrique
-du Bois-Marie SGA 4\textonehalf, with the collaboration of J.-F. Boutot,
-A. Grothendieck, L. Illusie and J.-L. Verdier, Lecture Notes in Mathematics
-569, Springer, 1977. The authors and writers of the individual exposés
-retain their credits in place.
-
-\medskip
-SGA 4\textonehalf\ preserves Daniel Miller’s \LaTeX\ typesetting and its
-original typesetter’s note. It is not attributed to AI. His repository
-(\url{https://github.com/dkmiller/sga4.5}) is no longer online; the French
-text is in \texttt{sga-fr}, and a copy survives at
-\url{https://github.com/NomiL/sga4.5}, commit \texttt{d5266b27}.
-Every layer of this edition rests on his typesetting.
-
-\medskip
-The English text is AI-translated from Miller’s French typesetting.
-The English project’s general credits record OpenAI Codex (GPT-5.6 Sol:
-translation; GPT-6 Astra: corrections and assembly, September--October
-2026) and Claude Opus 5.5 (Anthropic: the SGA 2 and SGA 3 sources of
-26 October 2026, and the translation of SGA 3 revised against the 1970
-printing in November 2026). These collection-wide credits do not attribute
-Miller’s human contribution to AI.
-
-\medskip
-Codex’s corrections (August 2026), the scan-check proposals by GPT-6.1 Sol
-(OpenAI API, maximum reasoning effort, 12 November 2026), and this edition’s
-corrections are AI-produced corrections. Restored French passages are
-AI-transcribed, and their new English translations are AI-translated.
-The second scan check, adjudication, restoration, bilingual alignment and
-this build are by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
-Additional English translation is AI-translated; subsequent corrections,
-editing, reconstruction and typesetting are AI-produced. The
-source-specific human credits and genuine third-party notices remain
-applicable; attribution does not establish permission or endorsement.
-
-\medskip
-The rights in the original work belong to its author or the author's representatives or heirs.
-Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are
-dedicated to the public domain under CC0 1.0. This edition is published for educational, non-profit purposes,
-and we claim no rights we do not hold. If you hold rights in this work and object to its publication here,
-please open a GitHub issue and we will take it down.
-
-\chapter*{Preface to this form}
-Verified misprints of the printed work are corrected. Every
-such change is marked and has an apparatus entry giving the printed
-reading, correction and source. Transcription repairs are shared by all
-three forms and do not receive apparatus entries. Miller’s typesetter’s
-note is reproduced under his name, with its email address omitted.
-Page markers identify the original pagination.
-
-The photographed title and copyright pages are not reproduced; their
-bibliographic information is supplied above with the present rights
-notice. The original unnumbered general contents are retained. The
-accompanying audit records document the scan check, variants and source
-differences.
-
-\ifnum\EditionIsMaster=1\relax
-This master contains both readings of every variant; its PDF displays the corrected form with apparatus.
-\fi
-
-\clearpage
-
+Verified misprints of the print are corrected. Every place changed in this way has
+a mark that leads to the apparatus, which gives the reading of the print, the
+correction and its source. Repairs of the transcription are common to the three
+forms and are not in the apparatus. The numbers in the margin give the pagination of
+the original.
 \or
-
-\begin{titlepage}
-\centering
-\vspace*{2cm}
-{\Large Séminaire de Géométrie Algébrique du Bois-Marie\par}
-\vspace{0.7cm}
-{\Huge\bfseries SGA 4\textonehalf\par}
-\vspace{0.8cm}
-{\huge Étale cohomology\par}
-\vspace{1cm}
-{\Large Pierre Deligne\par}
-\vspace{0.5cm}
-with the collaboration of\\[0.3em]
-J.-F. Boutot, A. Grothendieck, L. Illusie et J.-L. Verdier
-\vfill
-{\Large \ifnum\EditionIsMaster=1\relax Annotated master\else Reading text\fi\par}
-\vspace{0.7cm}
-Lecture Notes in Mathematics 569, Springer, 1977\\[0.4em]
-Edition checked against the printed volume\\
-13 November 2026
-\end{titlepage}
-
-\chapter*{Sources, credits and rights}
-Pierre Deligne, \emph{Cohomologie étale}, Séminaire de Géométrie Algébrique
-du Bois-Marie SGA 4\textonehalf, with the collaboration of J.-F. Boutot,
-A. Grothendieck, L. Illusie and J.-L. Verdier, Lecture Notes in Mathematics
-569, Springer, 1977. The authors and writers of the individual exposés
-retain their credits in place.
-
-\medskip
-SGA 4\textonehalf\ preserves Daniel Miller’s \LaTeX\ typesetting and its
-original typesetter’s note. It is not attributed to AI. His repository
-(\url{https://github.com/dkmiller/sga4.5}) is no longer online; the French
-text is in \texttt{sga-fr}, and a copy survives at
-\url{https://github.com/NomiL/sga4.5}, commit \texttt{d5266b27}.
-Every layer of this edition rests on his typesetting.
-
-\medskip
-The English text is AI-translated from Miller’s French typesetting.
-The English project’s general credits record OpenAI Codex (GPT-5.6 Sol:
-translation; GPT-6 Astra: corrections and assembly, September--October
-2026) and Claude Opus 5.5 (Anthropic: the SGA 2 and SGA 3 sources of
-26 October 2026, and the translation of SGA 3 revised against the 1970
-printing in November 2026). These collection-wide credits do not attribute
-Miller’s human contribution to AI.
-
-\medskip
-Codex’s corrections (August 2026), the scan-check proposals by GPT-6.1 Sol
-(OpenAI API, maximum reasoning effort, 12 November 2026), and this edition’s
-corrections are AI-produced corrections. Restored French passages are
-AI-transcribed, and their new English translations are AI-translated.
-The second scan check, adjudication, restoration, bilingual alignment and
-this build are by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
-Additional English translation is AI-translated; subsequent corrections,
-editing, reconstruction and typesetting are AI-produced. The
-source-specific human credits and genuine third-party notices remain
-applicable; attribution does not establish permission or endorsement.
-
-\medskip
-The rights in the original work belong to its author or the author's representatives or heirs.
-Where we hold rights, in the AI-produced transcription, translation, corrections and typesetting, they are
-dedicated to the public domain under CC0 1.0. This edition is published for educational, non-profit purposes,
-and we claim no rights we do not hold. If you hold rights in this work and object to its publication here,
-please open a GitHub issue and we will take it down.
-
-\chapter*{Preface to this form}
-This form gives the corrected text without an apparatus or notes
-by the editors of this edition. Daniel Miller’s typesetter’s note is
-omitted; the authors’ notes, original summaries and bibliographies are
-retained. Original page numbers appear only in the margin.
-
-The photographed title and copyright pages are not reproduced; their
-bibliographic information is supplied above with the present rights
-notice. The original unnumbered general contents are retained. The
-accompanying audit records document the scan check, variants and source
-differences.
-
-\ifnum\EditionIsMaster=1\relax
-This master contains both readings of every variant; its PDF displays the corrected form with apparatus.
+This text gives the corrected readings, without the apparatus. The authors' notes and
+the original summaries and bibliographies are kept. The numbers in the margin give
+the pagination of the original.
 \fi
 
+The title and copyright pages of the print are not reproduced; the original general
+table of contents, which has no page numbers, is kept. A glossary
+of the main terms is at the end. The records of the check are in the repository
+\url{https://github.com/KokunoYumeto/sga-en}, folder
+\texttt{raw/pro\_returns/SGA4HALF\_READERS\_20261113}.
 \clearpage
-
-\fi
-\ifnum\EditionMode=2\relax\else
-
-\section*{Daniel Miller’s typesetter’s note}
-
-This is a \LaTeX{} rendition of Deligne's \emph{Cohomologie \'Etale},
-Lecture Notes in Mathematics 569, Springer-Verlag. The typesetting was done by
-Daniel Miller. The source code may be found on GitHub
-(\url{https://www.github.com/dkmiller/sga4.5}). It is an essentially
-unmodified version of the original. Most changes are slight, for example the
-use of script rather than roman letters for sheaves. The most substantial
-change is that $\Hom$ denotes ``sheaf Hom'' and $\rHom$ its derived functor,
-whereas $\rhom$ denotes the derived functor of the ordinary Hom functor.
-Comments or corrections concerning that typesetting may be sent to
-[e-mail address removed].
-
-
-\clearpage\fi
 \clearpage\pagenumbering{arabic}\hypersetup{pageanchor=true}
 % BEGIN COMPONENT introduction
 
@@ -996,11 +802,11 @@ Grothendieck topologies first appeared as the foundation of Grothendieck's
 theory of descent (cf. SGA 1 VI, VIII); their use in the corresponding
 cohomology theories came later. We follow the same path here: by formalizing
 the classical notions of localization, local property, and patching
-(\ref{I:1-1}, \ref{I:1-2}, \ref{I:1-3}), we obtain the general concept of a
-Grothendieck topology (\ref{I:1-6}); to justify its introduction into
+(\S\S~\ref{I:1-1}, \ref{I:1-2}, \ref{I:1-3}), we obtain the general concept of a
+Grothendieck topology (\S~\ref{I:1-6}); to justify its introduction into
 algebraic geometry, we prove a faithfully flat descent theorem
-(\ref{I:1-4}), generalizing the classical theorem 90 of Hilbert
-(\ref{I:1-5}).
+(\S~\ref{I:1-4}), generalizing the classical theorem 90 of Hilbert
+(\S~\ref{I:1-5}).
 
 The reader will find a more complete, but concise, exposition of the
 formalism in Giraud \PrintCite{[5]}{\cite{gi64}}. M. Artin's notes, “Grothendieck
@@ -1486,9 +1292,9 @@ isomorphism classes of $\sF$-torsors.
 \section{The étale topology}\label{I:2}\PrintPage{18}
 
 We specialize the definitions of the preceding chapter to the étale
-topology of a scheme $X$ (\ref{I:2-1}, \ref{I:2-2}, \ref{I:2-3}). When
+topology of a scheme $X$ (\S\S~\ref{I:2-1}, \ref{I:2-2}, \ref{I:2-3}). When
 $X$ is the spectrum of a field $K$, the corresponding cohomology agrees
-with the Galois cohomology of $K$ (\ref{I:2-4}).
+with the Galois cohomology of $K$ (\S~\ref{I:2-4}).
 
 \subsection{The étale topology}\label{I:2-1}
 
@@ -1876,7 +1682,7 @@ over an algebraically closed field; in this chapter we calculate their
 cohomology. The situation is more complicated than in the topological case,
 because the cohomology groups vanish only for $q>2$. The essential
 ingredient in the calculations is the vanishing of the Brauer group of the
-function field of such a curve (Tsen's theorem, \ref{I:3-2}).
+function field of such a curve (Tsen's theorem, \S~\ref{I:3-2}).
 
 \subsection{The Brauer group}\label{I:3-1}
 
@@ -2360,7 +2166,7 @@ special fibre swallows the general fibre.
 
 For schemes the proof is more delicate, and it is essential to suppose
 that $\sF$ is torsion (\PrintCite{SGA~4 XII.2}{\cite[XII.2]{sga4}}). In view of the description of
-the fibres of $\eR^qf_*\sF$ (\ref{I:2-3-3}), Theorem
+the fibres of $\eR^qf_*\sF$ (\hyperref[I:2-3-3]{II.3.3}), Theorem
 (\ref{I:4-1-1}) is essentially equivalent to the following theorem.
 
 \begin{theorem}\label{I:4-1-2}
@@ -2373,14 +2179,14 @@ $\h^q(X,\sF)\iso\h^q(X_0,\sF)$.
 \PrintPage{40}By passage to the limit, it suffices to prove the theorem when $A$ is the
 strict henselization of a finitely generated $\dZ$-algebra at a prime
 ideal. We first treat the case $q=0$ or $1$ and $\sF=\dZ/n$
-(\ref{I:4-2}). An argument based on constructible sheaves (\ref{I:4-3})
+(\S~\ref{I:4-2}). An argument based on constructible sheaves (\S~\ref{I:4-3})
 shows moreover that it suffices to consider constant $\sF$. On the other
-hand, the dévissage in (\ref{I:3-4-3}) allows us to suppose that $X_0$
+hand, the dévissage in (\hyperref[I:3-4-3]{III.4.3}) allows us to suppose that $X_0$
 is a curve; in that case it remains only to prove the theorem for $q=2$
-(\ref{I:4-4}).
+(\S~\ref{I:4-4}).
 
-Among other applications (\ref{I:4-6}), the theorem allows one to define
-cohomology with proper support (\ref{I:4-5}).
+Among other applications (\S~\ref{I:4-6}), the theorem allows one to define
+cohomology with proper support (\S~\ref{I:4-5}).
 
 \subsection{Proof for \texorpdfstring{$q=0$}{q=0} or \texorpdfstring{$1$}{1} and \texorpdfstring{$\sF=\dZ/n$}{\sF=Z/n}}\label{I:4-2}
 
@@ -2579,7 +2385,7 @@ finite constant sheaf on $X_i'$.
 
 \subsection{End of the proof}\label{I:4-4}
 
-By the method of fibration by curves (\ref{I:3-4-3}), we reduce to proving
+By the method of fibration by curves (\hyperref[I:3-4-3]{III.4.3}), we reduce to proving
 the theorem in relative dimension $\leqslant1$. By the preceding
 paragraph, it suffices to show the following. If $S$ is the spectrum of a
 strictly henselian noetherian local ring, $f:X\to S$ is a proper
@@ -2752,9 +2558,9 @@ separably closed field. If $\dim X=n$, there exists an affine open
 $U$ of $X$ such that $\dim(X- U)<n$. We then have an exact
 sequence $0\to\sF_U\to\sF\to\sF_{X- U}\to0$, and induction on
 $n$ reduces us to proving the theorem for $X=U$ affine. The method of
-fibration by curves (\ref{I:3-4-1}) and the base change theorem then
+fibration by curves (\hyperref[I:3-4-1]{III.4.1}) and the base change theorem then
 reduce us to a curve over a separably closed field, for which the desired
-result follows from Tsen's theorem (cf. \ref{I:3-3-6}).
+result follows from Tsen's theorem (cf. \hyperref[I:3-3-6]{III.3.6}).
 
 \begin{theorem}[Finiteness theorem]\label{I:4-6-2}
 Let $f:X\to S$ be a separated morphism of finite type and let $\sF$ be
@@ -3031,7 +2837,7 @@ $\dZ/n\dZ$-modules $\sF$ on $S$, the canonical homomorphism
 $\varphi^q(\sF):(\eR^qf_*f^*\sF)_s\to\h^q(X_s,f^*\sF)$ is bijective.
 
 Every sheaf of $\dZ/n\dZ$-modules is a filtered direct limit of
-constructible sheaves of $\dZ/n\dZ$-modules (\ref{I:4-3-3}). Moreover,
+constructible sheaves of $\dZ/n\dZ$-modules (\hyperref[I:4-3-3]{IV.3.3}). Moreover,
 every constructible sheaf of $\dZ/n\dZ$-modules embeds in a sheaf of the
 form $\prod i_{\lambda *}C_\lambda$, where
 $i_\lambda:t_\lambda\to S$ is a finite family of generizations of $s$
@@ -3040,7 +2846,7 @@ $t_\lambda$. By the definition of the cospecialization maps, condition
 b) says that the homomorphisms $\varphi^q(\sF)$ are bijective when
 $\sF$ has this form.
 
-We conclude by a variant of Lemma (\ref{I:4-3-6}):
+We conclude by a variant of Lemma (\hyperref[I:4-3-6]{IV.3.6}):
 
 \begin{lemma}\label{I:5-1-8}
 Let $\cC$ be an abelian category in which filtered direct limits exist.
@@ -3345,7 +3151,7 @@ isomorphic pair, for example
 with $T=\var[EN-0022]{\dA_S^{n-1}}{\dA_S^{N-1}}{S45-SOL-0217}$ and $i=$ the section at infinity. Corollary
 (\ref{I:5-1-9}) applies to $g$ and gives
 $\eR^qg_*\dZ/n=\dZ/n$ for $q=0$ and $0$ for $q>0$. For $f$, on the
-other hand, \eqref{I:eq:4-6-2-1} gives
+other hand, \hyperref[I:eq:4-6-2-1]{(IV.6.2.1)} gives
 \[
   \eR^q f_* \dZ/n = \dZ/n,0,\dZ/n(-1),0 \text{ for $q>2$.}
 \]
@@ -3370,21 +3176,29 @@ via $d_2$, to $\dZ/n(-1)$). Since the map $a$ defined above is injective
 We refer to \PrintCite{SGA~4 XVI.4,5}{\cite[XVI.4,5]{sga4}} for proofs of the following applications
 of the acyclicity theorem (\ref{I:5-2-1}).
 
-\begin{theorem}\label{I:5-3-6} % originally 5.3.5.1
+\begingroup
+\renewcommand*{\thesubsubsection}{3.5.1}
+\begin{sourceinline}\label{I:5-3-6}
+\itshape
 Let $f:X\to S$ be a morphism of schemes of finite type over $\dC$ and
 let $\sF$ be a constructible sheaf on $X$. Then
 \[
   \an{(\eR^q f_*\sF)} \sim \eR^q \an f_* (\an\sF)
 \]
-(cf. \ref{I:4-6-3}: for ordinary cohomology it is necessary to assume
+\end{sourceinline}
+\endgroup
+(cf. \hyperref[I:4-6-3]{IV.6.3}; in ordinary cohomology it is necessary to assume
 that $\sF$ is constructible, not merely torsion).
-\end{theorem}
 
-\begin{theorem}\label{I:5-3-7} % originally 5.3.5.2
+\begingroup
+\renewcommand*{\thesubsubsection}{3.5.2}
+\begin{sourceinline}\label{I:5-3-7}
+\itshape
 Let $f:X\to S$ be a morphism of schemes of finite type over a field $k$
 of characteristic $0$, and let $\sF$ be a constructible sheaf on $X$.
 Then the $\eR^qf_*\sF$ are also constructible.
-\end{theorem}
+\end{sourceinline}
+\endgroup
 
 The proof uses resolution of singularities and (\ref{I:5-3-4}). It is
 generalized to a morphism of finite type between excellent schemes of
@@ -15431,6 +15245,90 @@ Read $u$ instead of $U$, and 3.1.16.1 instead of 3.1.11.1.
 
 
 % END COMPONENT erratum
+
+
+% ---- Editorial appendix (22 December 2026): glossary
+\clearpage
+\chapter*{Editorial appendix: glossary}
+\markboth{Editorial appendix}{Editorial appendix}
+\addcontentsline{toc}{chapter}{Editorial appendix: glossary}
+This appendix is ours and does not belong to the original. It gives the main French terms of SGA~4\textonehalf, the English word used in this edition, and
+the place where that word is defined in the \emph{Stacks project} (The Stacks Project Authors, \url{https://stacks.math.columbia.edu}, cited by
+tag; source of 6 August 2026). Where the Stacks project uses another word or spelling, it is added in brackets. The list is not exhaustive. The notation is
+that of the French text as typeset by Daniel Miller; see the credits at the front.
+
+{\small\setlength{\LTleft}{0pt}\setlength{\LTright}{0pt plus 1fill}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\textbf{French} & \textbf{English} & \textbf{Stacks project}\\[2pt]\hline\endhead
+\textit{acyclique} & acyclic & \href{https://stacks.math.columbia.edu/tag/0157}{0157} \\
+\textit{adjoint à gauche, à droite} & left adjoint, right adjoint & \href{https://stacks.math.columbia.edu/tag/0037}{0037} \\
+\textit{catégorie dérivée} & derived category & \href{https://stacks.math.columbia.edu/tag/05RU}{05RU} \\
+\textit{catégorie triangulée} & triangulated category & \href{https://stacks.math.columbia.edu/tag/0145}{0145} \\
+\textit{champ} & stack & \href{https://stacks.math.columbia.edu/tag/026F}{026F} \\
+\textit{changement de base} & base change & \href{https://stacks.math.columbia.edu/tag/0F01}{0F01} \\
+\textit{classe de cohomologie} & cohomology class & usage of this edition \\
+\textit{constructible} & constructible & \href{https://stacks.math.columbia.edu/tag/03RW}{03RW} \\
+\textit{cospécialisation} & cospecialization & \href{https://stacks.math.columbia.edu/tag/0GJT}{0GJT} \\
+\textit{cosquelette} & coskeleton & \href{https://stacks.math.columbia.edu/tag/0AMA}{0AMA} \\
+\textit{crible} & sieve & \href{https://stacks.math.columbia.edu/tag/00YX}{00YX} \\
+\textit{cycle} & cycle & \href{https://stacks.math.columbia.edu/tag/02QR}{02QR} \\
+\textit{dimension cohomologique} & cohomological dimension & \href{https://stacks.math.columbia.edu/tag/0F0Q}{0F0Q} \\
+\textit{dualité de Poincaré} & Poincaré duality & usage of this edition \\
+\textit{effaçable} & effaceable & usage of this edition \\
+\textit{endomorphisme de Frobenius} & Frobenius endomorphism & usage of this edition \\
+\textit{équivalence de catégories} & equivalence of categories & \href{https://stacks.math.columbia.edu/tag/001J}{001J} \\
+\textit{étale} & étale & \href{https://stacks.math.columbia.edu/tag/02GI}{02GI} \\
+\textit{exact à gauche} & left exact & \href{https://stacks.math.columbia.edu/tag/0034}{0034} \\
+\textit{excellent} & excellent & \href{https://stacks.math.columbia.edu/tag/0HA7}{0HA7} \\
+\textit{faisceau} & sheaf & \href{https://stacks.math.columbia.edu/tag/00VM}{00VM} \\
+\textit{faisceau de torsion} & torsion sheaf & \href{https://stacks.math.columbia.edu/tag/0DDB}{0DDB} \\
+\textit{faisceau inversible} & invertible sheaf & \href{https://stacks.math.columbia.edu/tag/0409}{0409} \\
+\textit{faisceau localement constant} & locally constant & \href{https://stacks.math.columbia.edu/tag/03RU}{03RU} \\
+\textit{flasque} & flasque & \href{https://stacks.math.columbia.edu/tag/09SW}{09SW} \\
+\textit{foncteur dérivé} & derived functor & \href{https://stacks.math.columbia.edu/tag/0157}{0157} \\
+\textit{formule des traces} & trace formula & \href{https://stacks.math.columbia.edu/tag/03SJ}{03SJ} \\
+\textit{hensélisé, hensélisé strict} & henselization, strict henselization & \href{https://stacks.math.columbia.edu/tag/04GQ}{04GQ} \\
+\textit{image directe, image inverse} & direct image, inverse image & \href{https://stacks.math.columbia.edu/tag/0095}{0095} (there: pushforward, pullback) \\
+\textit{limite projective} & projective limit & \href{https://stacks.math.columbia.edu/tag/002E}{002E} \\
+\textit{lisse} & smooth & \href{https://stacks.math.columbia.edu/tag/01V5}{01V5} \\
+\textit{localement acyclique} & locally acyclic & \href{https://stacks.math.columbia.edu/tag/0GJP}{0GJP} \\
+\textit{localisé strict} & strict localization & \href{https://stacks.math.columbia.edu/tag/03PS}{03PS} (there: strict henselization) \\
+\textit{morphisme trace} & trace morphism & \href{https://stacks.math.columbia.edu/tag/03SE}{03SE} \\
+\textit{nombre d'intersection} & intersection number & \href{https://stacks.math.columbia.edu/tag/0BEP}{0BEP} \\
+\textit{noyau, conoyau} & kernel, cokernel & \href{https://stacks.math.columbia.edu/tag/0106}{0106} \\
+\textit{plat} & flat & \href{https://stacks.math.columbia.edu/tag/01U3}{01U3} \\
+\textit{pleinement fidèle} & fully faithful & \href{https://stacks.math.columbia.edu/tag/001C}{001C} \\
+\textit{point (d'un topos)} & point (of a topos) & \href{https://stacks.math.columbia.edu/tag/00Y4}{00Y4} \\
+\textit{point géométrique} & geometric point & \href{https://stacks.math.columbia.edu/tag/03PO}{03PO} \\
+\textit{préfaisceau} & presheaf & \href{https://stacks.math.columbia.edu/tag/00V3}{00V3} \\
+\textit{pro-objet} & pro-object & usage of this edition \\
+\textit{prolongement par zéro} & extension by zero & \href{https://stacks.math.columbia.edu/tag/03S3}{03S3} \\
+\textit{propre} & proper & \href{https://stacks.math.columbia.edu/tag/01W1}{01W1} \\
+\textit{pureté} & purity & usage of this edition \\
+\textit{quasi-compact, quasi-séparé} & quasi-compact, quasi-separated & \href{https://stacks.math.columbia.edu/tag/01KK}{01KK} \\
+\textit{quasi-fini} & quasi-finite & \href{https://stacks.math.columbia.edu/tag/01TD}{01TD} \\
+\textit{quasi-isomorphisme} & quasi-isomorphism & \href{https://stacks.math.columbia.edu/tag/010Z}{010Z} \\
+\textit{recouvrement, revêtement} & covering & \href{https://stacks.math.columbia.edu/tag/00VH}{00VH} \\
+\textit{schéma} & scheme & \href{https://stacks.math.columbia.edu/tag/01IJ}{01IJ} \\
+\textit{site} & site & \href{https://stacks.math.columbia.edu/tag/00VH}{00VH} \\
+\textit{somme trigonométrique, somme exponentielle} & trigonometric sum, exponential sum & usage of this edition \\
+\textit{source, but} & source, target & usage of this edition \\
+\textit{sous-catégorie pleine} & full subcategory & \href{https://stacks.math.columbia.edu/tag/001D}{001D} \\
+\textit{spécialisation, générisation} & specialization, generization & \href{https://stacks.math.columbia.edu/tag/0061}{0061} (there: specialization, generalization) \\
+\textit{squelette} & skeleton & \href{https://stacks.math.columbia.edu/tag/017Z}{017Z} \\
+\textit{strictement local} & strictly local & \href{https://stacks.math.columbia.edu/tag/03QK}{03QK} (there: strictly henselian) \\
+\textit{suite spectrale} & spectral sequence & \href{https://stacks.math.columbia.edu/tag/011N}{011N} \\
+\textit{topologie} & topology & \href{https://stacks.math.columbia.edu/tag/00Z4}{00Z4} \\
+\textit{topologie étale} & étale topology & \href{https://stacks.math.columbia.edu/tag/03N4}{03N4} \\
+\textit{topos} & topos & \href{https://stacks.math.columbia.edu/tag/00XA}{00XA} \\
+\textit{torseur} & torsor & \href{https://stacks.math.columbia.edu/tag/03AH}{03AH} \\
+\textit{trait} & trait & usage of this edition \\
+\textit{triangle distingué} & distinguished triangle & \href{https://stacks.math.columbia.edu/tag/0145}{0145} \\
+\textit{univers} & universe & usage of this edition \\
+\textit{voisinage étale} & étale neighborhood & \href{https://stacks.math.columbia.edu/tag/03PO}{03PO} \\
+\end{longtable}}
+
+{\small Selection of the terms, check of each reference and this appendix: Claude Opus 5.6 (Anthropic) at effort max, 22 December 2026.\par}
 
 \ifnum\EditionMode=1\relax
 \clearpage

@@ -1,15 +1,9 @@
-# SGA 4½: readers, raw build of 13 November 2026
+# SGA 4½: records of the build of 13 November 2026
 
-This folder holds the build of the SGA 4½ (*Cohomologie étale*) readers as it was delivered: `EN/` (the English
-readers and their notice) and `RECORDS/` (change logs, counts, decisions, checks, compilation logs and scripts).
+`RECORDS/` holds the records of the build of the SGA 4½ (*Cohomologie étale*) readers: change logs, counts, decisions, checks, compilation logs and scripts. GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) made the build on 13 November 2026 from the AI-transcribed and AI-corrected layers supplied to it.
 
-## Who made it
+The books of that build (folder `EN/`) are no longer in the current state of the repository, because they reproduced the typesetter's note of Daniel Miller. The history keeps them; the current books
+are in release [v2026-12-22-sga4half](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-22-sga4half). In the records that note is replaced by a mark.
 
-GPT-6 Astra (OpenAI, ChatGPT Pro mode) built it on 13 November 2026 from the AI-transcribed and AI-corrected layers
-supplied to it.
-
-## Status
-
-Raw delivery, published as it is so that it is preserved. It has not been reviewed yet; the overflow check and the
-visual inspection of the pages are still to be done. The checked readers will replace this version. Rights: see the
-repository's notice.
+Rights: see the repository's notice.
