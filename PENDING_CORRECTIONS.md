@@ -44,4 +44,4 @@ what the print has (read on the scan), what our texts have, and what to carry wh
 ## SGA 4: nothing pending here
 
 The six misprints of XII 6.5 (tome 3, pp. 103–105) and the hypothesis that XVI 2.2 omits (p. 214) are corrected, in English and in French, in the
-books of 22 December 2026.
+books of 23 December 2026.
