@@ -2,7 +2,7 @@
 
 The original SGA volumes retain their authors, seminar contributors and editors, named in the corresponding texts. The collection includes work of Alexander Grothendieck, Michèle Raynaud, Michel Raynaud, Pierre Deligne, Nicholas Katz, Michel Demazure, Michael Artin, Jean-Louis Verdier, Luc Illusie and their collaborators; this list does not replace the detailed credits in each volume.
 
-SGA 1 retains the French retypesetting associated with Bas Edixhoven’s volunteer project, the Société mathématique de France and Michel Raynaud’s notes, from [arXiv math/0206203v2](https://arxiv.org/abs/math/0206203v2).
+SGA 1 is AI-translated from the French retypesetting by the volunteers of a project directed by Bas Edixhoven, completed by the Société mathématique de France ([arXiv math/0206203v2](https://arxiv.org/abs/math/0206203v2)), and follows the text of 1971; the remarks that Michel Raynaud added in 2003 are not reproduced.
 
 SGA 2 is AI-translated from the corrected French TeX of the re-edition edited by Yves Laszlo, *Cohomologie locale des faisceaux cohérents et théorèmes de Lefschetz locaux et globaux (SGA 2)*, Documents Mathématiques 4, Société mathématique de France, 2005 ([arXiv math/0511279v1](https://arxiv.org/abs/math/0511279v1)), and follows its numbering and labels. Most of the initial French typesetting was done by volunteers of Bas Edixhoven’s project (L. Bayle, N. Borne, O. Brinon, J. Buresi, M. Chardin, F. Ducrot, P. Graftiaux, F. Han, P. Karwasz, L. Koelblen, D. Madore, S. Morel, D. Naie, B. Osserman, J. Riou and V. Sécherre); C. Sabbah adapted it to the SMF format.
 

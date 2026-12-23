@@ -1,6 +1,6 @@
 # SGA in English: Grothendieck's *Séminaire de géométrie algébrique du Bois Marie* (SGA 1–7)
 
-**Read online:** SGA 1 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga1/)); SGA 2 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga2/)); SGA 3 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga3/)); SGA 4 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga4/)); SGA 4½ ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga4-half/)); SGA 5 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga5/)); SGA 6 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga6/)); SGA 7 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga7/)). On the website each statement and numbered paragraph has its own address, the references are links and the text can be searched; the site is built from this repository.
+**Read online:** SGA 1 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga1/)); SGA 2 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga2/)); SGA 3 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga3/)); SGA 4 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga4/)); SGA 4½ ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga4-half/)); SGA 5 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga5/)); SGA 6 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga6/)); SGA 7 ([English](https://kokunoyumeto.github.io/ega-fga-sga/en/sga7/)). On the website each statement and numbered paragraph has its own address, the references are links and the text can be searched; the site is built from this repository. It was last built on 2 December 2026, so its SGA 1, SGA 4 and SGA 4½ are older than the books below.
 
 An English translation of the *Séminaire de géométrie algébrique du Bois Marie* (SGA), the seminars on algebraic
 geometry directed by Alexander Grothendieck and his collaborators at the IHÉS from 1960 to 1969: SGA 1, SGA 2, SGA 3,
@@ -13,7 +13,8 @@ intersection theory and Riemann–Roch, and monodromy.
 The English text is AI-translated from French texts of the seminars, volume by volume:
 
 - SGA 1 from the French TeX of the retypesetting by Bas Edixhoven's volunteer project
-  ([arXiv math/0206203v2](https://arxiv.org/abs/math/0206203v2));
+  ([arXiv math/0206203v2](https://arxiv.org/abs/math/0206203v2)), brought back to the text of 1971 by comparison with the
+  images of the print (December 2026);
 - SGA 2 from the French TeX of the re-edition edited by Yves Laszlo (Documents Mathématiques 4, Société mathématique
   de France, 2005; [arXiv math/0511279v1](https://arxiv.org/abs/math/0511279v1)), whose numbering and labels it
   follows, with the page numbers of the 1968 edition in the margin;
@@ -26,7 +27,8 @@ The English text is AI-translated from French texts of the seminars, volume by v
 
 Jacob C. Reinhold's English translation was used for comparison and drafting in SGA 2 and SGA 3. Recorded AI work
 includes OpenAI Codex (GPT-5.6 Sol: translation; GPT-6 Astra: corrections and assembly, September–October 2026; both at reasoning effort ultra) and Claude Opus 5.5 (Anthropic, at effort max: the SGA 2 and SGA 3 sources of 26 October
-2026, and the translation of SGA 3 revised against the 1970 printing in November 2026). GPT-6.1 Sol (OpenAI API,
+2026, and the translation of SGA 3 revised against the 1970 printing in November 2026). Claude Opus 5.6 (Anthropic, at effort max)
+revised SGA 1, SGA 4 and SGA 4½ in December 2026, SGA 1 with a second reading at effort xhigh. GPT-6.1 Sol (OpenAI API,
 effort high, Flex tier) proposed the edits that carry the corrections of the
 scan check of the French text into SGA 4 (November 2026); each edit was checked by hand. The release
 notes record the correction rounds: spectrum notation in SGA 1 (25 September 2026), mathematical and reference
@@ -39,7 +41,7 @@ text; their release notes name the models of each step with their effort setting
 The translation is complete, as the table below shows. Errors may remain. The readers of SGA 4 (reading text),
 SGA 4½, SGA 5, SGA 6 and SGA 7 of 14 November 2026 are built from the French text checked page by page against the
 printed volumes; SGA 6 is now compared in full with the French text. SGA 3 follows the original printing of 1970.
-The cumulative reader of 1 December 2026 holds the newest English text of every volume.
+The cumulative reader of 1 December 2026 holds all volumes in one PDF; SGA 1, SGA 4 and SGA 4½ have newer books of December 2026.
 
 ## Other editions of SGA
 
@@ -58,8 +60,8 @@ Each volume comes in three forms, all made from one text checked page by page ag
 - **Reading text** (`*_reading.pdf`): the corrected English text, for reading the mathematics.
 - **Diplomatic** (`*_diplomatic.pdf`): the text as printed in the original volume, misprints included where they change the English, for checking against the printed page.
 - **Corrected, with apparatus** (`*_corrected_apparatus.pdf`): the corrected text with every change listed, for anyone who wants to see what was changed and why. An apparatus entry records one change: the printed reading, the corrected reading, the page and the source of the correction; readings that could not be decided are listed apart.
-- **Cumulative linked reader** (`00_SGA_EN_CUMULATIVE_LINKED_READER.pdf`): the newest English text of every volume (the reading text where a volume has the three forms) in one linked PDF, for searching and moving across SGA.
-- **Complete readers** of SGA 1, 2, 3 and 4 (`*_COMPLETE_READER.pdf`): one book per volume, the full text of the volume as published in the edition of 12 November 2026.
+- **Cumulative linked reader** (`00_SGA_EN_CUMULATIVE_LINKED_READER.pdf`): all volumes in one linked PDF (the reading text where a volume has the three forms), for searching and moving across SGA; state of 1 December 2026.
+- **Complete readers** of SGA 2 and SGA 3 (`*_COMPLETE_READER.pdf`): one book per volume, with the full text.
 
 ## Readers of 14 November 2026
 
@@ -67,6 +69,7 @@ New readers of SGA 4 (reading text), SGA 4½, SGA 5, SGA 6 and SGA 7, built from
 
 | Volume | Subject | Diplomatic | Corrected, with apparatus | Reading text |
 |---|---|---|---|---|
+| SGA 1 | Étale coverings and the fundamental group | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-23-sga1/01_SGA1_EN_diplomatic.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-23-sga1/01_SGA1_EN_diplomatic.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-23-sga1/01_SGA1_EN_corrected_apparatus.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-23-sga1/01_SGA1_EN_corrected_apparatus.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-23-sga1/01_SGA1_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-23-sga1/01_SGA1_EN_reading.tex) |
 | SGA 4 | Topos theory and étale cohomology | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4/04_SGA4_EN_diplomatic.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4/04_SGA4_EN_diplomatic.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4/04_SGA4_EN_corrected_apparatus.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4/04_SGA4_EN_corrected_apparatus.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4/04_SGA4_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4/04_SGA4_EN_reading.tex) |
 | SGA 4½ | Étale cohomology | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4half/05_SGA4HALF_EN_diplomatic.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4half/05_SGA4HALF_EN_diplomatic.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4half/05_SGA4HALF_EN_corrected_apparatus.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4half/05_SGA4HALF_EN_corrected_apparatus.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4half/05_SGA4HALF_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4half/05_SGA4HALF_EN_reading.tex) |
 | SGA 5 | ℓ-adic cohomology and L-functions | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/06_SGA5_EN_diplomatic.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/06_SGA5_EN_diplomatic.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/06_SGA5_EN_corrected_apparatus.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/06_SGA5_EN_corrected_apparatus.tex) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/06_SGA5_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-14-english-edition/06_SGA5_EN_reading.tex) |
@@ -77,7 +80,9 @@ The complete readers of SGA 1, SGA 2, SGA 3 and SGA 4 and the cumulative reader 
 
 On 1 December 2026 the numbers of SGA 4½ were corrected in all three forms: the readers of 14 November had set Arcata's numbering in every exposé, so that the statements of the six exposés from the *Report* to the *Finiteness theorems* had lost their section number ("Theorem (1)" for 1.1). They are numbered as in the print in release [v2026-12-01-sga4half](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-01-sga4half); the text is unchanged. The [revision of 22 December 2026](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-22-sga4half) no longer reproduces the typesetter's note, gives the references between the chapters of *Arcata* their chapter number again, corrects sixteen more misprints of the original ([list with the reasons](https://github.com/KokunoYumeto/sga-fr/blob/main/records/sga4_5/CORRECTIONS_SGA4HALF_20261222.tsv)), and has a glossary; its files were replaced on 23 December 2026, with the citations in the form of the print again and four entries of the apparatus withdrawn because the print has the right reading there ([list](https://github.com/KokunoYumeto/sga-fr/blob/main/records/sga4_5/ENTREES_RETIREES_SGA4HALF_20261223.tsv)). The cumulative reader was rebuilt with the text of 1 December ([v2026-12-01-cumulative](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-01-cumulative)).
 
-On 30 November 2026 the numbers of the English SGA 1 were corrected. Numbered paragraphs without a title had printed no number, and the statements were counted apart from them, so 109 of the 690 labelled statements, paragraphs and formulas printed a wrong number or none: in Exposé X everything after 1.5 in § 1 and after 2.7 in § 2 (the theorem that the fundamental group of a proper scheme is topologically finitely generated is X 2.9, and had printed as X 2.8), XII 1.2, 1.3, § 4 and 5.0, most of XIII, and VIII 4.10 and XI 4.7–4.9. All of them are now numbered as in the French text it translates (the 2003 re-edition), by its own rule (one count for statements and paragraphs). The remark after X 2.13, which Michel Raynaud added in 2003, is marked as his, like his other remarks. No other text changed. Found and corrected by Claude Opus 5.5 at effort max. The reader (261 pages) and its LaTeX are in release [v2026-11-30-sga1](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-30-sga1). The same day the English SGA 2 was corrected in the same way: Proposition XI 3.7.1 had been counted as 3.8, so 3.8 to 3.18 had printed one higher (Samuel's conjecture, XI 3.14, as 3.15), and XIV 1.8.1, 1.8.2, 1.8.2.1 and 4.2.0 had no or a wrong number; its reader (176 pages) and its LaTeX are in release [v2026-11-30-sga2](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-30-sga2). Both are in the cumulative reader of 30 November 2026.
+**SGA 1, new version of 23 December 2026.** The first English version was accurate, but often stiff, and in the first six exposés it did not always sound like the people who are speaking. About a third of the running text now has new wording, so that the voices of Alexander Grothendieck and Michèle Raynaud come through; here are [passages of both versions beside the original](sources/native/SGA1/PASSAGES_FIRST_AND_PRESENT_VERSION.md). The text is that of 1971: it was compared, word by word and formula by formula, with the images of the print, the remarks added in 2003 are out, and Grothendieck's Introduction and Foreword, which the first version lacked, are in. The book has the text as printed (260 pages), the corrected text with a list of 460 corrections and their reasons (306) and a reading text (260); it has the two indexes of the print, a glossary and a note of ours on Lemma XIII 2.11, which needs one more condition. The list is also [a table](https://github.com/KokunoYumeto/sga-fr/tree/main/records/sga1/corrections_20261223), with the French readings. The books and their LaTeX are in release [v2026-12-23-sga1](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-23-sga1), the source in [`sources/native/SGA1/`](sources/native/SGA1/README.md). Claude Opus 5.6 at effort max, with a second reading of the whole translation beside the French by Claude Opus 5.6 at effort xhigh.
+
+On 30 November 2026 the numbers of the English SGA 2 were corrected: Proposition XI 3.7.1 had been counted as 3.8, so 3.8 to 3.18 had printed one higher (Samuel's conjecture, XI 3.14, as 3.15), and XIV 1.8.1, 1.8.2, 1.8.2.1 and 4.2.0 had no or a wrong number; its reader (176 pages) and its LaTeX are in release [v2026-11-30-sga2](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-30-sga2). It is in the cumulative reader.
 
 On 29 November 2026 the English SGA 3 was completed against the 1970 printing: every exposé read against the scans, the notation and terminology indexes of 1970 restored, and nothing of the re-edition kept. Its reader (1,061 pages), LaTeX and check records are in release [v2026-11-29-sga3-1970](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-11-29-sga3-1970). The scan of LNM 153 used lacks printed page 255, so XXII 6.1.7 and the start of 6.1.8 keep the earlier English; one letter at the clipped edge of p. 268 is unread. It is the SGA 3 of the cumulative reader of 30 November 2026.
 
@@ -85,7 +90,7 @@ On 29 November 2026 the English SGA 4 was completed: the 643 places where the tw
 
 ## Contents
 
-The cumulative reader holds the newest English text of every volume, with links between them:
+The cumulative reader holds all volumes, with links between them; for SGA 1, SGA 4 and SGA 4½ the books in the table are newer:
 [PDF, 3,850 pages](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-01-cumulative/00_SGA_EN_CUMULATIVE_LINKED_READER.pdf) (release of
 [1 December 2026](https://github.com/KokunoYumeto/sga-en/releases/tag/v2026-12-01-cumulative)). The single
 volumes are below; the cumulative LaTeX and the editable-source ZIP of the edition of 12 November 2026 are in
@@ -93,7 +98,7 @@ volumes are below; the cumulative LaTeX and the editable-source ZIP of the editi
 
 | Volume | Subject | What it contains | Reader |
 |---|---|---|---|
-| SGA 1 | Étale coverings and the fundamental group | Complete as published; Exposé VII was never written; numbered as in the French text since 30 November 2026 | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-30-sga1/01_SGA1_EN_COMPLETE_PUBLISHED_SCOPE_READER.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-30-sga1/01_SGA1_EN_COMPLETE_PUBLISHED_SCOPE_READER.tex) |
+| SGA 1 | Étale coverings and the fundamental group | Complete as published; Exposé VII was never written; new version, compared with the print of 1971 (23 December 2026), in three forms | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-23-sga1/01_SGA1_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-23-sga1/01_SGA1_EN_reading.tex) |
 | SGA 2 | Local cohomology and Lefschetz theorems | Complete; numbered as in the French text since 30 November 2026 | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-30-sga2/02_SGA2_EN_COMPLETE_READER.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-30-sga2/02_SGA2_EN_COMPLETE_READER.tex) |
 | SGA 3 | Group schemes | Complete; follows the original printing of 1970 alone, checked against it in every exposé (29 November 2026) | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-29-sga3-1970/03_SGA3_EN_COMPLETE_READER.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-11-29-sga3-1970/03_SGA3_EN_COMPLETE_READER_LATEX.zip) |
 | SGA 4 | Topos theory and étale cohomology | Complete; completed against the printed volumes (29 November 2026) and revised (23 December 2026), in three forms | [PDF](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4/04_SGA4_EN_reading.pdf) · [LaTeX](https://github.com/KokunoYumeto/sga-en/releases/download/v2026-12-22-sga4/04_SGA4_EN_reading.tex) |
@@ -124,8 +129,9 @@ each volume; [SOURCE_AUTHORITY.md](SOURCE_AUTHORITY.md) explains the numbering o
 - The original volumes keep their authors, seminar contributors and editors, named in each text. The collection
   includes work of Alexander Grothendieck, Michèle Raynaud, Michel Raynaud, Pierre Deligne, Nicholas Katz, Michel
   Demazure, Michael Artin, Jean-Louis Verdier, Luc Illusie and their collaborators.
-- SGA 1: the French retypesetting associated with Bas Edixhoven's volunteer project, the Société mathématique de
-  France and Michel Raynaud's notes ([arXiv math/0206203v2](https://arxiv.org/abs/math/0206203v2)).
+- SGA 1: the French retypesetting by the volunteers of a project directed by Bas Edixhoven, completed by the Société
+  mathématique de France ([arXiv math/0206203v2](https://arxiv.org/abs/math/0206203v2)). The remarks that Michel Raynaud
+  added to it in 2003 are not reproduced since 23 December 2026.
 - SGA 2: *Cohomologie locale des faisceaux cohérents et théorèmes de Lefschetz locaux et globaux (SGA 2)*, re-edition
   edited by Yves Laszlo, Documents Mathématiques 4, Société mathématique de France, 2005
   ([arXiv math/0511279v1](https://arxiv.org/abs/math/0511279v1)). Most of its French typesetting was done by
